@@ -122,8 +122,10 @@ flowchart TD
     V -->|Clarification needed| X["Request clarification"]
     X --> U
     V -->|Not suitable| Y["Sales Director recommends rejection"]
-    Y --> Y2["CEO makes final rejection decision"]
-    Y2 --> Y3["If approved, close as rejected and retain record"]
+     Y --> Y2["CEO makes final rejection decision"]
+     Y2 --> Y3{"Rejection approved?"}
+     Y3 -->|Yes| Y4["Close as rejected and retain record"]
+     Y3 -->|No| Y5["Outcome and next action to be confirmed"]
     L --> Z{"Required information received within three months?"}
     Z -->|Yes| U
     Z -->|No| AA["Sales Director consults TSM one final time"]
@@ -131,14 +133,14 @@ flowchart TD
     AB --> AC["Retain closed record for possible reactivation"]
     AC --> AD{"Prospect re-engages?"}
     AD -->|No| AE([Remain closed])
-    AD -->|Yes| AF["TSM requests reactivation"]
+     AD -->|Yes| AF["Reactivation requested — request method to be confirmed"]
     AF --> AG["Sales Director approval"]
     AG --> AH{"Approved?"}
     AH -->|Yes| AI["Reactivate existing lead record"]
     AH -->|No| AE
 ```
 
-*The flow is a working representation of the discovered process. The calendar-day/working-day convention for the three-month period remains open for validation. Reconsideration of a previously rejected prospect is handled as a separate management decision path and is summarised below.*
+*The flow is a working representation of the discovered process. The calendar-day/working-day convention for the three-month period remains open for validation. The method for requesting reactivation of a non-response lead and the outcome where the CEO does not approve a rejection recommendation remain unresolved. Reconsideration of a previously rejected prospect is handled as a separate management decision path and is summarised below.*
 
 ## 6. Current systems and information flows
 
@@ -213,6 +215,7 @@ These are candidate requirements, not approved functional specifications. Jotfor
 | MND-GAP-010 | The three-month period starts on the first request for required information; the calendar-day/working-day convention remains unconfirmed. | Closure decisions may be applied inconsistently if the day-count convention is not agreed. |
 | MND-GAP-011 | Commercial suitability now has defined criteria, Pass/Fail outcomes and a CEO rejection decision; formal validation and the assessment form itself remain outstanding. | A documented form and consistent use are needed. |
 | MND-GAP-012 | Reconsideration of commercially rejected prospects is distinct from reactivation of leads closed for non-response. | The future CRM must not treat these as the same process or approval route. |
+| MND-GAP-013 | The outcome where the CEO does not approve a Sales Director rejection recommendation has not been established. | The process needs a defined decision outcome and next action to avoid ambiguous handling of commercially unsuitable prospects. |
 
 ## 10. Candidate performance measures
 
@@ -237,6 +240,7 @@ These are proposed measures, not confirmed existing KPIs.
 3. What is the formal method for the TSM to request reactivation of a lead closed for non-response?
 4. Does the one-week follow-up expectation and three-month closure period use calendar days or working days?
 5. Does Jotform send any notification or confirmation to the distributor as well as the TSM?
+6. What happens if the CEO does not approve the Sales Director's recommendation to reject a commercially unsuitable prospect?
 
 ## 12. Business Analyst assessment
 
