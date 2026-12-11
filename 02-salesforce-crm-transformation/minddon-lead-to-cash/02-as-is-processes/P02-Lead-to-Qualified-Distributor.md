@@ -162,26 +162,23 @@ flowchart TD
 | MND-BR-089 | Where there is no progress by week three, the Sales Director and TSM undertake a joint engagement with the prospective distributor. |
 | MND-BR-090 | The TSM remains the record owner during week-three joint engagement. |
 | MND-BR-091 | From week four, the Sales Director assumes operational responsibility for follow-up until the three-month decision point; the TSM remains the recorded owner. |
-| MND-BR-092 | Where required information is not received within three months, the lead may be closed but must remain in the database for possible reactivation. |
+| MND-BR-092 | Where required information is not received within three months from the first request, the lead may be closed but must remain in the database for possible reactivation. |
 | MND-BR-093 | During the Sales Director's operational management from week four, the TSM remains the record owner and is copied on all related correspondence. |
 | MND-BR-094 | The Sales Director consults the TSM one final time before deciding to close a lead at the three-month point. |
-| MND-BR-095 | A previously closed distributor lead may only be reactivated with Sales Director approval; the existing record should be reused. |
+| MND-BR-095 | A lead closed for non-response may only be reactivated with Sales Director approval; the existing record should be reused. |
 | MND-BR-096 | A completed Jotform distributor questionnaire is routed directly to the responsible TSM. |
 | MND-BR-097 | The TSM reviews the submitted questionnaire for completeness before the commercial suitability assessment. |
-| MND-BR-098 | Where questionnaire information is missing, the TSM requests it by email and updates the original Jotform submission. Jotform retains the amendment history. |
-
-| MND-BR-099 | P02 | The three-month period for providing required distributor information starts on the date MindDon first requests that information. | Pending |
-| MND-BR-100 | P02 | The TSM updates the original Jotform submission with missing information received from the distributor; Jotform retains the original answers and a full amendment history identifying what changed, when and by whom. | Pending |
-| MND-BR-101 | P02 | The TSM and Sales Director jointly assess commercial suitability using a standardised form covering the agreed commercial criteria. Each criterion is Pass/Fail, and all criteria must pass for an overall suitable outcome. | Pending |
-| MND-BR-102 | P02 | A failed criterion may be reassessed when further evidence or clarification is received; the TSM and Sales Director jointly review the reassessment and the original result remains in the history. | Pending |
-| MND-BR-103 | P02 | Where a prospect is commercially unsuitable, the Sales Director recommends rejection and the CEO has final approval. Once approved, the prospect is closed as rejected and the record is retained. | Pending |
-| MND-BR-104 | P02 | A previously rejected prospect may be reconsidered through a new commercial assessment. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final authority. An approved reconsideration proceeds from commercial assessment to KYC/KYB; an unsuccessful reconsideration is recorded as a separate rejected record linked to the original. | Pending |
+| MND-BR-098 | Where questionnaire information is missing, the TSM requests it by email and updates the original Jotform submission; Jotform retains the amendment history. |
+| MND-BR-099 | The three-month period for providing required distributor information starts on the date MindDon first requests that information. |
+| MND-BR-100 | Jotform retains the original questionnaire answers and a full amendment history identifying what changed, when and by whom. |
+| MND-BR-101 | The TSM and Sales Director jointly assess commercial suitability using a standardised form. Each criterion is Pass/Fail, and all criteria must pass for an overall suitable outcome. |
+| MND-BR-102 | A failed criterion may be reassessed when further evidence or clarification is received; the TSM and Sales Director jointly review the reassessment and the original result remains in the history. |
+| MND-BR-103 | Where a prospect is commercially unsuitable, the Sales Director recommends rejection and the CEO has final approval. Once approved, the prospect is closed as rejected and the record is retained. |
+| MND-BR-104 | A previously rejected prospect may be reconsidered through a new commercial assessment. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final authority. An approved reconsideration proceeds from commercial assessment to KYC/KYB; an unsuccessful reconsideration is recorded as a separate rejected record linked to the original. |
 
 All rules are candidate rules pending business validation and consolidation. The discovery discussion has established the underlying business decisions; formal process-owner validation remains outstanding.
 
-### 7.1 Reconsideration of a previously rejected prospect
-
-A distributor previously rejected for commercial reasons may be reconsidered if circumstances change. A new commercial assessment is required; the original assessment and rejection remain available. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final say. If reconsideration is declined, a separate rejected record is created and linked to the original. If approved, the prospect continues from the commercial assessment stage and then proceeds to KYC/KYB; the original marketing lead-capture process is not repeated.
+A distributor previously rejected for commercial reasons may be reconsidered if circumstances change. The original assessment and rejection remain available. If reconsideration is declined, a separate rejected record is created and linked to the original. If approved, the prospect continues from the commercial assessment stage and then proceeds to KYC/KYB; the original marketing lead-capture process is not repeated.
 
 ## 8. Candidate requirements
 
@@ -197,12 +194,11 @@ A distributor previously rejected for commercial reasons may be reconsidered if 
 | MND-REQ-073 | The solution should record the joint commercial suitability assessment and its outcome. |
 | MND-REQ-074 | The solution should track the three-month information deadline, closure consultation, closure decision, date and reason. |
 | MND-REQ-075 | The solution should require Sales Director approval for reactivation of a lead closed for non-response and preserve the existing lead's history. |
-
-| MND-REQ-076 | The solution should support a standardised commercial suitability assessment with the agreed criteria and Pass/Fail outcomes. | Functional | High |
-| MND-REQ-077 | The solution should retain supporting evidence and comments for each commercial suitability criterion. | Data / Audit | High |
-| MND-REQ-078 | The solution should support reassessment of failed criteria following additional evidence and retain the assessment history. | Workflow / Audit | Medium |
-| MND-REQ-079 | The solution should record the Sales Director's rejection recommendation, CEO decision and reason, and retain rejected prospect records. | Workflow / Audit | High |
-| MND-REQ-080 | The solution should record reconsideration reviews by the Sales Director, CEO and Finance Director, identify the CEO's final decision, and link any separate rejected reconsideration record to the original prospect. | Workflow / Audit | Medium |
+| MND-REQ-076 | The solution should support a standardised commercial suitability assessment with the agreed criteria and Pass/Fail outcomes. |
+| MND-REQ-077 | The solution should retain supporting evidence and comments for each commercial suitability criterion. |
+| MND-REQ-078 | The solution should support reassessment of failed criteria following additional evidence and retain the assessment history. |
+| MND-REQ-079 | The solution should record the Sales Director's rejection recommendation, CEO decision and reason, and retain rejected prospect records. |
+| MND-REQ-080 | The solution should record reconsideration reviews by the Sales Director, CEO and Finance Director, identify the CEO's final decision, and link any separate rejected reconsideration record to the original prospect. |
 
 These are candidate requirements, not approved functional specifications. Jotform integration and the appropriate storage of questionnaire data must be assessed before solution design.
 
