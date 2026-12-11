@@ -32,6 +32,8 @@ The supporting portfolio pack comprises the following anonymised documents:
 5. [CRM standard operating procedure (PDF)](5.%20Standard%20Operatig%20Procedure%20%28SOP%29%20CRM%20User_%281%29_JTL_TARGETED_REDACTIONS.pdf)
 6. [Wireframes — Balsamiq (PDF)](6.%20Wire%20Framing%20Using%20Balsamiq%20Cloud__JTL_TARGETED_REDACTIONS.pdf)
 7. [End-of-project report (PDF)](7.%20End%20of%20Project%20Report__JTL_TARGETED_REDACTIONS.pdf)
+8. [Use case specification (Markdown)](8.%20Use%20Case%20Specification%20-%20ActiveCampaign%20CRM.md)
+9. [UAT plan and 36-scenario test catalogue (Markdown)](9.%20UAT%20Plan%20and%20Test%20Catalogue%20-%20ActiveCampaign%20CRM.md)
 
 ## Anonymisation
 
