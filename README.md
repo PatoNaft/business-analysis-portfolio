@@ -21,9 +21,9 @@ My work connects business stakeholders, operational processes and technology tea
 
 ## Selected projects
 
-### 1. Pitman CRM Implementation — ActiveCampaign
+### 1. CRM Implementation — ActiveCampaign
 
-A CRM improvement project focused on moving marketing and sales activities from manual, spreadsheet-based processes towards a more structured ActiveCampaign workflow.
+Delivered an end-to-end CRM implementation project, leading the Business Analysis lifecycle to transition the organisation from a manual, Excel-based lead recording and sales management system to ActiveCampaign CRM.
 
 **Business analysis deliverables**
 - Business case and options assessment.
@@ -41,7 +41,7 @@ A CRM improvement project focused on moving marketing and sales activities from 
 - Actual cost reported as £100,550 against a £97,000 budget.
 - An 18% revenue-growth target was not yet measured at project closure.
 
-*These figures are presented as reported project outcomes, not as independently verified benefits. Supporting artefacts will be added only after confidentiality, personal-data and credential checks.*
+*These figures are presented as reported project outcomes, not as independently verified benefits. The organisation and individual names in the supporting project materials have been anonymised; names marked with an asterisk (*) are pseudonyms.*
 
 ### 2. Salesforce CRM and Business Process Transformation
 
@@ -58,7 +58,7 @@ See the links to my other repositories below.
 ```text
 business-analysis-portfolio/
 ├── README.md
-├── 01-pitman-crm-implementation/
+├── 01-activecampaign-crm-implementation/
 │   ├── README.md
 │   ├── 01-business-case/
 │   ├── 02-as-is-process-map/
