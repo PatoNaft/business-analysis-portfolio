@@ -23,9 +23,9 @@ Analyse the existing marketing-to-sales and lead qualification processes, identi
 |---|---|---|
 | AS-IS Process Catalogue | Overall process architecture and boundaries | Draft |
 | P01 — Marketing to Lead | Marketing activity, contact screening, capture, handover and weekly reporting | Draft v0.3 |
-| P02 — Lead to Qualified Distributor | Follow-up, escalation, Jotform questionnaire and commercial suitability review | Draft v0.1 |
-| Business Rules and Requirements | Candidate rules and requirements arising from discovery | Draft |
-| Open Questions and Validation Log | Unconfirmed details, assumptions and decisions required | Draft |
+| P02 — Lead to Qualified Distributor | Follow-up, escalation, Jotform questionnaire, commercial suitability and reconsideration | Draft v0.2 |
+| Business Rules and Requirements | Candidate rules and requirements arising from P01 and P02 discovery | Draft v0.2 |
+| Open Questions and Validation Log | Resolved discovery decisions and remaining validation items | Draft v0.2 |
 
 ## Process architecture
 
@@ -77,8 +77,8 @@ These names and roles are part of the fictional case-study scenario.
 
 ## Next analysis activities
 
-1. Validate P01 and P02 with the relevant simulated business stakeholders.
-2. Complete P03 — Qualified Distributor to Approved Customer.
+1. Review and validate the P01 and P02 drafts with the relevant simulated business stakeholders.
+2. Complete P03 — Qualified Distributor to Approved Customer, including KYC/KYB, compliance decisions and FreshPortal customer creation.
 3. Complete the remaining AS-IS process maps and supporting requirements.
 4. Build the AS-IS BPMN models and validate gateways, hand-offs, exceptions and ownership.
 5. Develop the TO-BE process and trace requirements to user stories and acceptance criteria.
