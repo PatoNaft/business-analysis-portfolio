@@ -26,18 +26,22 @@ This log separates confirmed discovery facts from details that remain unconfirme
 
 ## 3. P02 — Lead to Qualified Distributor
 
+**Resolved through discovery (11 December 2026):**
+- The three-month information period starts on the date MindDon first requests the required distributor information.
+- The TSM edits the original Jotform submission; Jotform retains the original answers and a full amendment history showing what changed, when and by whom.
+- Commercial suitability is assessed jointly by the TSM and Sales Director using a standardised form. Criteria are Pass/Fail and all criteria must pass for an overall suitable result.
+- Criteria cover financial strength, expected order volumes, market coverage/distribution capability, product varieties/requirements, storage capacity, years in business, potential revenue, credit rating or credit history, and business references.
+- A failed criterion may be reassessed after additional evidence or clarification; the TSM and Sales Director jointly approve the reassessment, retaining the original outcome.
+- For a commercially unsuitable prospect, the Sales Director recommends rejection and the CEO has final approval. An approved rejection is closed and retained.
+- A previously rejected prospect can be reconsidered through a new assessment. The Sales Director, CEO and Finance Director jointly review it; the CEO has final say. If approved, the prospect resumes at commercial assessment and then proceeds to KYC/KYB. If declined, a separate rejected record is created and linked to the original.
+
 | ID | Open question | Why it matters | Suggested owner |
 |---|---|---|---|
-| P02-OQ-001 | What event starts the three-month period: lead assignment, first contact, questionnaire issue or first request for information? | Determines a consistent closure deadline. | Sales Director |
-| P02-OQ-002 | Does the TSM update the original Jotform submission, or enter missing information into a separate record/document? | Determines system-of-record, integration and audit design. | TSM / Sales Director |
-| P02-OQ-003 | Can the TSM edit the original Jotform response, and is an audit history retained? | Establishes data integrity and evidence requirements. | Jotform administrator / IT |
 | P02-OQ-004 | What exact fields and evidence are mandatory in the distributor questionnaire? | Supports completeness rules and requirements. | Sales Director |
-| P02-OQ-005 | What commercial suitability criteria are applied by the TSM and Sales Director? | Enables consistent assessment and possible structured outcomes. | Sales Director |
-| P02-OQ-006 | Who makes the final decision when a prospect is commercially unsuitable, and what happens to the record? | Clarifies decision authority and exception path. | Sales Director |
 | P02-OQ-007 | What constitutes sufficient progress to stop the week-two/week-three escalation? | Defines escalation exit criteria. | Sales Director |
-| P02-OQ-008 | What is the formal method for the TSM to request reactivation, and what information does the Sales Director consider? | Supports auditable reactivation workflow. | Sales Director |
+| P02-OQ-008 | What is the formal method for the TSM to request reactivation of a lead closed for non-response? | Supports auditable reactivation workflow. | Sales Director |
 | P02-OQ-009 | Does the one-week follow-up expectation and three-month closure period use calendar days or working days? | Supports accurate deadline calculation. | Sales Director |
-| P02-OQ-010 | Does Jotform send a confirmation or notification to the distributor as well as the TSM? | Clarifies current communications and evidence of submission. | TSM / Jotform administrator |
+| P02-OQ-010 | Does Jotform send any confirmation or notification to the distributor as well as the TSM? | Clarifies current communications and evidence of submission. | TSM / Jotform administrator |
 
 ## 4. Confirmed facts to preserve
 
