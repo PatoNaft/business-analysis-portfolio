@@ -15,7 +15,7 @@ The simulated business currently relies on spreadsheets, email, WhatsApp and Jot
 
 ## Project objective
 
-Analyse the existing marketing-to-sales and lead qualification processes, identify control and information gaps, and develop a traceable basis for future CRM requirements and process design.
+Analyse and improve MindDon's end-to-end Lead-to-Cash business processes, from marketing and distributor acquisition through customer onboarding, opportunity management, order processing, fulfilment, invoicing and payment. Identify process inefficiencies, control gaps and information requirements, and develop a traceable foundation for a proposed Salesforce CRM solution integrated with the existing ERP.
 
 ## Current scope of published artefacts
 
