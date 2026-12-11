@@ -1,0 +1,88 @@
+# MindDon — Open Questions and Validation Log
+
+**Project reference:** MINDDON-CRM-001  
+**Version:** 0.1  
+**Status:** Draft — open items  
+**Date:** 11 December 2026
+
+> **Portfolio disclosure:** MindDon is a fictional business in a simulated portfolio case study. This log records discovery gaps and validation actions for the simulated project.
+
+## 1. Purpose
+
+This log separates confirmed discovery facts from details that remain unconfirmed. Open questions must be resolved before the relevant process, requirements or solution design is baselined.
+
+## 2. P01 — Marketing to Lead
+
+| ID | Open question | Why it matters | Suggested owner |
+|---|---|---|---|
+| P01-OQ-001 | What criteria does Marketing use to identify the appropriate distributor contact or decision-maker? | Defines the informal screening control and future data fields. | Marketing Director |
+| P01-OQ-002 | What happens when the person first encountered is not the correct contact? | Clarifies whether Marketing seeks a referral, records an unconfirmed contact or excludes it. | Marketing Director |
+| P01-OQ-003 | Which company and individual fields are mandatory in Excel? | Supports data profiling and target data model. | Marketing |
+| P01-OQ-004 | Does the one-week initial follow-up period mean calendar days or working days? | Required for consistent deadline measurement. | Sales Director |
+| P01-OQ-005 | What formula and attribution basis are used in the marketing ROI report? | Avoids designing inaccurate campaign ROI reporting. | Marketing Director |
+| P01-OQ-006 | Does Marketing receive feedback on lead qualification, conversion and resulting orders? | Determines how marketing contribution is measured. | Marketing Director / Sales Director |
+| P01-OQ-007 | Where and how is distributor ownership reassignment recorded? | Establishes the current audit and ownership history. | Sales Director |
+| P01-OQ-008 | What exact information and reporting period are included in the weekly leads report? | Defines the current reporting baseline. | Sales Director |
+
+## 3. P02 — Lead to Qualified Distributor
+
+| ID | Open question | Why it matters | Suggested owner |
+|---|---|---|---|
+| P02-OQ-001 | What event starts the three-month period: lead assignment, first contact, questionnaire issue or first request for information? | Determines a consistent closure deadline. | Sales Director |
+| P02-OQ-002 | Does the TSM update the original Jotform submission, or enter missing information into a separate record/document? | Determines system-of-record, integration and audit design. | TSM / Sales Director |
+| P02-OQ-003 | Can the TSM edit the original Jotform response, and is an audit history retained? | Establishes data integrity and evidence requirements. | Jotform administrator / IT |
+| P02-OQ-004 | What exact fields and evidence are mandatory in the distributor questionnaire? | Supports completeness rules and requirements. | Sales Director |
+| P02-OQ-005 | What commercial suitability criteria are applied by the TSM and Sales Director? | Enables consistent assessment and possible structured outcomes. | Sales Director |
+| P02-OQ-006 | Who makes the final decision when a prospect is commercially unsuitable, and what happens to the record? | Clarifies decision authority and exception path. | Sales Director |
+| P02-OQ-007 | What constitutes sufficient progress to stop the week-two/week-three escalation? | Defines escalation exit criteria. | Sales Director |
+| P02-OQ-008 | What is the formal method for the TSM to request reactivation, and what information does the Sales Director consider? | Supports auditable reactivation workflow. | Sales Director |
+| P02-OQ-009 | Does the one-week follow-up expectation and three-month closure period use calendar days or working days? | Supports accurate deadline calculation. | Sales Director |
+| P02-OQ-010 | Does Jotform send a confirmation or notification to the distributor as well as the TSM? | Clarifies current communications and evidence of submission. | TSM / Jotform administrator |
+
+## 4. Confirmed facts to preserve
+
+- Marketing uses several channels, including trade fairs, referrals, digital marketing, direct prospecting and agents/intermediaries.
+- At exhibitions, Marketing screens whether the individual is the appropriate distributor contact or decision-maker before treating the person as a confirmed contact for handover.
+- Marketing captures both company and individual contact details in Excel once the appropriate contact is confirmed.
+- Marketing sends the screened prospect list and follow-up plan to the Sales Director.
+- The Sales Director allocates each distributor organisation to one TSM and communicates the assignment by email.
+- The Sales Director decides and approves distributor ownership reassignment.
+- The TSM receives the company and contact details by email.
+- A weekly leads report is prepared and shared by the Sales Director using TSM feedback. It includes individual lead updates and overall numbers/commentary.
+- TSMs currently describe progress in their own words, including what the prospective client has said; no standardised lead status set is used.
+- The TSM is expected to make initial contact within one week.
+- Week two: Sales Director coaches the TSM; TSM remains responsible.
+- Week three: Sales Director and TSM undertake joint engagement if there is no progress; TSM remains record owner.
+- From week four: Sales Director takes operational charge until the three-month decision point; TSM remains record owner and is copied on all correspondence.
+- At the three-month point, Sales Director consults the TSM one final time and decides whether to close the lead if required information has not been provided.
+- Closed leads remain in the database; Sales Director approval is required for reactivation.
+- TSM sends the distributor an online Jotform questionnaire link by email.
+- Completed Jotform response is sent directly to the TSM.
+- TSM reviews the questionnaire for completeness.
+- If information is missing, TSM requests it by email and fills in the outstanding information. The exact record or system updated is not confirmed.
+- TSM and Sales Director jointly assess commercial suitability.
+- A commercially suitable prospect proceeds to formal KYC/KYB.
+
+## 5. Design decisions not yet made
+
+The following must not be treated as approved solution decisions:
+- Salesforce Lead versus Account conversion timing and detailed mapping.
+- Standardised future lead statuses.
+- Jotform integration approach and data scope.
+- Whether questionnaire response data is stored in Salesforce, Jotform or a controlled document repository.
+- Audit design for TSM amendments to questionnaire information.
+- Automated escalation and notification rules.
+- Exact calendar-day or working-day calculations.
+- Exact permissions and approvals for commercial disqualification and reactivation.
+- Campaign attribution and marketing ROI calculation.
+
+## 6. Validation approach
+
+For each question:
+1. Confirm the process owner and relevant stakeholder.
+2. Capture the answer and any supporting evidence.
+3. Update the relevant process document and register.
+4. Record the date and decision-maker.
+5. Reassess affected requirements and process maps.
+6. Mark the item closed only when the answer is sufficiently evidenced and accepted.
+
