@@ -1,8 +1,8 @@
 # MindDon — Open Questions and Validation Log
 
 **Project reference:** MINDDON-CRM-001  
-**Version:** 0.1  
-**Status:** Draft — open items  
+**Version:** 0.2  
+**Status:** Draft — open items (P02 discovery decisions updated)  
 **Date:** 11 December 2026
 
 > **Portfolio disclosure:** MindDon is a fictional business in a simulated portfolio case study. This log records discovery gaps and validation actions for the simulated project.
@@ -59,9 +59,12 @@ This log separates confirmed discovery facts from details that remain unconfirme
 - TSM sends the distributor an online Jotform questionnaire link by email.
 - Completed Jotform response is sent directly to the TSM.
 - TSM reviews the questionnaire for completeness.
-- If information is missing, TSM requests it by email and fills in the outstanding information. The exact record or system updated is not confirmed.
-- TSM and Sales Director jointly assess commercial suitability.
-- A commercially suitable prospect proceeds to formal KYC/KYB.
+- If information is missing, the TSM requests it by email and edits the original Jotform submission. Jotform retains the original answers and full amendment history.
+- TSM and Sales Director jointly assess commercial suitability using a standardised Pass/Fail form; all criteria must pass.
+- The agreed criteria include financial, commercial, operational, credit-history and reference checks.
+- Failed criteria may be reassessed following additional evidence, with joint TSM/Sales Director approval and history retained.
+- The Sales Director recommends rejection of commercially unsuitable prospects; the CEO has final approval. CEO-approved rejected records are retained.
+- Reconsideration of a previously rejected prospect requires a new assessment jointly reviewed by the Sales Director, CEO and Finance Director, with the CEO having final say.
 
 ## 5. Design decisions not yet made
 
@@ -73,7 +76,7 @@ The following must not be treated as approved solution decisions:
 - Audit design for TSM amendments to questionnaire information.
 - Automated escalation and notification rules.
 - Exact calendar-day or working-day calculations.
-- Exact permissions and approvals for commercial disqualification and reactivation.
+- Detailed handling of reactivation for leads closed due to non-response, separately from reconsideration of a commercially rejected prospect.
 - Campaign attribution and marketing ROI calculation.
 
 ## 6. Validation approach
