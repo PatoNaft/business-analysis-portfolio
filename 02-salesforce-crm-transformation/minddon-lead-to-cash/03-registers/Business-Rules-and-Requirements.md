@@ -51,11 +51,6 @@ IDs are retained from the working process documents. The complete project regist
 | MND-BR-103 | P02 | Where a prospect is commercially unsuitable, the Sales Director recommends rejection and the CEO has final approval. Once approved, the prospect is closed as rejected and the record is retained. | Pending |
 | MND-BR-104 | P02 | A previously rejected prospect may be reconsidered through a new commercial assessment. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final authority. An approved reconsideration proceeds from commercial assessment to KYC/KYB; an unsuccessful reconsideration is recorded as a separate rejected record linked to the original. | Pending |
 | MND-BR-099 | P02 | The three-month period for providing required distributor information starts on the date MindDon first requests that information. | Pending |
-| MND-BR-100 | P02 | The TSM updates the original Jotform submission with missing information received from the distributor; Jotform retains the original answers and a full amendment history identifying what changed, when and by whom. | Pending |
-| MND-BR-101 | P02 | The TSM and Sales Director jointly assess commercial suitability using a standardised form covering the agreed commercial criteria. Each criterion is Pass/Fail, and all criteria must pass for an overall suitable outcome. | Pending |
-| MND-BR-102 | P02 | A failed criterion may be reassessed when further evidence or clarification is received; the TSM and Sales Director jointly review the reassessment and the original result remains in the history. | Pending |
-| MND-BR-103 | P02 | Where a prospect is commercially unsuitable, the Sales Director recommends rejection and the CEO has final approval. Once approved, the prospect is closed as rejected and the record is retained. | Pending |
-| MND-BR-104 | P02 | A previously rejected prospect may be reconsidered through a new commercial assessment. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final authority. An approved reconsideration proceeds from commercial assessment to KYC/KYB; an unsuccessful reconsideration is recorded as a separate rejected record linked to the original. | Pending |
 
 ## 3. Candidate requirements
 
@@ -78,11 +73,6 @@ IDs are retained from the working process documents. The complete project regist
 | MND-REQ-073 | P02 | Record the joint commercial suitability assessment and its outcome. | Functional | High |
 | MND-REQ-074 | P02 | Track the three-month information deadline, closure consultation, closure decision, date and reason. | Functional / Audit | High |
 | MND-REQ-075 | P02 | Require Sales Director approval for reactivation of a lead closed for non-response and preserve the existing lead's history. | Workflow / Audit | High |
-| MND-REQ-076 | P02 | Support a standardised commercial suitability assessment with the agreed criteria and Pass/Fail outcomes. | Functional | High |
-| MND-REQ-077 | P02 | Retain supporting evidence and comments for each commercial suitability criterion. | Data / Audit | High |
-| MND-REQ-078 | P02 | Support reassessment of failed criteria following additional evidence and retain the assessment history. | Workflow / Audit | Medium |
-| MND-REQ-079 | P02 | Record the Sales Director's rejection recommendation, CEO decision and reason, and retain rejected prospect records. | Workflow / Audit | High |
-| MND-REQ-080 | P02 | Record reconsideration reviews by the Sales Director, CEO and Finance Director, identify the CEO's final decision, and link any separate rejected reconsideration record to the original prospect. | Workflow / Audit | Medium |
 | MND-REQ-076 | P02 | Support a standardised commercial suitability assessment with the agreed criteria and Pass/Fail outcomes. | Functional | High |
 | MND-REQ-077 | P02 | Retain supporting evidence and comments for each commercial suitability criterion. | Data / Audit | High |
 | MND-REQ-078 | P02 | Support reassessment of failed criteria following additional evidence and retain the assessment history. | Workflow / Audit | Medium |
