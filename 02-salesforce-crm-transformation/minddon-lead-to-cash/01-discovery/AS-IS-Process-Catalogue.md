@@ -22,7 +22,7 @@ The current business uses spreadsheets, email, WhatsApp, Jotform and FreshPortal
 | Process ID | Process name | Start | End | Status |
 |---|---|---|---|---|
 | P01 | Marketing to Lead | Marketing activity or prospect engagement | Screened distributor prospect handed to Sales Director for assignment | Documented draft v0.3 |
-| P02 | Lead to Qualified Distributor | TSM receives an assigned prospect | Prospect is commercially suitable and ready for formal KYC/KYB, or is closed | Documented draft v0.1 |
+| P02 | Lead to Qualified Distributor | TSM receives an assigned prospect | Prospect is commercially suitable and ready for formal KYC/KYB, or is closed | Documented draft v0.2 |
 | P03 | Qualified Distributor to Approved Customer | Commercially suitable prospect enters formal due diligence | Legal/Compliance clearance and customer creation in FreshPortal | Identified; detailed documentation outstanding |
 | P04 | Opportunity to Order | Approved distributor has a sales requirement | Finance creates an order in FreshPortal and TSM confirms it to the distributor | Identified; detailed documentation outstanding |
 | P05 | Order to Delivery, Invoice and Payment | Confirmed order and LC process | Distributor receipt/acceptance, invoice and payment reconciliation | Identified; detailed documentation outstanding |
@@ -63,11 +63,11 @@ Where required information is not provided within three months from the date it 
 
 ### P03 — Qualified Distributor to Approved Customer
 
-The formal onboarding process includes KYC/KYB and compliance review by Legal and Compliance, with high-risk cases escalated to the CEO for approval based on Legal/Compliance advice. Following the required clearance, Legal instructs Finance to create the customer in FreshPortal. Finance sets the credit limit and payment terms and the ERP generates the customer ID. Detailed process documentation is outstanding.
+The formal onboarding process includes KYC/KYB and compliance review by Legal and Compliance, with high-risk cases escalated to the CEO for approval based on Legal/Compliance advice. CEO approval does not override legal or sanctions prohibitions or replace any mandatory legal or compliance clearance. Following the required clearance, Legal instructs Finance to create the customer in FreshPortal. Finance sets the credit limit and payment terms and the ERP generates the customer ID. Detailed process documentation is outstanding.
 
 ### P04 — Opportunity to Order
 
-Sales determines commercial pricing and payment terms. The TSM prepares quotations and the Sales Director approves every quotation. The distributor issues a purchase order (PO); the TSM verifies it against the approved quotation. Finance performs a three-way commercial check of the order sheet, approved quotation and distributor PO before creating the order in FreshPortal. Detailed process documentation is outstanding.
+The Sales Director determines commercial pricing and payment terms. The TSM prepares quotations and the Sales Director approves every quotation. The distributor issues a purchase order (PO); the TSM verifies it against the approved quotation. Finance performs a three-way commercial check of the order sheet, approved quotation and distributor PO before creating the order in FreshPortal. Detailed process documentation is outstanding.
 
 ### P05 — Order to Delivery, Invoice and Payment
 
