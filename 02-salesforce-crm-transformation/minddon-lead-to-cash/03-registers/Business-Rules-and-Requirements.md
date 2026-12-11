@@ -50,7 +50,6 @@ IDs are retained from the working process documents. The complete project regist
 | MND-BR-102 | P02 | A failed criterion may be reassessed when further evidence or clarification is received; the TSM and Sales Director jointly review the reassessment and the original result remains in the history. | Pending |
 | MND-BR-103 | P02 | Where a prospect is commercially unsuitable, the Sales Director recommends rejection and the CEO has final approval. Once approved, the prospect is closed as rejected and the record is retained. | Pending |
 | MND-BR-104 | P02 | A previously rejected prospect may be reconsidered through a new commercial assessment. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final authority. An approved reconsideration proceeds from commercial assessment to KYC/KYB; an unsuccessful reconsideration is recorded as a separate rejected record linked to the original. | Pending |
-| MND-BR-099 | P02 | The three-month period for providing required distributor information starts on the date MindDon first requests that information. | Pending |
 
 ## 3. Candidate requirements
 
