@@ -1,7 +1,7 @@
 # P02 — Lead to Qualified Distributor (AS-IS)
 
 **Project reference:** MINDDON-CRM-001  
-**Version:** 0.1  
+**Version:** 0.2  
 **Status:** Draft — pending business validation  
 **Process owner:** Sales Director  
 **Business owner:** Pete Sinclair  
@@ -19,9 +19,10 @@ Document how MindDon currently follows up a distributor prospect assigned by the
 **Trigger:** A screened prospective distributor organisation and its contact details are assigned to a TSM by the Sales Director.
 
 **End states:**
-- The prospect is commercially suitable and proceeds to P03 — Qualified Distributor to Approved Customer for formal KYC/KYB.
-- The prospect is closed after failing to provide required information within the three-month period.
-- The prospect is found not commercially suitable and is handled through the relevant sales decision. The precise disqualification authority and record treatment require validation.
+- The prospect passes the commercial suitability assessment and proceeds to P03 — Qualified Distributor to Approved Customer for formal KYC/KYB.
+- The prospect is closed after failing to provide required information within the three-month period; the record is retained.
+- The prospect is assessed as commercially unsuitable, with rejection recommended by the Sales Director and subject to CEO approval.
+- A previously rejected prospect may be reconsidered through a new commercial assessment and the specific senior approval route described below.
 
 **Included:** Initial contact, meeting arrangement, escalation, Jotform questionnaire, completeness review, missing-information follow-up, commercial suitability review, three-month closure and reactivation.
 
@@ -34,7 +35,7 @@ Document how MindDon currently follows up a distributor prospect assigned by the
 | Territory Sales Manager (TSM) | Recorded owner of the distributor lead; makes initial contact; arranges meetings; sends Jotform questionnaire; checks completeness; requests missing information; updates questionnaire information; provides feedback. |
 | Sales Director | Coaches TSM in week two; participates in joint engagement in week three; takes operational charge from week four; reviews commercial suitability with TSM; decides closure after final consultation; approves reactivation. |
 | Prospective distributor | Engages with MindDon, completes Jotform questionnaire and provides required information/clarifications. |
-| Jotform | Online questionnaire platform; sends completed response directly to the TSM. |
+| Jotform | Online questionnaire platform; sends completed response directly to the TSM. Retains the original submission and full amendment history, including what changed, when and by whom. |
 
 ## 4. Detailed AS-IS process
 
@@ -69,17 +70,17 @@ The TSM reviews the submitted questionnaire to check whether the required inform
 If information is missing or incomplete:
 1. The TSM emails the prospective distributor requesting the missing information.
 2. The distributor supplies the outstanding information by email.
-3. The TSM fills in the missing information in the questionnaire information/record.
+3. The TSM edits the original Jotform submission to add the information received.
 
-The exact location where the TSM updates the information is not yet confirmed. It is not known whether the original Jotform submission is amended, a separate record is updated, or another document is maintained. The original response and subsequent TSM amendments should be distinguishable in any future solution.
+Jotform retains the original answers and a full amendment history showing what changed, when the change was made and who made it. This audit history is part of the current process and must be considered in any future integration or data-retention design.
 
 ### 4.5 Assess commercial suitability
 
-After the completeness review, the TSM and Sales Director review the questionnaire information together to determine whether the prospective distributor is commercially suitable for MindDon.
+After the completeness review, the TSM and Sales Director jointly assess commercial suitability using a standardised Commercial Suitability Assessment Form. The criteria cover financial strength, expected order volumes, market coverage and distribution capability, product varieties and requirements, storage and handling capacity, years in business, potential revenue, credit rating or credit history, and business references.
 
-If information remains incomplete or unclear, clarification is requested. The precise decision criteria and the formal outcomes for commercially unsuitable prospects require further validation.
+Each criterion is recorded as Pass or Fail, with supporting evidence. All criteria must pass for the overall assessment to be commercially suitable. If a criterion fails, the TSM may request additional evidence or clarification and the criterion may be reassessed. The TSM and Sales Director jointly review and approve the reassessment. The original result and subsequent reassessment history are retained.
 
-If the prospect is commercially suitable, it proceeds directly to formal KYC/KYB under P03.
+A commercially suitable prospect proceeds to formal KYC/KYB under P03. Where the assessment is commercially unsuitable, the Sales Director recommends rejection and the CEO has final approval. Once CEO-approved, the prospect is closed as rejected and its record is retained in the database.
 
 ### 4.6 Close leads that do not provide required information
 
@@ -87,7 +88,7 @@ If the prospective distributor fails to provide the required information within 
 
 The closed lead remains in the database. If the prospect subsequently re-engages, the existing record is retained and may be reactivated with Sales Director approval. A new duplicate lead should not be created for the same distributor relationship.
 
-The exact start event for the three-month period (for example, initial assignment, first contact, questionnaire issue or first request for information) has not been confirmed.
+The three-month period starts on the date MindDon first requests the required distributor information. The calendar-day versus working-day convention remains to be confirmed.
 
 ## 5. AS-IS process flow
 
@@ -120,7 +121,9 @@ flowchart TD
     V -->|Yes| W["Proceed to P03: Formal KYC/KYB"]
     V -->|Clarification needed| X["Request clarification"]
     X --> U
-    V -->|Not suitable| Y["Outcome/closure handling to be validated"]
+    V -->|Not suitable| Y["Sales Director recommends rejection"]
+    Y --> Y2["CEO makes final rejection decision"]
+    Y2 --> Y3["If approved, close as rejected and retain record"]
     L --> Z{"Required information received within three months?"}
     Z -->|Yes| U
     Z -->|No| AA["Sales Director consults TSM one final time"]
@@ -135,7 +138,7 @@ flowchart TD
     AH -->|No| AE
 ```
 
-*The flow is a working representation of the discovered process. The exact three-month clock start, commercially unsuitable outcome and location of TSM amendments require validation.*
+*The flow is a working representation of the discovered process. The calendar-day/working-day convention for the three-month period remains open for validation. Reconsideration of a previously rejected prospect is handled as a separate management decision path and is summarised below.*
 
 ## 6. Current systems and information flows
 
@@ -147,7 +150,7 @@ flowchart TD
 | Questionnaire completion | Online Jotform |
 | Submission routing | Completed response sent directly to TSM |
 | Missing-information requests | Email between TSM and prospective distributor |
-| Completion of missing information | TSM fills in outstanding information; exact record location to be confirmed |
+| Completion of missing information | TSM edits the original Jotform submission; full amendment history is retained |
 | Weekly lead monitoring | Sales Director's weekly report based on TSM feedback |
 
 ## 7. Draft business rules
@@ -165,9 +168,20 @@ flowchart TD
 | MND-BR-095 | A previously closed distributor lead may only be reactivated with Sales Director approval; the existing record should be reused. |
 | MND-BR-096 | A completed Jotform distributor questionnaire is routed directly to the responsible TSM. |
 | MND-BR-097 | The TSM reviews the submitted questionnaire for completeness before the commercial suitability assessment. |
-| MND-BR-098 | Where questionnaire information is missing, the TSM requests it by email and fills in the outstanding information. The system/location of the amendment requires validation. |
+| MND-BR-098 | Where questionnaire information is missing, the TSM requests it by email and updates the original Jotform submission. Jotform retains the amendment history. |
 
-All rules are candidate rules pending business validation and consolidation.
+| MND-BR-099 | P02 | The three-month period for providing required distributor information starts on the date MindDon first requests that information. | Pending |
+| MND-BR-100 | P02 | The TSM updates the original Jotform submission with missing information received from the distributor; Jotform retains the original answers and a full amendment history identifying what changed, when and by whom. | Pending |
+| MND-BR-101 | P02 | The TSM and Sales Director jointly assess commercial suitability using a standardised form covering the agreed commercial criteria. Each criterion is Pass/Fail, and all criteria must pass for an overall suitable outcome. | Pending |
+| MND-BR-102 | P02 | A failed criterion may be reassessed when further evidence or clarification is received; the TSM and Sales Director jointly review the reassessment and the original result remains in the history. | Pending |
+| MND-BR-103 | P02 | Where a prospect is commercially unsuitable, the Sales Director recommends rejection and the CEO has final approval. Once approved, the prospect is closed as rejected and the record is retained. | Pending |
+| MND-BR-104 | P02 | A previously rejected prospect may be reconsidered through a new commercial assessment. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final authority. An approved reconsideration proceeds from commercial assessment to KYC/KYB; an unsuccessful reconsideration is recorded as a separate rejected record linked to the original. | Pending |
+
+All rules are candidate rules pending business validation and consolidation. The discovery discussion has established the underlying business decisions; formal process-owner validation remains outstanding.
+
+### 7.1 Reconsideration of a previously rejected prospect
+
+A distributor previously rejected for commercial reasons may be reconsidered if circumstances change. A new commercial assessment is required; the original assessment and rejection remain available. The Sales Director, CEO and Finance Director jointly review the reconsideration, with the CEO having final say. If reconsideration is declined, a separate rejected record is created and linked to the original. If approved, the prospect continues from the commercial assessment stage and then proceeds to KYC/KYB; the original marketing lead-capture process is not repeated.
 
 ## 8. Candidate requirements
 
@@ -182,7 +196,13 @@ All rules are candidate rules pending business validation and consolidation.
 | MND-REQ-072 | The solution should preserve the original questionnaire submission and identify subsequent amendments, including who made them and when. |
 | MND-REQ-073 | The solution should record the joint commercial suitability assessment and its outcome. |
 | MND-REQ-074 | The solution should track the three-month information deadline, closure consultation, closure decision, date and reason. |
-| MND-REQ-075 | The solution should require Sales Director approval for reactivation and preserve the existing lead's history. |
+| MND-REQ-075 | The solution should require Sales Director approval for reactivation of a lead closed for non-response and preserve the existing lead's history. |
+
+| MND-REQ-076 | The solution should support a standardised commercial suitability assessment with the agreed criteria and Pass/Fail outcomes. | Functional | High |
+| MND-REQ-077 | The solution should retain supporting evidence and comments for each commercial suitability criterion. | Data / Audit | High |
+| MND-REQ-078 | The solution should support reassessment of failed criteria following additional evidence and retain the assessment history. | Workflow / Audit | Medium |
+| MND-REQ-079 | The solution should record the Sales Director's rejection recommendation, CEO decision and reason, and retain rejected prospect records. | Workflow / Audit | High |
+| MND-REQ-080 | The solution should record reconsideration reviews by the Sales Director, CEO and Finance Director, identify the CEO's final decision, and link any separate rejected reconsideration record to the original prospect. | Workflow / Audit | Medium |
 
 These are candidate requirements, not approved functional specifications. Jotform integration and the appropriate storage of questionnaire data must be assessed before solution design.
 
@@ -193,10 +213,10 @@ These are candidate requirements, not approved functional specifications. Jotfor
 | MND-GAP-006 | No standardised lead statuses are used in TSM feedback. | Progress is difficult to compare and report consistently. |
 | MND-GAP-007 | Operational responsibility changes during escalation while the TSM remains the record owner. | A future CRM must represent ownership and operational responsibility separately. |
 | MND-GAP-008 | Jotform response is routed directly to the TSM. | Management visibility may depend on email forwarding or manual updates. |
-| MND-GAP-009 | TSM fills in missing questionnaire information received by email. | Original customer-provided information and TSM-entered amendments may not be clearly distinguishable. |
-| MND-GAP-010 | Three-month clock start is not confirmed. | Closure decisions may be applied inconsistently. |
-| MND-GAP-011 | Commercial suitability criteria and disqualification authority are not fully documented. | Different decision-makers may apply inconsistent criteria. |
-| MND-GAP-012 | Reactivation is controlled by Sales Director but the request and approval record is not described. | Approval evidence and duplicate prevention may be difficult to demonstrate. |
+| MND-GAP-009 | TSM fills in missing questionnaire information received by email. | The future solution must preserve the original submission and the Jotform amendment audit history. |
+| MND-GAP-010 | The three-month period starts on the first request for required information; the calendar-day/working-day convention remains unconfirmed. | Closure decisions may be applied inconsistently if the day-count convention is not agreed. |
+| MND-GAP-011 | Commercial suitability now has defined criteria, Pass/Fail outcomes and a CEO rejection decision; formal validation and the assessment form itself remain outstanding. | A documented form and consistent use are needed. |
+| MND-GAP-012 | Reconsideration of commercially rejected prospects is distinct from reactivation of leads closed for non-response. | The future CRM must not treat these as the same process or approval route. |
 
 ## 10. Candidate performance measures
 
@@ -216,16 +236,11 @@ These are proposed measures, not confirmed existing KPIs.
 
 ## 11. Open questions for validation
 
-1. What event starts the three-month period: lead assignment, first contact, questionnaire issue or first request for information?
-2. Does the TSM update the original Jotform submission, or enter missing information into a separate record/document?
-3. Can the TSM edit the original Jotform response, and is an audit history retained?
-4. What exact fields and evidence are mandatory in the distributor questionnaire?
-5. What are the agreed commercial suitability criteria used by the TSM and Sales Director?
-6. Who makes the final decision when a prospect is commercially unsuitable, and what happens to the record?
-7. What constitutes sufficient progress to stop the week-two/week-three escalation?
-8. What is the formal method for the TSM to request reactivation, and what information does the Sales Director consider?
-9. Does the one-week follow-up expectation and three-month closure period use calendar days or working days?
-10. Does Jotform send any notification or confirmation to the distributor as well as the TSM?
+1. What exact fields and supporting evidence are mandatory in the Jotform distributor questionnaire?
+2. What constitutes sufficient progress to stop the week-two/week-three escalation?
+3. What is the formal method for the TSM to request reactivation of a lead closed for non-response?
+4. Does the one-week follow-up expectation and three-month closure period use calendar days or working days?
+5. Does Jotform send any notification or confirmation to the distributor as well as the TSM?
 
 ## 12. Business Analyst assessment
 
@@ -235,4 +250,4 @@ The future-state solution should preserve this distinction, record all intervent
 
 The Jotform-to-CRM integration should not be designed until the business confirms which questionnaire data must be stored in Salesforce, which system remains the authoritative questionnaire record, and how personal and commercially sensitive information will be protected.
 
-**Document status:** Draft v0.1 — based on discovery to 11 December 2026; pending review and validation by Sales Director and Business Owner.
+**Document status:** Draft v0.2 — updated following discovery to 11 December 2026; pending review and validation by Sales Director and Business Owner.
