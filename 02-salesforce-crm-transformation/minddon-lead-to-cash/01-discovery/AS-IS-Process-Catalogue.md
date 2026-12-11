@@ -1,7 +1,7 @@
 # MindDon — AS-IS Process Catalogue
 
 **Project reference:** MINDDON-CRM-001  
-**Version:** 0.1  
+**Version:** 0.2  
 **Status:** Draft — pending business validation  
 **Date:** 11 December 2026
 
@@ -55,9 +55,11 @@ The Sales Director prepares a weekly leads report from TSM feedback, including i
 
 The assigned TSM is expected to make initial contact within one week. During week two, the Sales Director coaches the TSM if the lead is not progressing. During week three, the Sales Director and TSM undertake a joint engagement if there is still no progress. From week four, the Sales Director takes operational charge of follow-up until the three-month point; the TSM remains the recorded owner and is copied on all correspondence.
 
-The TSM emails the prospect a Jotform questionnaire link. The completed response is routed directly to the TSM. The TSM checks completeness. Missing information is requested by email and the TSM fills in the outstanding information. The TSM and Sales Director then assess commercial suitability. A commercially suitable prospect proceeds to formal KYC/KYB.
+The TSM emails the prospect a Jotform questionnaire link. The completed response is routed directly to the TSM. The TSM checks completeness. Missing information is requested by email and entered by the TSM into the original Jotform submission; Jotform retains the original answers and full amendment history. The TSM and Sales Director jointly assess commercial suitability using a standardised Pass/Fail form covering financial strength, expected order volumes, market coverage, product requirements, storage capacity, years in business, potential revenue, credit rating/history and references. All criteria must pass. A failed criterion may be reassessed following additional evidence, with joint TSM/Sales Director approval.
 
-Where required information is not provided within three months, the Sales Director consults the TSM one final time and decides whether to close the lead. Closed leads remain in the database and require Sales Director approval for reactivation.
+A commercially unsuitable prospect is subject to a Sales Director rejection recommendation and CEO final approval; CEO-approved rejected records are retained. A previously rejected prospect may be reconsidered through a new assessment jointly reviewed by the Sales Director, CEO and Finance Director, with the CEO having final say. If approved, the prospect resumes at commercial assessment before KYC/KYB; if declined, a separate rejected record is created and linked to the original.
+
+Where required information is not provided within three months from the date it was first requested, the Sales Director consults the TSM one final time and decides whether to close the lead. Closed leads remain in the database and require Sales Director approval for reactivation.
 
 ### P03 — Qualified Distributor to Approved Customer
 
@@ -89,9 +91,11 @@ The distributor arranges a Letter of Credit (LC) after order confirmation and be
 - The Sales Director controls distributor reassignment, lead escalation, closure and reactivation approval.
 - Formal lead ownership and operational responsibility can differ during escalation.
 - Current lead updates are narrative and not based on standardised statuses.
-- The three-month closure rule exists, but the exact start date for the three-month clock needs confirmation.
+- The three-month closure period starts on the date MindDon first requests the required distributor information; calendar-day versus working-day calculation remains open.
 - FreshPortal remains the authoritative ERP customer master.
-- Jotform is used for distributor questionnaire collection; the handling and audit trail of TSM-entered amendments need clarification.
+- The TSM edits the original Jotform submission when adding missing information; Jotform retains original answers and a full amendment history.
+- Commercial suitability uses a standardised Pass/Fail assessment, with all criteria required to pass; failed criteria can be reassessed with additional evidence and joint TSM/Sales Director approval.
+- Commercial rejection requires a Sales Director recommendation and CEO final approval. Reconsideration of a previously rejected prospect follows a separate review involving the Sales Director, CEO and Finance Director, with CEO final authority.
 
 ## 8. Documentation status and limitations
 
