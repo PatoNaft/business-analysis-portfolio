@@ -100,22 +100,25 @@ The Sales Director decides and approves any transfer of a distributor from one T
 flowchart TD
     A([Start]) --> B["Marketing plans and undertakes activity"]
     B --> C["Engage potential business contacts"]
-    C --> D["Collect business cards/contact details"]
-    D --> E{"Is this the appropriate distributor contact or decision-maker?"}
-    E -->|Not confirmed| F["Further identify the appropriate contact"]
-    F --> E
-    E -->|Confirmed| G["Capture company and individual details in Excel"]
-    G --> H["Prepare campaign/event performance report"]
-    H --> I["Prepare screened contact list and follow-up plan"]
-    I --> J["Email list and plan to Sales Director"]
-    J --> K["Sales Director reviews prospect"]
-    K --> L["Assign distributor to one TSM"]
-    L --> M["Email company and contact details to TSM"]
-    M --> N["TSM owns distributor lead and makes initial contact"]
-    N --> O["TSMs provide individual updates and overall feedback"]
-    O --> P["Sales Director prepares weekly leads report"]
-    P --> Q["Sales Director checks follow-up timelines"]
-    Q --> R([Handover to P02: Lead to Qualified Distributor])
+    C --> D["Capture prospect contact information"]
+    D --> E{"For exhibition contacts: is this the appropriate distributor contact or decision-maker?"}
+    E -->|Yes / confirmed| F["Capture company and individual details in Excel"]
+    E -->|No / not confirmed| G["Handling of unsuitable contact — process to be confirmed"]
+    G --> H["Screened contact and prospect information available"]
+    F --> H
+    H --> I["Prepare campaign/event performance report for Marketing Director and Sales Director"]
+    H --> J["Prepare screened prospect list and follow-up plan"]
+    I --> K["Send campaign/event report"]
+    J --> L["Email screened list and follow-up plan to Sales Director"]
+    K --> M["Sales Director reviews prospect"]
+    L --> M
+    M --> N["Assign distributor to one TSM"]
+    N --> O["Email company and contact details to TSM"]
+    O --> P["TSM owns distributor lead and makes initial contact"]
+    P --> Q["TSMs provide individual updates and overall feedback"]
+    Q --> R["Sales Director prepares weekly leads report"]
+    R --> S["Sales Director checks follow-up timelines"]
+    S --> T([Handover to P02: Lead to Qualified Distributor])
 ```
 
 ## 7. Current systems and records
