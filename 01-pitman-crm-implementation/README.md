@@ -1,43 +1,41 @@
-# Pitman CRM Implementation — ActiveCampaign
+# CRM Implementation — ActiveCampaign | Business Analyst
 
 ## Project overview
 
-This case study documents a CRM improvement project intended to move marketing and sales activities from manual, spreadsheet-based processes towards a more structured workflow using ActiveCampaign.
+Delivered an end-to-end CRM implementation project, leading the Business Analysis lifecycle to transition the organisation from a manual, Excel-based lead recording and sales management system to ActiveCampaign CRM.
 
-## Business Analysis contribution and artefacts
+The project replaced a legacy approach in which leads were manually recorded and sales opportunities managed through spreadsheets, establishing a more structured approach to lead management and sales operations.
 
-The portfolio is organised around these project deliverables:
+## Business Analysis activities and deliverables
 
-1. Business case and options assessment.
+- **Business case development:** Established the rationale for CRM implementation and the transition from spreadsheet-based processes.
+- **Requirements elicitation and analysis:** Engaged stakeholders to identify business needs, functional requirements and opportunities for process improvement.
+- **Process analysis and modelling:** Analysed and documented AS-IS processes and designed TO-BE workflows using BPMN to define improved lead management and sales processes.
+- **Solution evaluation:** Evaluated the proposed CRM solution against business requirements and documented the solution approach.
+- **Implementation documentation:** Produced key artefacts, including process maps, UML use-case diagrams, CRM standard operating procedures and wireframes.
+- **Implementation and data migration:** Supported CRM implementation and customer data migration from Excel into ActiveCampaign.
+- **User Acceptance Testing:** Coordinated and documented UAT, assessing solution performance against defined requirements and recording test outcomes.
+- **Project closure:** Contributed to implementation evaluation, lessons learned and end-of-project reporting.
+
+## Key outcome
+
+Supported the transition from fragmented, manual spreadsheet-based lead management to a centralised CRM platform, providing a more structured foundation for customer relationship management and sales operations.
+
+## Project artefacts
+
+The supporting portfolio pack comprises:
+1. Business case.
 2. AS-IS process map (BPMN).
 3. TO-BE process map (BPMN).
 4. UML use-case diagram.
-5. Website / user-interface wireframes.
-6. CRM operating procedure.
-7. Project closure report and lessons learned.
+5. CRM standard operating procedure.
+6. Wireframes.
+7. End-of-project report.
 
-## Reported outcomes
+## Anonymisation
 
-- 30 of 36 UAT tests passed (83%).
-- Customer database migrated from Excel into ActiveCampaign.
-- Delivery completed three days later than planned.
-- Actual project cost reported as £100,550 against a £97,000 budget.
-- The 18% revenue-growth target had not been measured at project closure.
+The organisation and individual names in the supporting project materials have been anonymised. Names marked with an asterisk (*) are pseudonyms and are not real names. Actual login credentials and account-specific access details have been removed.
 
-These figures are transcribed from the project summary previously reviewed and should be checked against the source report before public use.
+## Project context
 
-## Artefact publication status
-
-The original project documents are not included at this stage. Before publishing, review each artefact for credentials, personal data, customer information, internal correspondence, signatures, confidential commercial information and document markings. Confirm that public sharing is permitted. Do not publish an unredacted SOP containing login details; change any genuine exposed credentials that remain active.
-
-## Analysis narrative
-
-For each artefact, the final public case study should explain:
-- The business issue and why change was required.
-- The stakeholders and requirements considered.
-- The AS-IS process problems and their evidence.
-- The TO-BE process and design rationale.
-- How the proposed CRM workflow supports users.
-- UAT findings, delivery variances and lessons learned.
-
-*This page is a project index and initial case-study outline. It does not replace the original project evidence.*
+This case study presents practical Business Analysis work across the project lifecycle. Project figures and outcomes are reported as documented in the project closure materials; they should not be interpreted as independently audited benefits.
