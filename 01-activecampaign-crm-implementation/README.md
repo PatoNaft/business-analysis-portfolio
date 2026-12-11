@@ -23,14 +23,15 @@ Supported the transition from fragmented, manual spreadsheet-based lead manageme
 
 ## Project artefacts
 
-The supporting portfolio pack comprises:
-1. Business case.
-2. AS-IS process map (BPMN).
-3. TO-BE process map (BPMN).
-4. UML use-case diagram.
-5. CRM standard operating procedure.
-6. Wireframes.
-7. End-of-project report.
+The supporting portfolio pack comprises the following anonymised documents:
+
+1. [Business case (PDF)](1.%20Business%20Case%20-%20Pitman%20CRM%20Business%20Case_%281%29_JTL_TARGETED_REDACTIONS.pdf)
+2. [AS-IS process map — BPMN (PDF)](2.%20AS%20IS%20Swimlane%20Diagram%20%28BPMN%29_%282%29_JTL_TARGETED_REDACTIONS.pdf)
+3. [TO-BE process map — BPMN (PDF)](3.%20TO%20BE%20Swimlane%20Diagram%20%28BPMN%29__JTL_TARGETED_REDACTIONS.pdf)
+4. [UML use-case diagram (PDF)](4.%20Use%20Case%20Diagram%20using%20Unified%20Modelling%20Language%20%28UML%29__JTL_TARGETED_REDACTIONS.pdf)
+5. [CRM standard operating procedure (PDF)](5.%20Standard%20Operatig%20Procedure%20%28SOP%29%20CRM%20User_%281%29_JTL_TARGETED_REDACTIONS.pdf)
+6. [Wireframes — Balsamiq (PDF)](6.%20Wire%20Framing%20Using%20Balsamiq%20Cloud__JTL_TARGETED_REDACTIONS.pdf)
+7. [End-of-project report (PDF)](7.%20End%20of%20Project%20Report__JTL_TARGETED_REDACTIONS.pdf)
 
 ## Anonymisation
 
