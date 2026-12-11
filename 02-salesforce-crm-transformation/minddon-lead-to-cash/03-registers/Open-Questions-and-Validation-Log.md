@@ -40,8 +40,9 @@ This log separates confirmed discovery facts from details that remain unconfirme
 | P02-OQ-004 | What exact fields and evidence are mandatory in the distributor questionnaire? | Supports completeness rules and requirements. | Sales Director |
 | P02-OQ-007 | What constitutes sufficient progress to stop the week-two/week-three escalation? | Defines escalation exit criteria. | Sales Director |
 | P02-OQ-008 | What is the formal method for the TSM to request reactivation of a lead closed for non-response? | Supports auditable reactivation workflow. | Sales Director |
-| P02-OQ-009 | Does the one-week follow-up expectation and three-month closure period use calendar days or working days? | Supports accurate deadline calculation. | Sales Director |
+| P02-OQ-009 | Does the three-month closure period use calendar days or working days? | Supports accurate calculation of the non-response closure deadline. | Sales Director |
 | P02-OQ-010 | Does Jotform send any confirmation or notification to the distributor as well as the TSM? | Clarifies current communications and evidence of submission. | TSM / Jotform administrator |
+| P02-OQ-011 | What happens if the CEO does not approve the Sales Director's recommendation to reject a commercially unsuitable prospect? | Defines the decision outcome and next action so the process can be completed consistently. | CEO / Sales Director |
 
 ## 4. Confirmed facts to preserve
 
