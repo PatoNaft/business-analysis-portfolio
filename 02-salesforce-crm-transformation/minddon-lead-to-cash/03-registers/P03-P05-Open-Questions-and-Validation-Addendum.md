@@ -26,7 +26,7 @@ This addendum supplements the existing P01/P02 validation log. Questions are int
 
 | ID | Open question | Why it matters | Suggested owner |
 |---|---|---|---|
-| P04-OQ-001 | How are quotation-specific payment terms checked against Finance Director-approved customer credit/payment terms? | Prevents conflicting terms. | Sales Director / Finance Director |
+| P04-OQ-001 | What detailed workflow, evidence and status control are required to record a quote/order hold and the joint resolution of conflicting quotation and approved credit terms? | Prevents conflicting terms. | Sales Director / Finance Director |
 | P04-OQ-002 | Does every revised quotation require fresh Sales Director approval, including administrative corrections? | Defines approval/version control. | Sales Director |
 | P04-OQ-003 | How are opportunities and early requirements tracked before quotation? | Establishes pipeline baseline. | Sales Director |
 | P04-OQ-004 | What is the current quotation template and which fields are mandatory? | Supports process/data analysis. | Sales Director |
