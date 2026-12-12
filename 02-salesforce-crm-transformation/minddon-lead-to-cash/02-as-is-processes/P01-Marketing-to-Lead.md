@@ -1,7 +1,7 @@
 # P01 — Marketing to Lead (AS-IS)
 
 **Project reference:** MINDDON-CRM-001  
-**Version:** 0.3  
+**Version:** 0.4  
 **Status:** Draft — pending business validation  
 **Process owner:** Marketing Director  
 **Business owner:** Pete Sinclair  
@@ -127,7 +127,7 @@ No integrated CRM currently connects campaign activity, distributor organisation
 | ID | Draft rule |
 |---|---|
 | MND-BR-076 | Exhibition contacts are screened to establish whether the individual is the appropriate distributor contact or a relevant decision-maker before being treated as a confirmed contact for Sales handover. |
-| MND-BR-088 | Where an individual contact cannot be verified, retain the prospective distributor company record but remove the unverified individual's contact details; a later verified contact may be linked to the retained company. |
+| MND-BR-075 | Where an individual contact cannot be verified, retain the prospective distributor company record but remove the unverified individual's contact details; a later verified contact may be linked to the retained company. |
 | MND-BR-077 | Once the appropriate contact is confirmed, Marketing captures and updates both the distributor organisation details and the individual's contact details in Excel. |
 | MND-BR-078 | Marketing sends the screened prospect list and follow-up plan to the Sales Director. |
 | MND-BR-079 | The Sales Director allocates each distributor prospect to a TSM based on territory or prospect size. |
