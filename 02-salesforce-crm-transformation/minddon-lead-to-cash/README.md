@@ -78,3 +78,14 @@ Future Salesforce integrations, workflow automation, migration and data storage 
 - Separate operational order completion from invoice issuance and payment reconciliation.
 - Treat the TO-BE design as a working baseline subject to future review and technical validation.
 - Do not publish real customer information, personal data, confidential records or credentials.
+
+
+## Contact
+
+- **Email:** [patrick_ogangah@outlook.com](mailto:patrick_ogangah@outlook.com)
+- **LinkedIn:** [linkedin.com/in/patrick-ogangah](https://www.linkedin.com/in/patrick-ogangah/)
+- **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
+
+---
+
+[← Back to Salesforce portfolio](../README.md) · [Back to main portfolio](../../README.md)
