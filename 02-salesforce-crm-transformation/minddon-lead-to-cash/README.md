@@ -22,14 +22,14 @@ Analyse and improve MindDon's end-to-end Lead-to-Cash business processes, from m
 | Artefact | Description | Status |
 |---|---|---|
 | AS-IS Process Catalogue | Process architecture, boundaries and hand-offs | Draft |
-| P01 — Marketing to Lead | Marketing, screening, capture and TSM handover | AS-IS draft |
+| P01 — Marketing to Lead | Marketing, screening, capture and TSM handover | AS-IS draft v0.4; boundary updated, pending business validation |
 | P02 — Lead to Qualified Distributor | Follow-up, questionnaire, suitability and reconsideration | AS-IS draft |
 | P02 TO-BE Process Design | Proposed Salesforce-supported qualification process, data model, automation and controls | Approved working baseline; subject to future review |
 | P02 TO-BE BPMN | Editable Draw.io process map | Approved working baseline; subject to future review |
 | P02 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 22 UAT scenarios | Approved working baseline; subject to future review |
-| P03 TO-BE Process Design | Proposed onboarding workflow, status model, data model, controls and system boundaries | Proposed working design; validation required |
+| P03 TO-BE Process Design | Proposed onboarding workflow, status model, data model, controls and system boundaries | Updated for confirmed decisions; remaining validation required |
 | P03 TO-BE BPMN | Editable Draw.io process map | Proposed working design; validation required |
-| P03 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 28 UAT scenarios | Proposed working design; validation required |
+| P03 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 29 UAT scenarios | Proposed working design; validation required |
 | P04 TO-BE Process Design | Opportunity, quotation, PO validation, Finance checks and ERP order handoff | Approved working baseline; subject to future review |
 | P04 TO-BE BPMN | Editable Draw.io process map | Approved working baseline; subject to future review |
 | P04 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 28 UAT scenarios | Approved working baseline; subject to future review |
