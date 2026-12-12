@@ -1,7 +1,7 @@
 # P03 — Qualified Distributor to Approved Customer (AS-IS)
 
 **Project reference:** MINDDON-CRM-001  
-**Version:** 0.2  
+**Version:** 0.3  
 **Status:** Draft — pending business validation  
 **Process owner:** Legal / Compliance (joint due diligence); Finance (customer master)  
 **Date:** 11 December 2026
@@ -63,7 +63,7 @@ Supporting documents are stored in SharePoint. The signed assessment form and em
 19. Finance checks FreshPortal for an existing customer before creating a new record. Customer records must be unique.
 20. Customer master details include registered company name and registration number, country, business address, tax/VAT number, contact details, bank details, credit assessment and approved payment terms.
 21. The Finance Director has final authority to approve the credit limit and customer payment terms. The CEO is informed; this is notification, not approval.
-22. The exact sequence of Finance Director credit approval relative to customer creation is not confirmed. Do not assume customer activation or trading can occur before the required credit decision.
+22. Customer creation and Finance Director credit approval are separate milestones. The customer must remain blocked from trading and order placement until the Finance Director's credit decision and approved terms are recorded. Customer creation alone does not confer trading authority.
 23. FreshPortal generates the customer ID. Finance emails the ID and approved terms to Sales.
 24. The Sales Director notifies the responsible TSM that the distributor is ready to place orders.
 
@@ -101,7 +101,7 @@ P03 candidate rules: MND-BR-105–119. Candidate requirements: MND-REQ-081–092
 - What happens if the Sales Director does not approve a standard/medium-risk application?
 - What evidence and rationale must be retained for each approval?
 - What are SharePoint retention periods and access permissions?
-- Does Finance Director credit approval happen before customer creation, during creation or immediately afterwards?
+- What FreshPortal status, permissions or operational control will ensure a newly created customer remains blocked from trading until the Finance Director's credit decision and terms are recorded?
 - How does Finance handle a duplicate or conflicting FreshPortal record?
 - Which customer fields are mandatory and how are they validated?
 - What evidence of clearance is required before Legal instructs Finance?
