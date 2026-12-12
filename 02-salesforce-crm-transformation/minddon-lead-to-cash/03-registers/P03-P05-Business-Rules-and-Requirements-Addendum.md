@@ -25,7 +25,7 @@
 | MND-BR-116 | P03 | Finance checks FreshPortal for an existing customer before creating a new record; customer records must be unique. | Pending |
 | MND-BR-117 | P03 | Finance Director has final authority to approve customer credit limits and payment terms; CEO is informed. | Pending |
 | MND-BR-118 | P03 | FreshPortal is the authoritative customer master and generates the customer ID. | Pending |
-| MND-BR-119 | P03 | Customer creation and Finance Director credit approval are separate milestones; the customer must remain blocked from trading and order placement until credit approval and terms are recorded. | Pending |
+| MND-BR-153 | P03 | Customer creation and Finance Director credit approval are separate milestones; the customer must remain blocked from trading and order placement until credit approval and terms are recorded. | Pending |
 | MND-BR-119 | P03 | KYC/KYB supporting documents are stored in SharePoint; signed assessment and email confirmation evidence the outcome. | Pending |
 | MND-BR-120 | P04 | Sales Director determines quotation pricing using product variety/grade, volume/discount, seasonal availability/market and negotiated customer prices. | Pending |
 | MND-BR-121 | P04 | Sales Director determines quotation-specific commercial payment terms. | Pending |
@@ -36,7 +36,7 @@
 | MND-BR-126 | P04 | Finance creates the FreshPortal order only after the three-way check is satisfactory. | Pending |
 | MND-BR-127 | P04 | Finance communicates the FreshPortal order reference to the TSM, who confirms the order to the distributor. | Pending |
 | MND-BR-128 | P04 | Finance Director-approved customer credit/payment terms are distinct from Sales Director-determined quotation terms. | Pending |
-| MND-BR-130 | P04 | A conflict between quotation-specific payment terms and approved customer credit/payment terms places the quote/order on hold until the Sales Director and Finance Director resolve it; no informal override is permitted. | Pending |
+| MND-BR-154 | P04 | A conflict between quotation-specific payment terms and approved customer credit/payment terms places the quote/order on hold until the Sales Director and Finance Director resolve it; no informal override is permitted. | Pending |
 | MND-BR-129 | P04 | A quotation revision arising from a PO discrepancy follows the applicable quotation approval process. | Pending |
 | MND-BR-130 | P04 | TSM resolves PO discrepancies before submitting the order for Finance's three-way check. | Pending |
 | MND-BR-131 | P04 | Order sheet, approved quotation and distributor PO must agree before ERP order creation. | Pending |
@@ -112,7 +112,7 @@
 | MND-REQ-124 | P05 | Maintain distinct events for LC acceptance, sourcing authorisation, quality release, order completion, invoice issuance and payment reconciliation. | Data/Workflow | High |
 
 ## 3. Register management
-- P01 rules MND-BR-076–086 and requirements MND-REQ-059–065 remain in the existing master register.
+- P01 rules MND-BR-075–079 and MND-BR-081–084, and requirements MND-REQ-059 and MND-REQ-065, remain in the existing master register. P02 follow-up/reporting rules MND-BR-080 and MND-BR-085–104 and requirements MND-REQ-060–064 and MND-REQ-066–080 remain in the master register.
 - P02 rules MND-BR-087–104 and requirements MND-REQ-066–080 remain in the existing master register.
 - This addendum continues the sequence without reusing P01/P02 IDs.
 - These are candidate statements, not approved TO-BE functionality. Validate, prioritise and trace them to process steps and acceptance criteria before baselining.
