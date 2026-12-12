@@ -1,7 +1,7 @@
 # P04 — Opportunity to Order (AS-IS)
 
 **Project reference:** MINDDON-CRM-001  
-**Version:** 0.2  
+**Version:** 0.3  
 **Status:** Draft — pending business validation  
 **Process owner:** Sales Director  
 **Date:** 11 December 2026
@@ -29,7 +29,7 @@ The Sales Director determines pricing considering product variety/grade, volume 
 
 The TSM prepares the quotation. The Sales Director approves every quotation regardless of value. The CEO does not approve quotations under the current process.
 
-**Authority distinction:** The Sales Director's authority over quotation-specific terms is separate from the Finance Director's authority in P03 to approve customer credit limits and customer payment terms. The reconciliation between these two sets of terms remains open. The Sales Director must not be assumed to override Finance Director-approved customer credit arrangements.
+**Authority distinction:** The Sales Director's authority over quotation-specific terms is separate from the Finance Director's authority in P03 to approve customer credit limits and customer payment terms. Where quotation-specific payment terms conflict with Finance Director-approved customer credit/payment terms, the quote/order is held pending resolution by the Sales Director and Finance Director. The Sales Director must not override Finance Director-approved customer credit arrangements.
 
 ## 4. Detailed AS-IS process
 
@@ -93,11 +93,11 @@ P04 candidate rules: MND-BR-120–132. Candidate requirements: MND-REQ-093–104
 - How are quotation versions and approval evidence retained?
 - Are there exceptional discount/margin rules beyond Sales Director approval of every quotation?
 - Does every revised quotation require fresh Sales Director approval?
-- How are quotation terms checked against Finance Director-approved customer credit/payment terms?
+- What detailed workflow, evidence and status control are required to record a quote/order hold and the joint resolution of conflicting quotation and approved credit terms?
 - What fields are mandatory in the Excel order sheet?
 - What is the return/rework process when Finance identifies a mismatch?
 - When and by whom is the expected shipment/delivery date confirmed?
 - How are changes handled after PO acceptance or ERP order creation?
 
 ## 10. Validation note
-Do not merge the P03 Finance Director customer-credit decision with the P04 Sales Director quotation decision. Validate the interaction with both authorities before TO-BE design.
+Do not merge the P03 Finance Director customer-credit decision with the P04 Sales Director quotation decision. The hold-and-resolution control is confirmed; detailed evidence and workflow remain subject to validation.
