@@ -22,7 +22,7 @@ This log separates confirmed discovery facts from details that remain unconfirme
 | P01-OQ-005 | What formula and attribution basis are used in the marketing ROI report? | Avoids designing inaccurate campaign ROI reporting. | Marketing Director |
 | P01-OQ-006 | Does Marketing receive feedback on lead qualification, conversion and resulting orders? | Determines how marketing contribution is measured. | Marketing Director / Sales Director |
 | P01-OQ-007 | Where and how is distributor ownership reassignment recorded? | Establishes the current audit and ownership history. | Sales Director |
-| P01-OQ-008 | What exact information and reporting period are included in the weekly leads report? | Defines the current reporting baseline. | Sales Director |
+
 
 ## 3. P02 — Lead to Qualified Distributor
 
@@ -43,6 +43,7 @@ This log separates confirmed discovery facts from details that remain unconfirme
 | P02-OQ-009 | Does the three-month closure period use calendar days or working days? | Supports accurate calculation of the non-response closure deadline. | Sales Director |
 | P02-OQ-010 | Does Jotform send any confirmation or notification to the distributor as well as the TSM? | Clarifies current communications and evidence of submission. | TSM / Jotform administrator |
 | P02-OQ-011 | What happens if the CEO does not approve the Sales Director's recommendation to reject a commercially unsuitable prospect? | Defines the decision outcome and next action so the process can be completed consistently. | CEO / Sales Director |
+| P02-OQ-012 | What exact fields, narrative commentary and reporting period are included in the weekly leads report? | Defines the current P02 monitoring/reporting baseline and future CRM reporting requirements. | Sales Director |
 
 ## 4. Confirmed facts to preserve
 
