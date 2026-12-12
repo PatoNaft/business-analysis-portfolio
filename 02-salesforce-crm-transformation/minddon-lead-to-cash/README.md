@@ -2,7 +2,7 @@
 
 **Project reference:** MINDDON-CRM-001  
 **Case-study type:** Simulated portfolio project  
-**Status:** AS-IS analysis and selected TO-BE design — working baseline approved subject to future review  
+**Status:** Portfolio BA design package complete — working baselines documented; implementation validation outstanding  
 **Last updated:** 12 December 2026
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
@@ -82,6 +82,22 @@ Future Salesforce integrations, workflow automation, migration and data storage 
 - [P03–P05 Business Rules and Requirements Addendum](03-registers/P03-P05-Business-Rules-and-Requirements-Addendum.md)
 - [Open Questions and Validation Log](03-registers/Open-Questions-and-Validation-Log.md)
 - [P03–P05 Open Questions Addendum](03-registers/P03-P05-Open-Questions-and-Validation-Addendum.md)
+
+## Project closure and limitations
+
+**Portfolio phase status:** Complete — the P01–P05 AS-IS process set, selected TO-BE designs, BPMN maps, requirements, user stories, acceptance criteria, planned UAT scenarios, business-rule register and validation logs have been assembled and quality-checked as a simulated Business Analysis portfolio package.
+
+**Closure boundary:** This closes the portfolio's analysis and design documentation phase. It does not represent formal approval by a real client, a completed Salesforce implementation, a live FreshPortal integration, executed UAT or production deployment.
+
+**Outstanding implementation-entry actions:**
+- Obtain business-owner and process-owner validation of the AS-IS baselines and proposed TO-BE controls.
+- Resolve remaining P01–P05 open questions and approve the detailed requirements baseline.
+- Confirm Salesforce edition, licences, object/automation capabilities, security and data-protection controls.
+- Confirm FreshPortal API/event capability, integration design, test approach and error/reconciliation controls.
+- Confirm records retention, evidence access, jurisdiction-specific compliance requirements and operational ownership.
+- Build the solution, migrate/cleanse data, execute planned UAT, resolve defects and obtain formal acceptance before go-live.
+
+The open-questions registers remain active as implementation-entry dependencies. Their presence does not prevent closure of this simulated portfolio documentation phase.
 
 ## Analysis principles
 - Distinguish confirmed current-state facts from assumptions and TO-BE recommendations.
