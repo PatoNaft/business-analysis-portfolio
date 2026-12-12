@@ -145,6 +145,7 @@
 | P03-UAT-026 | Review audit history after reassessment and approval | Previous outcomes, signatories and status changes remain traceable |
 | P03-UAT-027 | Integration call fails during customer creation | Error is logged; no false success/readiness status is displayed |
 | P03-UAT-028 | CRM detects possible duplicate Account | Conversion/onboarding is held for agreed duplicate resolution |
+| P03-UAT-029 | Sales Director declines a Standard- or Medium-risk application | Application is rejected and closed; decision rationale, approver and date are retained |
 
 ## 5. Traceability summary
 
