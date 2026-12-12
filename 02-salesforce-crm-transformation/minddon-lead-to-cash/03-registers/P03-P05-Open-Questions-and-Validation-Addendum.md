@@ -11,10 +11,10 @@ This addendum supplements the existing P01/P02 validation log. Questions are int
 
 | ID | Open question | Why it matters | Suggested owner |
 |---|---|---|---|
-| P03-OQ-001 | Does Finance Director credit approval happen before customer creation, during creation or immediately afterwards? | Establishes sequence and prevents use before credit approval. | Finance Director |
+| P03-OQ-001 | What evidence, status control and operational steps are required to keep a newly created FreshPortal customer blocked from trading until Finance Director credit approval and terms are recorded? | Prevents customer creation from being mistaken for trading authority. | Finance Director |
 | P03-OQ-002 | What objective criteria and thresholds define standard, medium and high risk? | Makes risk classification consistent. | Legal / Compliance |
 | P03-OQ-003 | Who owns Further Verification Required cases and what are the target timeframes? | Defines case ownership and service expectations. | Legal / Compliance |
-| P03-OQ-004 | What happens if Sales Director does not approve a standard/medium-risk application? | Completes the approval path. | Sales Director |
+| P03-OQ-004 | What evidence and rationale must be retained when the Sales Director rejects a Standard/Medium-risk application? | Supports auditability of the terminal decision. | Sales Director |
 | P03-OQ-005 | What evidence and rationale must be retained for each approval? | Supports auditability. | Legal / Compliance |
 | P03-OQ-006 | What are SharePoint retention periods and access permissions for KYC/KYB documents? | Supports privacy, security and records management. | Legal / DPO / IT |
 | P03-OQ-007 | How does Finance handle a potential duplicate or conflicting FreshPortal record? | Prevents duplicate customer masters. | Finance |
@@ -57,5 +57,17 @@ This addendum supplements the existing P01/P02 validation log. Questions are int
 | P05-OQ-014 | What are claim submission windows and evidence requirements? | Defines credit-note initiation. | QA Manager / Sales Director |
 | P05-OQ-015 | Which FreshPortal notifications/status updates are automatic and which are manual? | Establishes system/process boundary. | Finance / IT |
 
-## 4. Validation discipline
+## 4. Confirmed business decisions — 12 December 2026
+
+The following decisions were confirmed during portfolio stakeholder review and are reflected in the P01, P03 and P04 working designs:
+
+| Process | Decision | Design consequence |
+|---|---|---|
+| P01 | P01 ends when the Sales Director assigns the distributor to a TSM and communicates the handover. Weekly monitoring and follow-up sit in P02. | Remove weekly monitoring from the P01 boundary and process flow; retain it in P02. |
+| P01 | If an individual contact cannot be verified, retain the prospective distributor company record but remove the unverified individual's contact details. | Do not hand over an unverified individual as a verified contact; a later verified contact can be linked to the retained company. |
+| P03 | Customer creation and credit approval are separate milestones; the customer remains blocked from trading until the Finance Director's credit decision and terms are recorded. | Track customer ID and credit decision separately; prevent P04 readiness until both are confirmed. |
+| P03 | Sales Director non-approval of a Standard/Medium-risk application results in rejection and closure. | Record rejection reason, approver, date and evidence; retain the closed application. |
+| P04 | A conflict between quotation-specific payment terms and approved credit terms places the quote/order on hold pending Sales Director and Finance Director resolution. | No informal override of approved credit terms; preserve the two authorities. |
+
+## 5. Validation discipline
 For each question, record the answer, evidence/source, decision-maker, date and affected process/rule/requirement. Update the process document and master registers only when the answer is sufficiently evidenced and accepted. Do not convert a proposed future control into an AS-IS fact.
