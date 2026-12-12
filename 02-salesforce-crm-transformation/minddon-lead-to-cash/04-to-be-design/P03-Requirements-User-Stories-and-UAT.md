@@ -30,9 +30,9 @@
 | P03-FR-017 | Following required clearance and risk approval, the solution shall record Legal's instruction to Finance to create the customer in FreshPortal. | Must |
 | P03-FR-018 | Finance shall be able to record completion of the FreshPortal duplicate check and its outcome before customer creation. | Must |
 | P03-FR-019 | The solution shall record the FreshPortal customer ID and customer-creation outcome returned/confirmed by Finance or integration. | Must |
-| P03-FR-020 | The solution shall record the Finance Director's credit-limit and payment-term decision separately from risk approval and customer creation. | Must |
+| P03-FR-020 | The solution shall record the Finance Director's credit-limit and payment-term decision separately from risk approval and customer creation; the customer shall remain blocked from trading until the decision and terms are recorded. | Must |
 | P03-FR-021 | The solution shall record that the CEO was informed of the credit decision; this notification shall not be represented as CEO approval. | Should |
-| P03-FR-022 | The solution shall not mark a distributor Ready for P04 until mandatory due-diligence, risk, FreshPortal customer and credit milestones are confirmed. | Must |
+| P03-FR-022 | The solution shall not mark a distributor Ready for P04 until mandatory due-diligence, risk, FreshPortal customer and credit milestones are confirmed. Customer creation alone shall not confer trading authority. | Must |
 | P03-FR-023 | The solution shall record the Finance notification to Sales and the Sales Director notification to the TSM. | Should |
 | P03-FR-024 | The solution shall maintain an audit history of status changes, assignments, approvals and evidence-reference updates. | Must |
 | P03-FR-025 | The solution shall support controlled role-based access to onboarding information and evidence references. | Must |
@@ -103,7 +103,8 @@
 ### US-P03-08 — Record credit approval separately
 **As a** Finance Director, **I want** to approve credit limit and payment terms as a separate decision, **so that** credit authority is not confused with due-diligence or risk approval.
 
-- Given a customer has been created, when the credit decision is made, then the decision, approved terms and date are recorded separately.
+- Given a customer has been created but credit approval is outstanding, when an order-readiness check is attempted, then trading and P04 readiness remain blocked.
+- Given the Finance Director approves the credit limit and payment terms, when the decision is recorded, then the customer may proceed only after all other mandatory gates are confirmed.
 - Given the CEO is notified, when notification is recorded, then it is not represented as a credit approval.
 
 ### US-P03-09 — Release customer to Sales
@@ -172,11 +173,11 @@
 ## 7. Dependencies and exclusions
 
 - Final risk thresholds and approval delegation.
-- Defined outcome for Sales Director non-approval of Standard/Medium risk.
+- Objective risk thresholds for Standard, Medium and High risk.
 - Confirmed Lead conversion and duplicate-account strategy.
 - Confirmed Salesforce edition, licences, custom-object and approval capability.
 - Approved SharePoint access, retention and privacy model.
 - FreshPortal API design, credentials, duplicate matching, error handling and test strategy.
-- Defined sequence of customer creation and Finance Director credit approval.
+- Ownership and target timeframes for Further Verification Required cases.
 
 This package does not define legal policy, replace Legal/Compliance judgement, or authorise storage of sensitive documents in Salesforce.
