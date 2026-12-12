@@ -22,7 +22,7 @@ Analyse and improve MindDon's end-to-end Lead-to-Cash business processes, from m
 | Artefact | Description | Status |
 |---|---|---|
 | AS-IS Process Catalogue | Process architecture, boundaries and hand-offs | Draft |
-| P01 — Marketing to Lead | Marketing, screening, capture, handover and lead monitoring | AS-IS draft |
+| P01 — Marketing to Lead | Marketing, screening, capture and TSM handover | AS-IS draft |
 | P02 — Lead to Qualified Distributor | Follow-up, questionnaire, suitability and reconsideration | AS-IS draft |
 | P02 TO-BE Process Design | Proposed Salesforce-supported qualification process, data model, automation and controls | Approved working baseline; subject to future review |
 | P02 TO-BE BPMN | Editable Draw.io process map | Approved working baseline; subject to future review |
@@ -46,8 +46,8 @@ Analyse and improve MindDon's end-to-end Lead-to-Cash business processes, from m
 5. P05 — Order to Delivery, Invoice and Payment.
 
 ## System boundaries
-- **Proposed Salesforce CRM:** future management of campaigns, leads, contacts, accounts, sales activities, qualification workflow, opportunities and pipeline reporting.
-- **FreshPortal ERP:** authoritative customer master, orders, production, inventory, procurement, suppliers, invoicing, credit notes, payment monitoring and reconciliation.
+- **Proposed Salesforce CRM:** future management of campaigns, leads, contacts, accounts, sales activities, qualification workflow, opportunities and pipeline reporting. It may display selected ERP references, milestone summaries and follow-up tasks, but it does not become the master for ERP transactions.
+- **FreshPortal ERP:** authoritative system of record for customer master, credit limits and payment terms, orders, production, inventory, procurement, suppliers, invoicing, credit notes, payment monitoring and reconciliation. Salesforce stores the FreshPortal customer/order identifiers and only the agreed status/summary data needed for CRM visibility.
 - **Jotform:** current distributor questionnaire.
 - **Microsoft 365:** current email and collaboration environment.
 - **SharePoint:** current location for KYC/KYB supporting documents.
