@@ -139,7 +139,7 @@ Automation and integrations are proposed and depend on Salesforce capability, Fr
 3. Every quotation is routed to the Sales Director for approval.
 4. Only the approved quote version can be issued.
 5. Quote versions and approval evidence are retained.
-6. The solution flags a conflict between quotation terms and approved customer terms for resolution.
+6. The solution places the quote/order on hold when quotation-specific payment terms conflict with approved customer credit/payment terms, routes the discrepancy to the Sales Director and Finance Director, and prevents progression until an authorised resolution is recorded.
 7. The distributor PO is recorded and checked against the applicable approved quote.
 8. A discrepancy prevents the order pack from proceeding to successful Finance verification.
 9. Finance can record a three-way check against the order sheet, approved quotation and PO.
