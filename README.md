@@ -33,7 +33,7 @@ A three-page Power BI report covering Sales Overview, Customer Details and Produ
 
 ## Recruiter navigation
 
-[ActiveCampaign](01-activecampaign-crm-implementation/README.md) · [Salesforce](02-salesforce-crm-transformation/README.md) · [Process modelling](03-process-analysis-and-modelling/README.md) · [Data & BI](04-data-and-business-intelligence/README.md) · [LinkedIn](https://www.linkedin.com/in/patrick-ogangah/) · [Email](mailto:patrick_ogangah@outlook.com)
+[ActiveCampaign](01-activecampaign-crm-implementation/README.md) · [Salesforce](02-salesforce-crm-transformation/README.md) · [Process modelling](03-process-analysis-and-modelling/README.md) · [LinkedIn](https://www.linkedin.com/in/patrick-ogangah/) · [Email](mailto:patrick_ogangah@outlook.com)
 
 ---
 
@@ -54,7 +54,6 @@ My work connects business stakeholders, operational processes and technology tea
 | **CRM implementation** | ActiveCampaign implementation, process analysis, requirements, UAT and project closure evidence |
 | **Salesforce transformation** | Salesforce CRM analysis, business process design, requirements and a clearly labelled simulated Lead-to-Cash case study |
 | **Process analysis and modelling** | AS-IS / TO-BE analysis, BPMN, workflows and process improvement |
-| **Data and business intelligence** | SQL, Power BI, dashboards, KPI reporting and analytical projects |
 
 ## Featured projects
 
@@ -109,13 +108,7 @@ A dedicated area for process analysis, process architecture, BPMN models and imp
 
 **[Explore process analysis projects →](03-process-analysis-and-modelling/README.md)**
 
-### 04 · Data and Business Intelligence
 
-**Sales Management & Performance Analysis:** a SQL Server and Power BI project translating sales-management user stories into a dimensional data model and a three-page interactive report: Sales Overview, Customer Details and Product Details. The analysis covers sales versus budget, customer and product performance, category/subcategory trends, monthly results and customer geography.
-
-The supporting case study documents the business requirements, SQL preparation, Calendar/Customers/Products dimensions, Internet Sales and Budget fact tables, report design and evidence limitations.
-
-**[Explore the Sales Management case study →](04-data-and-business-intelligence/README.md)**
 
 ## Core capabilities
 
