@@ -13,6 +13,13 @@
 
 [← Back to portfolio](../README.md)
 
+
+## Contact
+
+- **Email:** [patrick_ogangah@outlook.com](mailto:patrick_ogangah@outlook.com)
+- **LinkedIn:** [linkedin.com/in/patrick-ogangah](https://www.linkedin.com/in/patrick-ogangah/)
+- **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
+
 ---
 
 ## Portfolio overview
