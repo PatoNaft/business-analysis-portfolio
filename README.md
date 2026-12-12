@@ -126,7 +126,8 @@ All examples published here must be suitable for public release. Client-identify
 ## Contact
 
 - **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** [linkedin.com/in/patrick-ogangah](https://www.linkedin.com/in/patrick-ogangah/)
+- **Email:** [patrick_ogangah@outlook.com](mailto:patrick_ogangah@outlook.com)
 
 ---
 
