@@ -12,6 +12,16 @@
 
 </div>
 
+## Start here
+
+| Priority project | What it demonstrates | Open the case study |
+|---|---|---|
+| **01 · ActiveCampaign CRM implementation** | End-to-end CRM Business Analysis, BPMN, use cases, UAT and traceability evidence. | [Read the case study](01-activecampaign-crm-implementation/README.md) |
+| **02 · Salesforce CRM transformation** | Salesforce-focused requirements, process design and the simulated MindDon Lead-to-Cash case study. | [Read the case study](02-salesforce-crm-transformation/README.md) |
+| **04 · Sales Management & Power BI** | SQL data preparation, dimensional modelling and a three-page Power BI report. | [Read the case study](04-data-and-business-intelligence/README.md) · [View report preview](https://patrickprojectportofolio.wordpress.com/data-analyst-project-sales-management/) |
+
+**Recruiter navigation:** [ActiveCampaign](01-activecampaign-crm-implementation/README.md) · [Salesforce](02-salesforce-crm-transformation/README.md) · [Process modelling](03-process-analysis-and-modelling/README.md) · [Data & BI](04-data-and-business-intelligence/README.md) · [LinkedIn](https://www.linkedin.com/in/patrick-ogangah/) · [Email](mailto:patrick_ogangah@outlook.com)
+
 ---
 
 ## About
