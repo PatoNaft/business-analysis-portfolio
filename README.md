@@ -24,11 +24,6 @@ Salesforce-focused requirements and process design, including the clearly labell
 
 [**Open the Salesforce case study →**](02-salesforce-crm-transformation/README.md)
 
-### Sales Management & Power BI — dashboard preview
-A three-page Power BI report covering Sales Overview, Customer Details and Product Details, supported by SQL data preparation and dimensional modelling.
-
-[**View the dashboard screenshots and full project walkthrough →**](https://patrickprojectportofolio.wordpress.com/data-analyst-project-sales-management/) · [**Read the GitHub case study →**](04-data-and-business-intelligence/README.md)
-
 ---
 
 ## Recruiter navigation
