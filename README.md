@@ -33,7 +33,7 @@ A three-page Power BI report covering Sales Overview, Customer Details and Produ
 
 ## Recruiter navigation
 
-[ActiveCampaign](01-activecampaign-crm-implementation/README.md) · [Salesforce](02-salesforce-crm-transformation/README.md) · [Process modelling](03-process-analysis-and-modelling/README.md) · [LinkedIn](https://www.linkedin.com/in/patrick-ogangah/) · [Email](mailto:patrick_ogangah@outlook.com)
+[ActiveCampaign](01-activecampaign-crm-implementation/README.md) · [Salesforce](02-salesforce-crm-transformation/README.md) · [LinkedIn](https://www.linkedin.com/in/patrick-ogangah/) · [Email](mailto:patrick_ogangah@outlook.com)
 
 ---
 
@@ -53,7 +53,6 @@ My work connects business stakeholders, operational processes and technology tea
 |---|---|
 | **CRM implementation** | ActiveCampaign implementation, process analysis, requirements, UAT and project closure evidence |
 | **Salesforce transformation** | Salesforce CRM analysis, business process design, requirements and a clearly labelled simulated Lead-to-Cash case study |
-| **Process analysis and modelling** | AS-IS / TO-BE analysis, BPMN, workflows and process improvement |
 
 ## Featured projects
 
@@ -84,7 +83,7 @@ Delivered an end-to-end CRM implementation project, leading the Business Analysi
 
 ---
 
-### 02 · Salesforce CRM and Business Process Transformation
+### 02 · Salesforce CRM, MindDon and Business Process Transformation
 
 **Salesforce-focused Business Analysis, with practical process analysis and traceable requirements.**
 
@@ -98,15 +97,9 @@ This portfolio area includes selected Salesforce Business Analysis work and a de
 
 **Featured case study — MindDon:** a fictional Kenyan flower and horticultural exporter used to demonstrate a structured Salesforce Sales Cloud Lead-to-Cash transformation. It is explicitly labelled as simulated portfolio work, not a live implementation.
 
-**[Explore Salesforce projects →](02-salesforce-crm-transformation/README.md)**
+**[Explore the Salesforce, MindDon and process analysis case study →](02-salesforce-crm-transformation/README.md)**
 
 ---
-
-### 03 · Process Analysis and Modelling
-
-A dedicated area for process analysis, process architecture, BPMN models and improvement opportunities.
-
-**[Explore process analysis projects →](03-process-analysis-and-modelling/README.md)**
 
 
 
