@@ -47,6 +47,8 @@ flowchart LR
 
 [**Open the full MindDon case study and artefact library →**](minddon-lead-to-cash/README.md)
 
+**Quick navigation:** [MindDon preview](#featured-project-preview-minddon-lead-to-cash) · [Selected artefacts](#selected-artefacts) · [Portfolio overview](#portfolio-overview) · [Broader Salesforce work](#broader-salesforce-ba-work) · [Contact](#contact)
+
 ### Selected artefacts
 
 | Work area | Preview / evidence |
