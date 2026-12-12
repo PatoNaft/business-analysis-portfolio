@@ -6,19 +6,59 @@
 
 ![Focus](https://img.shields.io/badge/FOCUS-SALESFORCE%20CRM-239B72?style=for-the-badge)
 ![Approach](https://img.shields.io/badge/APPROACH-EVIDENCE%20LED-239B72?style=for-the-badge)
+![Case study](https://img.shields.io/badge/MINDDON-SIMULATED%20CASE%20STUDY-239B72?style=for-the-badge)
 
 **Connecting business processes, customer information and CRM-enabled ways of working.**
 
+[**Explore the MindDon case study ↓**](minddon-lead-to-cash/README.md) · [**Back to portfolio**](../README.md)
+
 </div>
 
-[← Back to portfolio](../README.md)
+## Featured project preview — MindDon Lead-to-Cash
 
+<sub><strong>CASE STUDY TYPE:</strong> Simulated portfolio project · <strong>STATUS:</strong> AS-IS analysis and selected TO-BE design</sub>
 
-## Contact
+A simulated end-to-end Salesforce CRM transformation case study for a fictional Kenyan flower and horticultural exporter. The work analyses the commercial journey from marketing and distributor acquisition through qualification, customer onboarding, opportunity management, order processing, fulfilment, invoicing and payment.
 
-- **Email:** [patrick_ogangah@outlook.com](mailto:patrick_ogangah@outlook.com)
-- **LinkedIn:** [linkedin.com/in/patrick-ogangah](https://www.linkedin.com/in/patrick-ogangah/)
-- **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
+> **Important distinction:** MindDon is a fictional business created for this portfolio. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
+
+### Transformation scope preview
+
+```mermaid
+flowchart LR
+    A[Marketing to Lead] --> B[Lead to Qualified Distributor]
+    B --> C[Qualified Distributor to Approved Customer]
+    C --> D[Opportunity to Order]
+    D --> E[Order to Delivery]
+    E --> F[Invoice and Payment]
+    S[(FreshPortal ERP<br/>system of record)] -. customer, order, stock and finance data .- C
+    S -. order and fulfilment .- D
+    S -. invoice and payment .- F
+```
+
+| Project snapshot | Detail |
+|---|---|
+| **Business context** | Fictional Kenyan flower and horticultural products exporter |
+| **Business objective** | Analyse and improve end-to-end Lead-to-Cash processes |
+| **Proposed CRM** | Salesforce Sales Cloud |
+| **ERP boundary** | FreshPortal remains the authoritative ERP/system of record |
+| **Current-state inputs** | Spreadsheets, email, WhatsApp, Jotform and FreshPortal |
+| **Published evidence** | Process catalogue, AS-IS/TO-BE designs, BPMN, requirements, user stories and UAT scenarios |
+
+[**Open the full MindDon case study and artefact library →**](minddon-lead-to-cash/README.md)
+
+### Selected artefacts
+
+| Work area | Preview / evidence |
+|---|---|
+| Discovery | [AS-IS Process Catalogue](minddon-lead-to-cash/01-discovery/AS-IS-Process-Catalogue.md) |
+| Current state | [P01 — Marketing to Lead](minddon-lead-to-cash/02-as-is-processes/P01-Marketing-to-Lead.md) |
+| Current state | [P02 — Lead to Qualified Distributor](minddon-lead-to-cash/02-as-is-processes/P02-Lead-to-Qualified-Distributor.md) |
+| Future state | [P02 — TO-BE BPMN process map](minddon-lead-to-cash/04-to-be-design/P02-Lead-to-Qualified-Distributor-TO-BE.drawio) |
+| Requirements | [P02 — Requirements, User Stories and UAT](minddon-lead-to-cash/04-to-be-design/P02-Requirements-User-Stories-and-UAT.md) |
+| Onboarding design | [P03 — TO-BE BPMN process map](minddon-lead-to-cash/04-to-be-design/P03-Qualified-Distributor-to-Approved-Customer-TO-BE.drawio) |
+| Requirements | [Business Rules and Requirements Register](minddon-lead-to-cash/03-registers/Business-Rules-and-Requirements.md) |
+| Validation | [Open Questions and Validation Log](minddon-lead-to-cash/03-registers/Open-Questions-and-Validation-Log.md) |
 
 ---
 
@@ -26,7 +66,7 @@
 
 This section brings together selected Salesforce Business Analysis case studies and artefacts that are approved for public sharing, alongside a clearly labelled simulated end-to-end transformation project.
 
-Potential and published content includes:
+The work demonstrates:
 - Business context, scope and objectives.
 - Stakeholder analysis and elicitation approach.
 - AS-IS / TO-BE process models.
@@ -36,36 +76,6 @@ Potential and published content includes:
 - UAT approach, outcomes and lessons learned.
 
 Only genuine project experience and evidence-backed outcomes will be presented. Client-sensitive information will be anonymised or excluded.
-
-## Featured case study
-
-### MindDon — Salesforce Lead-to-Cash Transformation
-
-<sub><strong>CASE STUDY TYPE:</strong> Simulated portfolio project · <strong>STATUS:</strong> AS-IS analysis and selected TO-BE design</sub>
-
-A simulated end-to-end Salesforce CRM transformation case study for a fictional Kenyan flower and horticultural exporter. The work documents discovery, AS-IS process analysis, lead management, business rules and candidate requirements.
-
-> **Important distinction:** MindDon is a fictional business created for this portfolio. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
-
-**What the case study demonstrates**
-- Process discovery and AS-IS documentation.
-- Lead management and distributor qualification.
-- Requirements and business rules development.
-- Proposed Salesforce-supported TO-BE process design.
-- Data ownership and system boundary considerations.
-- Open questions, assumptions and validation discipline.
-
-**[Open the MindDon case study and artefact library →](minddon-lead-to-cash/README.md)**
-
-### Selected MindDon artefacts
-
-| Area | Artefact |
-|---|---|
-| Discovery | [AS-IS Process Catalogue](minddon-lead-to-cash/01-discovery/AS-IS-Process-Catalogue.md) |
-| Current-state process | [P01 — Marketing to Lead](minddon-lead-to-cash/02-as-is-processes/P01-Marketing-to-Lead.md) |
-| Current-state process | [P02 — Lead to Qualified Distributor](minddon-lead-to-cash/02-as-is-processes/P02-Lead-to-Qualified-Distributor.md) |
-| Requirements | [Business Rules and Requirements](minddon-lead-to-cash/03-registers/Business-Rules-and-Requirements.md) |
-| Validation | [Open Questions and Validation Log](minddon-lead-to-cash/03-registers/Open-Questions-and-Validation-Log.md) |
 
 ## Broader Salesforce BA work
 
@@ -77,6 +87,12 @@ The portfolio may also include approved examples of:
 - Wireframes, traceability and UAT support.
 
 Any client-related material will be included only where it is approved for public sharing and appropriately anonymised.
+
+## Contact
+
+- **Email:** [patrick_ogangah@outlook.com](mailto:patrick_ogangah@outlook.com)
+- **LinkedIn:** [linkedin.com/in/patrick-ogangah](https://www.linkedin.com/in/patrick-ogangah/)
+- **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
 
 ---
 
