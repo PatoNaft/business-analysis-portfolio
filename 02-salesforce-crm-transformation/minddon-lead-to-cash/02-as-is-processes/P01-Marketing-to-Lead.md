@@ -93,7 +93,7 @@ flowchart TD
     C --> D["Capture prospect contact information"]
     D --> E{"For exhibition contacts: is this the appropriate distributor contact or decision-maker?"}
     E -->|Yes / confirmed| F["Capture company and individual details in Excel"]
-    E -->|No / not confirmed| G["Handling of unsuitable contact — process to be confirmed"]
+    E -->|No / not confirmed| G["Unverified individual contact details removed; retain company record"]
     G --> H["Screened contact and prospect information available"]
     F --> H
     H --> I["Prepare campaign/event performance report for Marketing Director and Sales Director"]
