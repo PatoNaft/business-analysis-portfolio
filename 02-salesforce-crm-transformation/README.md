@@ -47,7 +47,7 @@ flowchart LR
 
 [**Open the full MindDon case study and artefact library →**](minddon-lead-to-cash/README.md)
 
-**Quick navigation:** [MindDon preview](#featured-project-preview-minddon-lead-to-cash) · [Selected artefacts](#selected-artefacts) · [Portfolio overview](#portfolio-overview) · [Broader Salesforce work](#broader-salesforce-ba-work) · [Contact](#contact)
+**Quick navigation:** [MindDon preview](#featured-project-preview-minddon-lead-to-cash) · [Selected artefacts](#selected-artefacts) · [Process analysis and modelling](#process-analysis-and-modelling--minddon) · [Portfolio overview](#portfolio-overview) · [Broader Salesforce work](#broader-salesforce-ba-work) · [Contact](#contact)
 
 ### Selected artefacts
 
@@ -63,6 +63,30 @@ flowchart LR
 | Validation | [Open Questions and Validation Log](minddon-lead-to-cash/03-registers/Open-Questions-and-Validation-Log.md) |
 
 ---
+
+## Process analysis and modelling — MindDon
+
+Process analysis and BPMN modelling are integral workstreams within the MindDon Lead-to-Cash transformation, not a separate portfolio project. The MindDon case study brings together discovery, current-state analysis, process architecture, future-state design and requirements validation.
+
+### Methods and techniques
+- AS-IS process discovery and documentation.
+- TO-BE process design and gap analysis.
+- BPMN 2.0 modelling, including events, tasks, gateways, lanes and hand-offs.
+- UML use-case modelling to clarify actor and system interactions.
+- Business rules, requirements, assumptions and open-question registers.
+- Process validation and traceability to requirements and UAT scenarios.
+
+### MindDon process evidence
+| Work area | Evidence |
+|---|---|
+| Discovery | [AS-IS Process Catalogue](minddon-lead-to-cash/01-discovery/AS-IS-Process-Catalogue.md) |
+| Current state | [P01 — Marketing to Lead](minddon-lead-to-cash/02-as-is-processes/P01-Marketing-to-Lead.md) · [P02 — Lead to Qualified Distributor](minddon-lead-to-cash/02-as-is-processes/P02-Lead-to-Qualified-Distributor.md) |
+| Future state | [P02 — TO-BE BPMN process map](minddon-lead-to-cash/04-to-be-design/P02-Lead-to-Qualified-Distributor-TO-BE.drawio) · [P03 — TO-BE BPMN process map](minddon-lead-to-cash/04-to-be-design/P03-Qualified-Distributor-to-Approved-Customer-TO-BE.drawio) |
+| Requirements and validation | [P02 — Requirements, User Stories and UAT](minddon-lead-to-cash/04-to-be-design/P02-Requirements-User-Stories-and-UAT.md) · [Business Rules and Requirements Register](minddon-lead-to-cash/03-registers/Business-Rules-and-Requirements.md) · [Open Questions and Validation Log](minddon-lead-to-cash/03-registers/Open-Questions-and-Validation-Log.md) |
+
+The ActiveCampaign BPMN artefacts remain within the separate ActiveCampaign CRM implementation case study, where they belong to that project's evidence.
+
+[**Open the complete MindDon Lead-to-Cash case study →**](minddon-lead-to-cash/README.md)
 
 ## Portfolio overview
 
