@@ -1,6 +1,6 @@
 <div align="center">
 
-# CRM Implementation — ActiveCampaign
+# PROJECT 01 — ACTIVE CAMPAIGN CRM IMPLEMENTATION
 
 ### Business Analysis · CRM Implementation · Process Improvement · UAT
 
