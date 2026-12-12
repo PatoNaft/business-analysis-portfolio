@@ -21,7 +21,7 @@
 | P04-FR-008 | Every quotation version intended for issue shall be routed to the Sales Director for approval. | Must |
 | P04-FR-009 | The solution shall prevent an unapproved quotation version from being issued to the distributor. | Must |
 | P04-FR-010 | The solution shall record Sales Director approver, decision, date and approved quote version. | Must |
-| P04-FR-011 | The solution shall flag differences between quotation payment terms and approved customer credit/payment terms for resolution. | Must |
+| P04-FR-011 | The solution shall place the quote/order on hold when quotation-specific payment terms conflict with approved customer credit/payment terms, route the discrepancy to the Sales Director and Finance Director, and prevent progression until an authorised resolution is recorded. | Must |
 | P04-FR-012 | The solution shall record quotation issue date, version and validity communicated to the distributor. | Must |
 | P04-FR-013 | The solution shall record distributor PO reference, date and document reference. | Must |
 | P04-FR-014 | The solution shall support TSM validation of PO line items, quantities, prices, currency and relevant terms against the applicable approved quotation. | Must |
@@ -136,7 +136,7 @@
 | P04-UAT-025 | Check P04 completion status | It does not imply LC acceptance or sourcing authorisation |
 | P04-UAT-026 | Review audit history | Quote, approval, PO, Finance and ERP reference history is traceable |
 | P04-UAT-027 | Unauthorised user attempts to approve quotation | Access/approval is denied |
-| P04-UAT-028 | Review customer credit terms versus quotation terms | Any mismatch is flagged for authorised resolution |
+| P04-UAT-028 | Review customer credit terms versus quotation terms | Quote/order is held; discrepancy is routed to Sales Director and Finance Director; progression remains blocked until resolution is recorded |
 
 ## 5. Traceability summary
 
@@ -165,7 +165,7 @@
 - Approved P03 customer and FreshPortal customer ID.
 - Agreed opportunity stages and mandatory customer requirement fields.
 - Approved quotation template, version control and Sales Director approval route.
-- Confirmed reconciliation between quotation terms and Finance Director-approved customer terms.
+- Confirmed control: conflicting quotation-specific and Finance Director-approved customer terms place the quote/order on hold pending resolution by the Sales Director and Finance Director. Detailed workflow and evidence remain subject to validation.
 - Confirmed Excel order sheet and Finance exception/rework process.
 - FreshPortal order API, duplicate prevention/idempotency, error handling and test strategy.
 - Confirmed Salesforce edition/licences and standard/custom configuration.
