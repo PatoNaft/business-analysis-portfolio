@@ -44,6 +44,10 @@ Define the proposed Salesforce-supported process for managing a distributor pros
 9. If the prospect is commercially unsuitable, the Sales Director submits a rejection recommendation for CEO decision. A CEO-approved rejection closes the Lead as rejected and retains the record.
 10. If all criteria pass, the Lead is marked Commercially Qualified and handed to P03. Lead conversion timing is not assumed; it must align with the approved P03 customer onboarding design.
 
+## 4A. Weekly lead monitoring and follow-up
+
+Weekly lead monitoring begins after the P01 handover and is part of P02. The TSM remains the recorded Lead Owner. TSMs provide weekly individual lead updates and overall feedback; the Sales Director reviews progress, prepares the weekly leads report, monitors follow-up timelines and manages the agreed escalation stages below. The future Salesforce design should support structured lead statuses alongside narrative notes, activity history, ageing and reporting by TSM.
+
 ## 5. Escalation and non-response
 
 The staged escalation remains:
