@@ -2,7 +2,7 @@
 
 **Project reference:** MINDDON-CRM-001  
 **Version:** 0.1  
-**Status:** Proposed working design — subject to business and technical validation  
+**Status:** Approved working baseline — subject to future business and technical review  
 **Process owner:** Sales Director  
 **Platform boundary:** Proposed Salesforce Sales Cloud + FreshPortal ERP
 
@@ -167,4 +167,4 @@ Automation and integrations are proposed and depend on Salesforce capability, Fr
 
 ## 10. Delivery note
 
-This is a proposed process design, not an implementation specification. Validate the open decisions, quote and approval configuration, customer-term control, FreshPortal integration and test approach before build. P04 ends with ERP order creation and TSM confirmation; LC acceptance, sourcing, quality, shipment, invoice and payment belong to P05.
+This P04 design is closed as an approved working baseline for the simulated portfolio case study. The process design, controls, roles, data boundaries and hand-off to P05 are documented. Open decisions and technical dependencies remain in the validation log and must be revisited before implementation or any claim of stakeholder-validated requirements. This is not a live implementation or a claim that the outstanding business decisions have been resolved. P04 ends with ERP order creation and TSM confirmation; LC acceptance, sourcing, quality, shipment, invoice and payment belong to P05.
