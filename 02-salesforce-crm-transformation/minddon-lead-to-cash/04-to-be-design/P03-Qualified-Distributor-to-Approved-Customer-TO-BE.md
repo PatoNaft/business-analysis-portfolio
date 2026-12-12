@@ -2,7 +2,7 @@
 
 **Project reference:** MINDDON-CRM-001  
 **Version:** 0.1  
-**Status:** Proposed working design — subject to business, legal, security and technical validation  
+**Status:** Proposed working design — updated for confirmed business decisions; subject to remaining business, legal, security and technical validation  
 **Process owner:** Legal / Compliance (due diligence); Finance (ERP customer master and credit)  
 **Platform boundary:** Proposed Salesforce Sales Cloud + SharePoint + FreshPortal ERP
 
@@ -60,16 +60,16 @@ Provide a controlled, traceable route from a commercially qualified distributor 
 16. **High:** route the signed assessment and risk rationale to the CEO for final approval, with advice from Legal and Compliance.
 17. If the CEO does not approve a High-risk application, the application is automatically rejected. There is no further investigation or alternative approval route.
 18. CEO approval cannot override legal or sanctions prohibitions or substitute for mandatory Legal/Compliance clearance.
-19. The outcome of a Sales Director non-approval for Standard/Medium risk is not yet defined. Until the business confirms the route, record it as Pending Business Decision and do not invent an automatic rejection or escalation.
+19. If the Sales Director declines a Standard- or Medium-risk application, the application is rejected and closed. Record the decision, rationale, approver and date; retain the application and decision history.
 
 ### Stage 5 — FreshPortal customer creation and credit decision
-20. Once required due-diligence clearance and risk approval are evidenced, Legal sends the formal instruction to Finance to create the customer in FreshPortal.
+20. Once required due-diligence clearance and risk approval are evidenced, Legal sends the formal instruction to Finance to create the customer in FreshPortal and complete the separate credit decision.
 21. Finance searches FreshPortal for an existing customer using approved matching fields before creating a new record. Duplicate or uncertain matches are held for manual resolution; no duplicate customer is created.
 22. Finance creates the customer master in FreshPortal. FreshPortal generates the unique customer ID.
 23. The Finance Director separately approves the credit limit and customer payment terms. The CEO is informed; CEO approval is not required for this credit decision.
-24. The precise sequence between customer master creation and Finance Director credit approval remains a business decision. The CRM must show the two milestones separately and must not mark the distributor fully order-ready until both the required customer master and credit decision are confirmed.
+24. Customer creation and credit approval are separate milestones and may be completed as part of the same onboarding work package. The customer remains blocked from trading and order placement until the Finance Director's credit decision and terms are recorded. Customer creation alone does not confer trading authority.
 25. Finance records the FreshPortal customer ID and approved credit/term decision in FreshPortal and sends the customer ID and terms to Sales.
-26. The Sales Director notifies the TSM that the distributor is ready to place orders. Salesforce updates the onboarding status to **Approved Customer — Ready for P04** only when all mandatory gates are met.
+26. The Sales Director notifies the TSM that the distributor is ready to place orders. Salesforce updates the onboarding status to **Approved Customer — Ready for P04** only when the FreshPortal customer ID, credit approval and terms, and all other mandatory gates are confirmed.
 
 ## 4. Proposed Salesforce status model
 
@@ -87,7 +87,7 @@ Provide a controlled, traceable route from a commercially qualified distributor 
 | Risk Approval Declined | Required approver declined; High-risk CEO decline is terminal rejection |
 | Awaiting FreshPortal Setup | Required due-diligence and risk approvals complete; Legal instruction sent |
 | FreshPortal Customer Created | Finance confirms customer ID |
-| Credit Decision Pending | Finance Director decision not yet recorded |
+| Credit Decision Pending | FreshPortal customer exists but Finance Director credit decision/terms are not yet recorded; trading remains blocked |
 | Approved Customer — Ready for P04 | FreshPortal customer ID and required credit decision/terms confirmed; Sales notified |
 | On Hold — Duplicate Check | Potential existing FreshPortal customer requires resolution |
 | Rejected / Closed | Terminal rejection with reason and evidence recorded |
@@ -156,8 +156,8 @@ FreshPortal remains authoritative for customer master and credit/terms. Integrat
 |---|---|---|
 | P03-OD-01 | Objective criteria and thresholds for Standard, Medium and High risk | Legal, Compliance, Finance |
 | P03-OD-02 | Ownership and target timeframes for Further Verification Required cases | Legal, Compliance, Sales |
-| P03-OD-03 | Outcome and escalation when Sales Director declines a Standard/Medium case | Business Owner / CEO |
-| P03-OD-04 | Sequence of FreshPortal customer creation and Finance Director credit approval | Finance Director |
+| P03-OD-03 | Objective criteria and thresholds for Standard, Medium and High risk | Legal, Compliance, Finance |
+| P03-OD-04 | Ownership and target timeframes for Further Verification Required cases | Legal, Compliance, Sales |
 | P03-OD-05 | Lead conversion timing and duplicate Account prevention | Sales, Finance, CRM partner |
 | P03-OD-06 | Mandatory customer fields and duplicate matching rules in FreshPortal | Finance / IT |
 | P03-OD-07 | SharePoint access, retention, lawful basis and evidence-link permissions | Legal / Compliance / Data Protection / IT |
