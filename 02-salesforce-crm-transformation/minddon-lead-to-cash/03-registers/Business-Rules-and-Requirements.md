@@ -9,7 +9,7 @@
 
 ## 1. Purpose and usage
 
-This register consolidates candidate business rules and requirements identified during P01 — Marketing to Lead and P02 — Lead to Qualified Distributor discovery. P02 rules have been consolidated to keep the portfolio proportionate: detailed discussion points are captured in a small number of end-to-end rules rather than one rule per minor step.
+This register consolidates candidate business rules and requirements identified during P02 — Marketing to Lead and P02 — Lead to Qualified Distributor discovery. P02 rules have been consolidated to keep the portfolio proportionate: detailed discussion points are captured in a small number of end-to-end rules rather than one rule per minor step.
 
 - **Confirmed discovery fact:** explicitly stated during the simulated stakeholder discovery.
 - **Candidate rule/requirement:** a proposed formal statement derived from discovery, awaiting business validation.
@@ -21,17 +21,18 @@ IDs are retained from the working process documents. The complete project regist
 
 | ID | Process | Candidate business rule | Validation status |
 |---|---|---|---|
-| MND-BR-076 | P01 | Exhibition contacts are screened to establish whether the individual is the appropriate distributor contact or a relevant decision-maker before being treated as a confirmed contact for Sales handover. | Pending |
-| MND-BR-077 | P01 | Once the appropriate contact is confirmed, Marketing captures and updates both distributor organisation details and individual contact details in Excel. | Pending |
-| MND-BR-078 | P01 | Marketing sends the screened prospect list and follow-up plan to the Sales Director. | Pending |
-| MND-BR-079 | P01 | The Sales Director allocates each distributor prospect to a TSM based on territory or prospect size. | Pending |
-| MND-BR-080 | P01 | The assigned TSM is expected to make initial contact within one week. | Pending |
+| MND-BR-076 | P02 | Exhibition contacts are screened to establish whether the individual is the appropriate distributor contact or a relevant decision-maker before being treated as a confirmed contact for Sales handover. | Pending |
+| MND-BR-077 | P02 | Once the appropriate contact is confirmed, Marketing captures and updates both distributor organisation details and individual contact details in Excel. If an individual cannot be verified, retain the company record and remove the unverified individual's contact details. | Pending |
+| MND-BR-078 | P02 | Marketing sends the screened prospect list and follow-up plan to the Sales Director. | Pending |
+| MND-BR-079 | P02 | The Sales Director allocates each distributor prospect to a TSM based on territory or prospect size. | Pending |
+| MND-BR-080 | P02 | The assigned TSM is expected to make initial contact within one week of P01 handover. | Pending |
 | MND-BR-081 | P01 | Each prospective distributor organisation is assigned to one TSM. | Pending |
 | MND-BR-082 | P01 | Only the Sales Director may decide and approve reassignment of a distributor to another TSM. | Pending |
 | MND-BR-083 | P01 | The Sales Director communicates new distributor assignments to the responsible TSM by email. | Pending |
 | MND-BR-084 | P01 | The assignment email includes the distributor company and associated contact details. | Pending |
-| MND-BR-085 | P01 | A leads report is shared weekly and the Sales Director reviews follow-up timelines. | Pending |
-| MND-BR-086 | P01 | The Sales Director prepares the weekly leads report using TSM feedback, including individual lead updates and overall numbers/commentary. | Pending |
+| MND-BR-085 | P02 | A leads report is shared weekly and the Sales Director reviews follow-up timelines. | Pending |
+| MND-BR-086 | P02 | The Sales Director prepares the weekly leads report using TSM feedback, including individual lead updates and overall numbers/commentary. | Pending |
+| MND-BR-087 | P01 | Where an individual contact cannot be verified, retain the prospective distributor company record but remove the unverified individual's contact details; a later verified contact may be linked to the retained company. | Pending |
 | MND-BR-087 | P02 | During week two, the Sales Director coaches and advises the TSM where a distributor lead is not progressing. | Pending |
 | MND-BR-088 | P02 | The TSM retains record ownership and responsibility for direct engagement during week-two coaching. | Pending |
 | MND-BR-089 | P02 | Where there is no progress by week three, the Sales Director and TSM undertake a joint engagement with the prospective distributor. | Pending |
