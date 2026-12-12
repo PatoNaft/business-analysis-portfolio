@@ -1,38 +1,53 @@
+<div align="center">
+
 # Business Analysis Portfolio
 
-**Business Analysis | Salesforce & CRM | Digital Transformation | Process Improvement | Data & BI**
+### Business Analysis · Salesforce & CRM · Digital Transformation · Process Improvement · Data & BI
 
-Welcome to my professional portfolio. This repository brings together selected Business Analysis, CRM, digital transformation and data analytics projects, demonstrating how I translate business needs into structured requirements, practical solutions and measurable outcomes.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Projects-239B72?style=for-the-badge)](https://github.com/PatoNaft/business-analysis-portfolio)
+[![Salesforce](https://img.shields.io/badge/Focus-Salesforce-239B72?style=for-the-badge)](https://github.com/PatoNaft/business-analysis-portfolio/tree/main/02-salesforce-crm-transformation)
+[![CRM](https://img.shields.io/badge/Focus-CRM%20Transformation-239B72?style=for-the-badge)](https://github.com/PatoNaft/business-analysis-portfolio/tree/main/01-activecampaign-crm-implementation)
+
+**Turning business needs into clear requirements, workable processes and evidence-led outcomes.**
+
+</div>
+
+---
 
 ## About
+
+Welcome to my professional portfolio. This repository brings together selected Business Analysis, CRM, digital transformation and data analytics projects, demonstrating how I translate business needs into structured requirements, practical solutions and measurable outcomes.
 
 I bring **20+ years of broader international professional experience** across data analytics, market research, business strategy, consulting and media, alongside hands-on Business Analysis experience in CRM implementation, process improvement and digital change.
 
 My work connects business stakeholders, operational processes and technology teams. I focus on understanding the problem, documenting requirements clearly, evaluating options, modelling current and future processes, supporting solution design and validating outcomes.
 
-## Core capabilities
+> **My approach:** Understand the business problem → establish requirements → analyse processes → shape the solution → validate delivery → assess outcomes.
 
-- **Business Analysis:** stakeholder engagement, requirements elicitation, business cases, BRDs/FRDs, user stories, acceptance criteria and traceability.
-- **Process modelling:** AS-IS / TO-BE analysis, BPMN 2.0, workflow design and process improvement.
-- **Solution design:** UML use cases, wireframes, functional workflows and CRM solution analysis.
-- **Delivery and validation:** Agile ways of working, UAT planning and execution, issue tracking and project closure.
-- **CRM and digital change:** Salesforce, ActiveCampaign, CRM workflows, customer onboarding and process integration.
-- **Data and BI:** SQL, Power BI, data analysis, KPI design and reporting.
+## Portfolio at a glance
 
-## Selected projects
+| Portfolio area | What you will find |
+|---|---|
+| **CRM implementation** | ActiveCampaign implementation, process analysis, requirements, UAT and project closure evidence |
+| **Salesforce transformation** | Salesforce CRM analysis, business process design, requirements and a clearly labelled simulated Lead-to-Cash case study |
+| **Process analysis and modelling** | AS-IS / TO-BE analysis, BPMN, workflows and process improvement |
+| **Data and business intelligence** | SQL, Power BI, dashboards, KPI reporting and analytical projects |
 
-### 1. CRM Implementation — ActiveCampaign
+## Featured projects
+
+### 01 · CRM Implementation — ActiveCampaign
+
+**An end-to-end CRM implementation supported by a documented Business Analysis lifecycle.**
 
 Delivered an end-to-end CRM implementation project, leading the Business Analysis lifecycle to transition the organisation from a manual, Excel-based lead recording and sales management system to ActiveCampaign CRM.
 
-**Business analysis deliverables**
-- Business case and options assessment.
-- AS-IS process analysis and BPMN process map.
-- TO-BE process design and BPMN process map.
-- UML use-case diagram.
-- Website / user-interface wireframes.
-- CRM operating procedure.
-- Project closure report and lessons learned.
+**Selected evidence**
+- Business case and options rationale.
+- AS-IS and TO-BE BPMN process maps.
+- UML use-case diagram and wireframes.
+- CRM standard operating procedure.
+- Use case specification, UAT plan and 36-scenario test catalogue.
+- Requirements Traceability Matrix (RTM) and project closure report.
 
 **Reported project outcomes**
 - 30 of 36 UAT tests passed (83%).
@@ -43,37 +58,48 @@ Delivered an end-to-end CRM implementation project, leading the Business Analysi
 
 *These figures are presented as reported project outcomes, not as independently verified benefits. The organisation and individual names in the supporting project materials have been anonymised; names marked with an asterisk (*) are pseudonyms.*
 
-### 2. Salesforce CRM and Business Process Transformation
+**[Explore the ActiveCampaign case study and 10 project artefacts →](01-activecampaign-crm-implementation/README.md)**
 
-A developing collection of CRM Business Analysis work, including requirements, process analysis, stakeholder engagement, user stories, acceptance criteria and solution validation.
+---
 
-### 3. Data Analytics and Business Intelligence
+### 02 · Salesforce CRM and Business Process Transformation
 
-Selected data projects demonstrating SQL, Power BI, analytical problem-solving, dashboard development, KPI reporting and the translation of data into business insight.
+**Salesforce-focused Business Analysis, with practical process analysis and traceable requirements.**
 
-See the links to my other repositories below.
+This portfolio area includes selected Salesforce Business Analysis work and a developing simulated case study:
 
-## Repository structure
+- Stakeholder engagement and requirements analysis.
+- AS-IS / TO-BE process modelling.
+- Business rules, user stories and acceptance criteria.
+- CRM workflows, data and integration considerations.
+- Traceability, open questions and validation.
 
-```text
-business-analysis-portfolio/
-├── README.md
-├── 01-activecampaign-crm-implementation/
-│   ├── README.md
-│   ├── 01-business-case/
-│   ├── 02-as-is-process-map/
-│   ├── 03-to-be-process-map/
-│   ├── 04-use-case-diagram/
-│   ├── 05-website-wireframes/
-│   ├── 06-operating-procedure/
-│   └── 07-project-closure/
-├── 02-salesforce-crm-transformation/
-│   └── README.md
-├── 03-process-analysis-and-modelling/
-│   └── README.md
-└── 04-data-and-business-intelligence/
-    └── README.md
-```
+**Featured case study — MindDon:** a fictional Kenyan flower and horticultural exporter used to demonstrate a structured Salesforce Sales Cloud Lead-to-Cash transformation. It is explicitly labelled as simulated portfolio work, not a live implementation.
+
+**[Explore Salesforce projects →](02-salesforce-crm-transformation/README.md)**
+
+---
+
+### 03 · Process Analysis and Modelling
+
+A dedicated area for process analysis, process architecture, BPMN models and improvement opportunities.
+
+**[Explore process analysis projects →](03-process-analysis-and-modelling/README.md)**
+
+### 04 · Data and Business Intelligence
+
+Selected projects demonstrating SQL, Power BI, analytical problem-solving, dashboard development, KPI reporting and the translation of data into business insight.
+
+**[Explore data and BI projects →](04-data-and-business-intelligence/README.md)**
+
+## Core capabilities
+
+- **Business Analysis:** stakeholder engagement, requirements elicitation, business cases, BRDs/FRDs, user stories, acceptance criteria and traceability.
+- **Process modelling:** AS-IS / TO-BE analysis, BPMN 2.0, workflow design and process improvement.
+- **Solution design:** UML use cases, wireframes, functional workflows and CRM solution analysis.
+- **Delivery and validation:** Agile ways of working, UAT planning and execution, issue tracking and project closure.
+- **CRM and digital change:** Salesforce, ActiveCampaign, CRM workflows, customer onboarding and process integration.
+- **Data and BI:** SQL, Power BI, data analysis, KPI design and reporting.
 
 ## Related data and technology projects
 
@@ -86,7 +112,7 @@ business-analysis-portfolio/
 
 ## How to use this portfolio
 
-Each project will include, where available and approved for public sharing:
+Each project includes, where available and approved for public sharing:
 1. Business context and problem statement.
 2. Objectives, scope and stakeholder needs.
 3. Analysis approach and key requirements.
@@ -102,4 +128,12 @@ All examples published here must be suitable for public release. Client-identify
 - **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
 - **LinkedIn:** Add your LinkedIn profile URL here.
 
-Thank you for taking the time to review my work.
+---
+
+<div align="center">
+
+**Thank you for reviewing my work.**
+
+<sub>Business Analysis · CRM Transformation · Process Improvement · Data & Commercial Insight</sub>
+
+</div>
