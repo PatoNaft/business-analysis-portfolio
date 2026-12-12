@@ -76,7 +76,7 @@
 ### US-P04-03 — Check quotation terms
 **As a** Finance/Sales user, **I want** quotation-specific payment terms checked against approved customer terms, **so that** conflicting commitments are resolved.
 
-- Given quote terms conflict with approved customer terms, when the quote is reviewed, then the conflict is flagged and issue is held for resolution.
+- Given quote terms conflict with approved customer terms, when the quote is reviewed, then the quote/order is held, the discrepancy is routed to the Sales Director and Finance Director, and progression remains blocked until an authorised resolution is recorded.
 - Given the conflict is resolved by authorised business decision-makers, when the resolution is recorded, then the quote can continue through approval.
 
 ### US-P04-04 — Validate the customer PO
@@ -117,7 +117,7 @@
 | P04-UAT-006 | Attempt to issue unapproved quote | Issue is blocked |
 | P04-UAT-007 | Approve quote version | Approver, date and exact version are recorded |
 | P04-UAT-008 | Amend a quote after approval | New version is created and routed for approval |
-| P04-UAT-009 | Quote terms conflict with approved customer terms | Conflict is flagged and quote issue is held |
+| P04-UAT-009 | Quote terms conflict with approved customer terms | Quote/order is held; discrepancy is routed to Sales Director and Finance Director; progression remains blocked until resolution is recorded |
 | P04-UAT-010 | Issue approved quotation | Issued version, date and validity are recorded |
 | P04-UAT-011 | Record distributor PO | PO reference/date/document reference are retained |
 | P04-UAT-012 | PO matches approved quote | TSM records match and pack can proceed |
