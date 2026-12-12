@@ -45,7 +45,7 @@ This design does not move order, inventory, production, invoicing or payment own
 8. Salesforce retains quote versions and identifies the exact version submitted for approval.
 9. Every quotation is routed to the Sales Director for approval, regardless of value. CEO quotation approval is not part of the current process.
 10. An unapproved or changed quotation must not be sent to the distributor as an approved offer.
-11. Before approval/issue, the proposed control checks quotation payment terms against the Finance Director-approved customer credit/payment terms from P03. Any conflict is held for resolution by Sales Director and Finance Director. This is a proposed control; detailed authority and exception rules remain to be agreed.
+11. Before approval/issue, the proposed control checks quotation payment terms against the Finance Director-approved customer credit/payment terms from P03. If they conflict, the quote/order is placed on hold until the Sales Director and Finance Director resolve the discrepancy. The Sales Director determines commercial pricing/quotation terms; the Finance Director retains authority over approved credit limits and customer payment terms. No informal override is permitted.
 12. Once approved, the TSM sends the approved quotation to the distributor and records issue date, version and validity.
 
 ### Stage 3 — Receive and validate distributor PO
@@ -111,7 +111,7 @@ Salesforce standard Opportunity and Quote capabilities may support some of this 
 - Finance performs the three-way check of order sheet, approved quotation and PO.
 - FreshPortal order creation occurs only after Finance's check passes.
 - FreshPortal remains authoritative for the order; Salesforce stores the ERP order reference and agreed status only.
-- The Finance Director-approved customer credit/payment terms and Sales Director-determined quotation terms are distinct. A conflict must be resolved before the quotation is issued or order accepted; the final policy is an open decision.
+- The Finance Director-approved customer credit/payment terms and Sales Director-determined quotation terms are distinct. A conflict places the quote/order on hold until the Sales Director and Finance Director resolve it; no informal override of approved credit terms is permitted.
 - CEO quotation approval is not required under the current process.
 - Preserve quote and PO version history and approval evidence.
 - No sourcing or production authorisation is implied by P04 order creation; P05 requires Finance acceptance of the LC before sourcing begins.
@@ -123,7 +123,7 @@ Salesforce standard Opportunity and Quote capabilities may support some of this 
 - Route every quote version to Sales Director approval.
 - Prevent issue of a quote version that is not approved.
 - Record approval against the exact quote version.
-- Flag quote terms that differ from customer credit/payment terms for manual resolution.
+- Place a quote/order on hold when quote-specific payment terms conflict with approved customer credit/payment terms; route the discrepancy to the Sales Director and Finance Director for resolution.
 - Capture PO details and record TSM's match/discrepancy outcome.
 - Route complete order packs to Finance and capture returned reasons.
 - Do not mark an order created until a valid FreshPortal order reference is returned/confirmed.
@@ -155,7 +155,7 @@ Automation and integrations are proposed and depend on Salesforce capability, Fr
 | P04-OD-01 | Confirm sales pipeline stages, definitions and probability rules | Sales Director |
 | P04-OD-02 | Confirm approved quotation template and mandatory fields | Sales Director |
 | P04-OD-03 | Confirm whether all revisions or only substantive changes require reapproval | Sales Director |
-| P04-OD-04 | Define how quotation-specific terms are reconciled with P03 customer credit/payment terms | Sales Director / Finance Director |
+| P04-OD-04 | Define the detailed workflow, evidence and authority for resolving a conflict between quotation-specific terms and approved customer credit/payment terms | Sales Director / Finance Director |
 | P04-OD-05 | Confirm exceptional discount/margin approval rules | Sales Director |
 | P04-OD-06 | Confirm Excel order sheet mandatory fields and ownership | Finance |
 | P04-OD-07 | Define Finance rejection/rework workflow and service expectations | Finance |
