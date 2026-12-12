@@ -29,12 +29,17 @@ Analyse and improve MindDon's end-to-end Lead-to-Cash business processes, from m
 | P02 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 22 UAT scenarios | Approved working baseline; subject to future review |
 | P03 TO-BE Process Design | Proposed onboarding workflow, status model, data model, controls and system boundaries | Proposed working design; validation required |
 | P03 TO-BE BPMN | Editable Draw.io process map | Proposed working design; validation required |
-| P03 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 28 UAT scenarios | Proposed working design; validation required |\n| P04 TO-BE Process Design | Opportunity, quotation, PO validation, Finance checks and ERP order handoff | Approved working baseline; subject to future review |\n| P04 TO-BE BPMN | Editable Draw.io process map | Approved working baseline; subject to future review |\n| P04 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 28 UAT scenarios | Approved working baseline; subject to future review |
+| P03 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 28 UAT scenarios | Proposed working design; validation required |
+| P04 TO-BE Process Design | Opportunity, quotation, PO validation, Finance checks and ERP order handoff | Approved working baseline; subject to future review |
+| P04 TO-BE BPMN | Editable Draw.io process map | Approved working baseline; subject to future review |
+| P04 Requirements, User Stories and UAT | Functional/non-functional requirements, user stories, acceptance criteria and 28 UAT scenarios | Approved working baseline; subject to future review |
 | P03 — Qualified Distributor to Approved Customer | KYC/KYB, risk classification, approvals and ERP customer creation | Draft |
 | P04 — Opportunity to Order | Pricing, quotation, PO validation and ERP order creation | Draft |
-| P05 — Order to Delivery, Invoice and Payment | LC, sourcing, QA, export, delivery, invoicing and settlement | Draft |\n| P05 TO-BE Process Design | LC acceptance, sourcing, production, quality release, export, delivery, invoicing, payment and claims | Proposed working design; validation required |
+| P05 — Order to Delivery, Invoice and Payment | LC, sourcing, QA, export, delivery, invoicing and settlement | Draft |
+| P05 TO-BE Process Design | LC acceptance, sourcing, production, quality release, export, delivery, invoicing, payment and claims | Proposed working design; validation required |
 | P05 TO-BE BPMN | Editable Draw.io process map | Proposed working design; validation required |
-| P05 Requirements, User Stories and UAT | Functional/non-functional requirements, 10 user stories and 37 planned UAT scenarios | Proposed working design; validation required |\n
+| P05 Requirements, User Stories and UAT | Functional/non-functional requirements, 10 user stories and 37 planned UAT scenarios | Proposed working design; validation required |
+
 | Business Rules and Requirements | P01/P02 master register plus P03–P05 addendum | Draft |
 | Open Questions and Validation Log | P01/P02 master log plus P03–P05 addendum | Draft |
 
@@ -63,7 +68,11 @@ Future Salesforce integrations, workflow automation, migration and data storage 
 - [P02 — Requirements, User Stories and UAT Traceability](04-to-be-design/P02-Requirements-User-Stories-and-UAT.md)
 - [P03 — Qualified Distributor to Approved Customer (TO-BE Design)](04-to-be-design/P03-Qualified-Distributor-to-Approved-Customer-TO-BE.md)
 - [P03 — Qualified Distributor to Approved Customer (TO-BE BPMN — Draw.io)](04-to-be-design/P03-Qualified-Distributor-to-Approved-Customer-TO-BE.drawio)
-- [P03 — Requirements, User Stories and UAT Traceability](04-to-be-design/P03-Requirements-User-Stories-and-UAT.md)\n- [P04 — Opportunity to Order (TO-BE Design)](04-to-be-design/P04-Opportunity-to-Order-TO-BE.md)\n- [P04 — Opportunity to Order (TO-BE BPMN — Draw.io)](04-to-be-design/P04-Opportunity-to-Order-TO-BE.drawio)\n- [P04 — Requirements, User Stories and UAT Traceability](04-to-be-design/P04-Requirements-User-Stories-and-UAT.md)\n- [P05 — Order to Delivery, Invoice and Payment (TO-BE Design)](04-to-be-design/P05-Order-to-Delivery-Invoice-and-Payment-TO-BE.md)
+- [P03 — Requirements, User Stories and UAT Traceability](04-to-be-design/P03-Requirements-User-Stories-and-UAT.md)
+- [P04 — Opportunity to Order (TO-BE Design)](04-to-be-design/P04-Opportunity-to-Order-TO-BE.md)
+- [P04 — Opportunity to Order (TO-BE BPMN — Draw.io)](04-to-be-design/P04-Opportunity-to-Order-TO-BE.drawio)
+- [P04 — Requirements, User Stories and UAT Traceability](04-to-be-design/P04-Requirements-User-Stories-and-UAT.md)
+- [P05 — Order to Delivery, Invoice and Payment (TO-BE Design)](04-to-be-design/P05-Order-to-Delivery-Invoice-and-Payment-TO-BE.md)
 - [P05 — Order to Delivery, Invoice and Payment (TO-BE BPMN — Draw.io)](04-to-be-design/P05-Order-to-Delivery-Invoice-and-Payment-TO-BE.drawio)
 - [P05 — Requirements, User Stories and UAT Traceability](04-to-be-design/P05-Requirements-User-Stories-and-UAT.md)
 - [P03 — Qualified Distributor to Approved Customer](02-as-is-processes/P03-Qualified-Distributor-to-Approved-Customer.md)
