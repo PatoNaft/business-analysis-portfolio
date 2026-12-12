@@ -2,10 +2,10 @@
 
 **Project reference:** MINDDON-CRM-001  
 **Version:** 0.1  
-**Status:** Proposed working baseline — subject to business and technical validation  
+**Status:** Approved working baseline — subject to future business and technical review  
 **Related design:** [P04 TO-BE Process Design](P04-Opportunity-to-Order-TO-BE.md)
 
-> MindDon is a fictional simulated portfolio case study. These requirements describe a proposed workflow, not a live implementation. Requirement IDs are illustrative and must be reconciled with the master register before formal baselining.
+> MindDon is a fictional simulated portfolio case study. These requirements describe the approved working design for a simulated portfolio workflow, not a live implementation. UAT scenarios are planned test cases; they are not evidence that a system has been built or tested. The P04 requirement IDs are maintained within this process-level specification for traceability. Cross-register alignment and any implementation-level refinement remain subject to future review.
 
 ## 1. Functional requirements
 
