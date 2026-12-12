@@ -22,7 +22,7 @@ IDs are retained from the working process documents. The complete project regist
 | ID | Process | Candidate business rule | Validation status |
 |---|---|---|---|
 | MND-BR-076 | P02 | Exhibition contacts are screened to establish whether the individual is the appropriate distributor contact or a relevant decision-maker before being treated as a confirmed contact for Sales handover. | Pending |
-| MND-BR-077 | P02 | Once the appropriate contact is confirmed, Marketing captures and updates both distributor organisation details and individual contact details in Excel. If an individual cannot be verified, retain the company record and remove the unverified individual's contact details. | Pending |
+| MND-BR-077 | P01 | Once the appropriate contact is confirmed, Marketing captures and updates both distributor organisation details and individual contact details in Excel. If an individual cannot be verified, retain the company record and remove the unverified individual's contact details. | Pending |
 | MND-BR-078 | P02 | Marketing sends the screened prospect list and follow-up plan to the Sales Director. | Pending |
 | MND-BR-079 | P02 | The Sales Director allocates each distributor prospect to a TSM based on territory or prospect size. | Pending |
 | MND-BR-080 | P02 | The assigned TSM is expected to make initial contact within one week of P01 handover. | Pending |
@@ -32,7 +32,8 @@ IDs are retained from the working process documents. The complete project regist
 | MND-BR-084 | P01 | The assignment email includes the distributor company and associated contact details. | Pending |
 | MND-BR-085 | P02 | A leads report is shared weekly and the Sales Director reviews follow-up timelines. | Pending |
 | MND-BR-086 | P02 | The Sales Director prepares the weekly leads report using TSM feedback, including individual lead updates and overall numbers/commentary. | Pending |
-| MND-BR-087 | P01 | Where an individual contact cannot be verified, retain the prospective distributor company record but remove the unverified individual's contact details; a later verified contact may be linked to the retained company. | Pending |
+| MND-BR-088 | P01 | Where an individual contact cannot be verified, retain the prospective distributor company record but remove the unverified individual's contact details; a later verified contact may be linked to the retained company. | Pending |
+
 | MND-BR-087 | P02 | During week two, the Sales Director coaches and advises the TSM where a distributor lead is not progressing. | Pending |
 | MND-BR-088 | P02 | The TSM retains record ownership and responsibility for direct engagement during week-two coaching. | Pending |
 | MND-BR-089 | P02 | Where there is no progress by week three, the Sales Director and TSM undertake a joint engagement with the prospective distributor. | Pending |
@@ -57,11 +58,11 @@ IDs are retained from the working process documents. The complete project regist
 | ID | Process | Candidate requirement | Type | Priority |
 |---|---|---|---|---|
 | MND-REQ-059 | P01 | Maintain distributor organisation records and associated individual contact records as distinct, related entities. | Data | High |
-| MND-REQ-060 | P01 | Capture progress updates against each distributor lead. | Functional | High |
-| MND-REQ-061 | P01 | Capture lead status, follow-up activity and TSM feedback using agreed structured fields while retaining narrative notes. | Functional / Reporting | High |
-| MND-REQ-062 | P01 | Provide aggregate lead pipeline figures across TSMs. | Reporting | High |
-| MND-REQ-063 | P01 | Support management commentary and reporting on overall lead progress. | Reporting | Medium |
-| MND-REQ-064 | P01 | Enable the Sales Director to monitor overdue follow-ups and lead progress by TSM. | Reporting | High |
+| MND-REQ-060 | P02 | Capture progress updates against each distributor lead. | Functional | High |
+| MND-REQ-061 | P02 | Capture lead status, follow-up activity and TSM feedback using agreed structured fields while retaining narrative notes. | Functional / Reporting | High |
+| MND-REQ-062 | P02 | Provide aggregate lead pipeline figures across TSMs. | Reporting | High |
+| MND-REQ-063 | P02 | Support management commentary and reporting on overall lead progress. | Reporting | Medium |
+| MND-REQ-064 | P02 | Enable the Sales Director to monitor overdue follow-ups and lead progress by TSM. | Reporting | High |
 | MND-REQ-065 | P01 | Record one accountable TSM owner for each distributor organisation and maintain an auditable ownership history. | Functional / Audit | High |
 | MND-REQ-066 | P02 | Record distributor assignment date and support monitoring of the one-week initial follow-up expectation. | Functional / Reporting | High |
 | MND-REQ-067 | P02 | Record coaching, joint engagement and management intervention activities against the distributor lead. | Functional / Audit | High |
