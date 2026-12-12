@@ -77,17 +77,47 @@ This dimensional structure allows the report to analyse sales across common busi
 
 ### Power BI dashboard
 
-The Sales Overview report shown in the project includes:
+The report is organised into three interactive pages, each serving a distinct analytical purpose. The screenshots supplied for this portfolio show the report pages in Power BI Desktop.
 
-- **Sales KPI:** headline sales measure and budget comparison.
-- **Sales by customer:** customer-level ranking and comparison.
-- **Sales by product:** product-level ranking and comparison.
-- **Sales by product category:** category contribution visualised as a proportion of sales.
-- **Sales versus budget:** time-based comparison of sales and budget values.
-- **Sales by customer city:** geographical view of customer sales.
-- **Report filters:** customer city, product subcategory, category and product name.
+#### Page 1 — Sales Overview
 
-The project screenshots show a headline KPI value of 21,100,000 and a budget figure displayed alongside it. These are dashboard values from the illustrated report, not independently verified financial results or claims of business impact.
+The executive-style overview brings together the headline sales measure and supporting performance visuals:
+
+- **Sales KPI and budget context:** headline sales value displayed alongside the budget measure.
+- **Sales by customer:** ranked customer contribution to sales.
+- **Sales by product:** ranked product performance.
+- **Sales by product category:** category mix, with the report distinguishing Bikes, Accessories and Clothing.
+- **Sales versus budget:** monthly trend comparison of sales and budget values.
+- **Sales by customer city:** geographical distribution of customer sales.
+- **Slicers:** year, month, customer city, product subcategory, category and product name.
+
+This page is designed to help a sales manager scan overall performance, compare sales with budget and identify customers, products and locations that warrant closer attention.
+
+#### Page 2 — Customer Details
+
+The customer page moves from the overall picture to customer-level analysis. It retains the shared year/month and business filters and presents:
+
+- Sales by customer, allowing comparison of individual customer contributions.
+- Sales by product category, showing the category mix associated with the selected context.
+- A customer-by-month matrix, with monthly sales and a total for each customer.
+- Budget and sales context to support performance review.
+
+This view supports questions such as which customers contribute most, how their purchasing varies over the year and where sales representatives may want to focus customer follow-up.
+
+#### Page 3 — Product Details
+
+The product page shifts the analysis to product and subcategory performance. It includes:
+
+- Sales by product category.
+- Sales by subcategory, including the displayed comparison between Mountain Bikes and Road Bikes.
+- A product subcategory-by-month matrix, with monthly values and totals.
+- Shared year/month and customer/geography/product filters.
+
+This view helps users compare product groups, examine sales patterns over time and identify stronger-performing categories and subcategories.
+
+#### Dashboard values and interpretation
+
+The screenshots show a headline KPI value of **21,100,000** and a budget figure displayed alongside it. The report also displays monthly sales values and customer/product totals. These are values visible in the illustrated report, not independently verified financial results or claims of business impact. The dashboard's displayed figures should be interpreted in the context of its selected filters and underlying sample/training dataset.
 
 ### Tools and techniques
 
