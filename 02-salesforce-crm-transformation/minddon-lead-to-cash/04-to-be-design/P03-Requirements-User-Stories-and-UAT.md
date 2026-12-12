@@ -39,6 +39,7 @@
 | P03-FR-026 | The solution shall prevent duplicate CRM Account creation during Lead conversion/onboarding, subject to agreed matching rules. | Must |
 | P03-FR-027 | The solution shall display FreshPortal as the authoritative source for customer master and credit/terms data. | Must |
 | P03-FR-028 | The solution shall record integration status and errors for FreshPortal customer creation exchange, where integration is implemented. | Should |
+| P03-FR-029 | If the Sales Director declines a Standard- or Medium-risk application, the solution shall reject and close the application and retain the decision rationale, approver and date. | Must |
 
 ## 2. Non-functional and integration requirements
 
@@ -100,6 +101,14 @@
 - Given a possible match is found, when Finance records the result, then customer creation is held for manual resolution.
 - Given no duplicate is identified and all required approvals are evidenced, when Finance creates the customer, then the FreshPortal customer ID is recorded against the onboarding record.
 
+### US-P03-09 — Record Sales Director rejection for Standard/Medium risk
+
+**As a** Sales Director, **I want** a declined Standard- or Medium-risk application to be rejected and closed with an auditable decision record, **so that** the approval route has a clear terminal outcome.
+
+- Given a Standard- or Medium-risk application is awaiting Sales Director approval, when the Sales Director declines it, then the application is rejected and closed.
+- The decision rationale, approver, date and supporting evidence reference are retained.
+- The CEO is not routed an approval task for this Standard/Medium decision.
+
 ### US-P03-08 — Record credit approval separately
 **As a** Finance Director, **I want** to approve credit limit and payment terms as a separate decision, **so that** credit authority is not confused with due-diligence or risk approval.
 
@@ -145,7 +154,7 @@
 | P03-UAT-026 | Review audit history after reassessment and approval | Previous outcomes, signatories and status changes remain traceable |
 | P03-UAT-027 | Integration call fails during customer creation | Error is logged; no false success/readiness status is displayed |
 | P03-UAT-028 | CRM detects possible duplicate Account | Conversion/onboarding is held for agreed duplicate resolution |
-| P03-UAT-029 | Sales Director declines a Standard- or Medium-risk application | Application is rejected and closed; decision rationale, approver and date are retained |
+| P03-UAT-029 | P03-FR-029 / US-P03-09 | Sales Director declines a Standard- or Medium-risk application | Application is rejected and closed; decision rationale, approver and date are retained |
 
 ## 5. Traceability summary
 
