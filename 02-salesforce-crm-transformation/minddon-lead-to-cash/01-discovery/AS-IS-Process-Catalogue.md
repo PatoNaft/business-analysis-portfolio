@@ -12,10 +12,10 @@ This catalogue defines the high-level current-state Lead-to-Cash process archite
 
 | ID | Process | Start | End | Status |
 |---|---|---|---|---|
-| P01 | Marketing to Lead | Marketing activity or prospect engagement | Screened prospect assigned to a TSM by Sales Director | Documented draft v0.3 |
+| P01 | Marketing to Lead | Marketing activity or prospect engagement | Screened prospect assigned to a TSM by Sales Director | Documented draft v0.4 |
 | P02 | Lead to Qualified Distributor | TSM receives assigned prospect | Commercially suitable prospect ready for KYC/KYB, or closed | Documented draft v0.2 |
-| P03 | Qualified Distributor to Approved Customer | Commercially suitable prospect enters due diligence | Required due-diligence/risk approvals complete and customer created in FreshPortal | Documented draft v0.2 |
-| P04 | Opportunity to Order | Approved distributor has a sales requirement | Finance creates FreshPortal order and TSM confirms to distributor | Documented draft v0.2 |
+| P03 | Qualified Distributor to Approved Customer | Commercially suitable prospect enters due diligence | Required due-diligence/risk approvals complete, FreshPortal customer created, credit decision recorded and Sales notified | Documented draft v0.3 |
+| P04 | Opportunity to Order | Approved distributor has a sales requirement | Finance creates FreshPortal order and TSM confirms to distributor | Documented draft v0.3 |
 | P05 | Order to Delivery, Invoice and Payment | Confirmed order enters LC process | Delivery acceptance, invoice issuance and payment reconciliation tracked separately | Documented draft v0.2 |
 
 ## 3. High-level flow
