@@ -88,9 +88,11 @@ A dedicated area for process analysis, process architecture, BPMN models and imp
 
 ### 04 · Data and Business Intelligence
 
-Selected projects demonstrating SQL, Power BI, analytical problem-solving, dashboard development, KPI reporting and the translation of data into business insight.
+**Sales Management & Performance Analysis:** a SQL Server and Power BI project translating sales-management user stories into a dimensional data model and a three-page interactive report: Sales Overview, Customer Details and Product Details. The analysis covers sales versus budget, customer and product performance, category/subcategory trends, monthly results and customer geography.
 
-**[Explore data and BI projects →](04-data-and-business-intelligence/README.md)**
+The supporting case study documents the business requirements, SQL preparation, Calendar/Customers/Products dimensions, Internet Sales and Budget fact tables, report design and evidence limitations.
+
+**[Explore the Sales Management case study →](04-data-and-business-intelligence/README.md)**
 
 ## Core capabilities
 
