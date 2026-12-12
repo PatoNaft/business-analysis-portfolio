@@ -12,7 +12,7 @@
 
 ## 1. Purpose
 
-Document how MindDon currently generates potential distributor contacts, screens exhibition contacts, captures company and individual details, transfers prospects to Sales and monitors early lead follow-up.
+Document how MindDon currently generates potential distributor contacts, screens exhibition contacts, captures company and individual details, and transfers screened prospects to Sales.
 
 ## 2. Process boundary
 
@@ -20,9 +20,9 @@ Document how MindDon currently generates potential distributor contacts, screens
 
 **End:** The Sales Director assigns the distributor prospect to one TSM and communicates the assignment by email. The TSM then begins the P02 lead qualification process.
 
-**Included:** Marketing channels, initial contact screening, organisation/contact capture, marketing reporting, Sales handover, TSM assignment and weekly lead monitoring.
+**Included:** Marketing channels, initial contact screening, organisation/contact capture, marketing reporting, Sales handover and TSM assignment.
 
-**Excluded:** Detailed distributor qualification, questionnaire assessment, formal KYC/KYB, customer approval and opportunity management.
+**Excluded:** Weekly lead monitoring and follow-up (covered in P02), detailed distributor qualification, questionnaire assessment, formal KYC/KYB, customer approval and opportunity management.
 
 ## 3. Participants and responsibilities
 
@@ -30,8 +30,8 @@ Document how MindDon currently generates potential distributor contacts, screens
 |---|---|
 | Marketing Team | Plans and executes marketing activity; identifies prospects; screens exhibition contacts; captures confirmed company and contact details; prepares follow-up information. |
 | Marketing Director | Receives marketing performance reports and oversees marketing activity. |
-| Sales Director | Reviews screened prospects; allocates each distributor to one TSM; approves reassignment; prepares weekly leads report and monitors follow-up timelines. |
-| Territory Sales Manager (TSM) | Receives assigned distributor prospect; owns the lead; makes initial contact and provides individual progress feedback. |
+| Sales Director | Reviews screened prospects; allocates each distributor to one TSM and communicates the assignment. |
+| Territory Sales Manager (TSM) | Receives the assigned distributor prospect and becomes accountable for the P02 lead qualification process. |
 
 ## 4. Lead generation channels
 
@@ -58,11 +58,9 @@ A collected business card is not automatically treated as a confirmed distributo
 
 ### 5.3 Capture organisation and individual details
 
-Once the appropriate contact has been confirmed, Marketing captures and updates both:
-- The prospective distributor company's details.
-- The individual's contact details and relationship to that company.
+Once the appropriate contact has been confirmed, Marketing captures and updates both the prospective distributor company's details and the individual's contact details and relationship to that company in Excel.
 
-The details are maintained in Excel. The exact mandatory company and individual fields have not yet been confirmed.
+**Unverified contact outcome (confirmed business decision):** Retain the prospective distributor company record, but remove the unverified individual's contact details. Do not hand over that individual as a verified contact. If a suitable contact is verified later, capture the new contact and associate it with the retained company record. The exact mandatory company and individual fields have not yet been confirmed.
 
 The organisation and person must be understood as distinct but related records: one distributor company may have more than one associated contact.
 
@@ -82,17 +80,9 @@ The Sales Director reviews the prospect and assigns the distributor to one TSM, 
 
 The Sales Director communicates the assignment by email to the TSM, including the company and contact details.
 
-### 5.7 Monitor lead follow-up
+### 5.7 Complete handover to Sales
 
-The TSM is expected to make initial contact within one week of assignment.
-
-A leads report is shared every week. The Sales Director prepares and circulates the report using feedback from TSMs. Feedback covers each distributor prospect as well as overall numbers and commentary. TSMs describe what the prospective client has said and the progress made; they do not currently use a standardised set of lead statuses.
-
-The Sales Director reviews timelines through the weekly report.
-
-### 5.8 Reassign distributor ownership where required
-
-The Sales Director decides and approves any transfer of a distributor from one TSM to another. TSMs do not independently transfer ownership. The exact communication and record-update steps for reassignment require further validation.
+The Sales Director assigns the distributor organisation to one TSM and communicates the assignment by email. The handover is complete when the assigned TSM receives the company and verified contact information. The TSM's initial contact and subsequent lead monitoring are covered in P02.
 
 ## 6. AS-IS process flow
 
@@ -114,11 +104,8 @@ flowchart TD
     L --> M
     M --> N["Assign distributor to one TSM"]
     N --> O["Email company and contact details to TSM"]
-    O --> P["TSM owns distributor lead and makes initial contact"]
-    P --> Q["TSMs provide individual updates and overall feedback"]
-    Q --> R["Sales Director prepares weekly leads report"]
-    R --> S["Sales Director checks follow-up timelines"]
-    S --> T([Handover to P02: Lead to Qualified Distributor])
+    O --> P["Handover complete: TSM receives distributor organisation and verified contact details"]
+    P --> T([P02: Lead to Qualified Distributor])
 ```
 
 ## 7. Current systems and records
@@ -131,7 +118,7 @@ flowchart TD
 | Marketing performance report | PowerPoint |
 | Marketing-to-Sales handover | Email |
 | Sales Director-to-TSM assignment | Email |
-| Weekly lead updates and monitoring | TSM feedback consolidated by Sales Director |
+| Weekly lead updates and monitoring | Covered in P02; outside P01 boundary |
 
 No integrated CRM currently connects campaign activity, distributor organisations, contacts, lead assignment, follow-up and commercial outcomes.
 
@@ -140,6 +127,7 @@ No integrated CRM currently connects campaign activity, distributor organisation
 | ID | Draft rule |
 |---|---|
 | MND-BR-076 | Exhibition contacts are screened to establish whether the individual is the appropriate distributor contact or a relevant decision-maker before being treated as a confirmed contact for Sales handover. |
+| MND-BR-087 | Where an individual contact cannot be verified, retain the prospective distributor company record but remove the unverified individual's contact details; a later verified contact may be linked to the retained company. |
 | MND-BR-077 | Once the appropriate contact is confirmed, Marketing captures and updates both the distributor organisation details and the individual's contact details in Excel. |
 | MND-BR-078 | Marketing sends the screened prospect list and follow-up plan to the Sales Director. |
 | MND-BR-079 | The Sales Director allocates each distributor prospect to a TSM based on territory or prospect size. |
@@ -164,6 +152,8 @@ All rules are candidate rules and remain subject to business validation and cons
 | MND-REQ-063 | The future solution should support management commentary and reporting on overall lead progress. |
 | MND-REQ-064 | The future solution should enable the Sales Director to monitor overdue follow-ups and lead progress by TSM. |
 | MND-REQ-065 | The future solution should record one accountable TSM owner for each distributor organisation and maintain an auditable ownership history. |
+
+Requirements MND-REQ-060–064 concerning lead progress, status, follow-up and reporting are addressed in P02, where weekly monitoring sits within the process boundary.
 
 Candidate requirements are not approved or allocated to a Salesforce feature at this stage.
 
@@ -194,4 +184,4 @@ The current process contains an informal contact-screening control and a central
 
 A future solution may replace manual email-based allocation and consolidated reporting with controlled ownership, activity history, notifications and dashboards. These are TO-BE opportunities only and must not be confused with the documented AS-IS process.
 
-**Document status:** Draft v0.3 — updated from stakeholder discovery; pending review and validation by Marketing Director, Sales Director and Business Owner.
+**Document status:** Draft v0.4 — process boundary and unverified-contact handling updated from stakeholder decisions; pending review and validation by Marketing Director, Sales Director and Business Owner.
