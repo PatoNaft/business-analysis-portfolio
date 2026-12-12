@@ -16,6 +16,9 @@
 
 ## Project preview
 
+**Quick navigation:** [Overview](#project-overview) · [My contribution](#my-business-analysis-contribution) · [Evidence library](#project-evidence-library) · [Testing and outcomes](#testing-and-reported-outcomes) · [Contact](#contact)
+
+
 This case study follows the Business Analysis lifecycle from the initial business case through current-state analysis, future-state process design, solution documentation, data migration support, UAT and project closure.
 
 ```mermaid
