@@ -131,13 +131,12 @@ No integrated CRM currently connects campaign activity, distributor organisation
 | MND-BR-077 | Once the appropriate contact is confirmed, Marketing captures and updates both the distributor organisation details and the individual's contact details in Excel. |
 | MND-BR-078 | Marketing sends the screened prospect list and follow-up plan to the Sales Director. |
 | MND-BR-079 | The Sales Director allocates each distributor prospect to a TSM based on territory or prospect size. |
-| MND-BR-080 | The assigned TSM is expected to make initial contact within one week. |
 | MND-BR-081 | Each prospective distributor organisation is assigned to one TSM. |
 | MND-BR-082 | Only the Sales Director may decide and approve reassignment of a distributor to another TSM. |
 | MND-BR-083 | The Sales Director communicates new distributor assignments to the responsible TSM by email. |
 | MND-BR-084 | The assignment email includes the distributor company and associated contact details. |
-| MND-BR-085 | A leads report is shared weekly and the Sales Director reviews follow-up timelines. |
-| MND-BR-086 | The Sales Director prepares the weekly leads report using TSM feedback, including individual lead updates and overall numbers/commentary. |
+
+Rules MND-BR-080, MND-BR-085 and MND-BR-086 relate to P02 lead follow-up and weekly reporting and are maintained under P02 in the master register.
 
 All rules are candidate rules and remain subject to business validation and consolidation.
 
@@ -146,14 +145,8 @@ All rules are candidate rules and remain subject to business validation and cons
 | ID | Candidate requirement |
 |---|---|
 | MND-REQ-059 | The future solution should maintain distributor organisation records and associated individual contact records as distinct, related entities. |
-| MND-REQ-060 | The future solution should capture progress updates against each distributor lead. |
-| MND-REQ-061 | The future solution should capture lead status, follow-up activity and TSM feedback using agreed structured fields while retaining narrative notes. |
-| MND-REQ-062 | The future solution should provide aggregate lead pipeline figures across TSMs. |
-| MND-REQ-063 | The future solution should support management commentary and reporting on overall lead progress. |
-| MND-REQ-064 | The future solution should enable the Sales Director to monitor overdue follow-ups and lead progress by TSM. |
 | MND-REQ-065 | The future solution should record one accountable TSM owner for each distributor organisation and maintain an auditable ownership history. |
 
-Requirements MND-REQ-060–064 concerning lead progress, status, follow-up and reporting are addressed in P02, where weekly monitoring sits within the process boundary.
 
 Candidate requirements are not approved or allocated to a Salesforce feature at this stage.
 
