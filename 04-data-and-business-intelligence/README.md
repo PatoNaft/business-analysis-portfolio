@@ -17,6 +17,8 @@
 
 [Open the original project preview, including the Power BI report screenshots](https://patrickprojectportofolio.wordpress.com/data-analyst-project-sales-management/)
 
+**Quick navigation:** [Business context](#business-context) · [Analytical workflow](#analytical-workflow) · [SQL preparation](#data-preparation-and-sql) · [Data model](#data-model) · [Power BI report](#power-bi-dashboard) · [Tools](#tools-and-techniques) · [Contact](#contact)
+
 The report is organised into three pages:
 
 | Sales Overview | Customer Details | Product Details |
@@ -26,12 +28,6 @@ The report is organised into three pages:
 **Quick navigation:** [Business context](#business-context) · [Analytical workflow](#analytical-workflow) · [SQL preparation](#data-preparation-and-sql) · [Data model](#data-model) · [Power BI report](#power-bi-dashboard) · [Tools](#tools-and-techniques)
 
 ---
-
-## Contact
-
-- **Email:** [patrick_ogangah@outlook.com](mailto:patrick_ogangah@outlook.com)
-- **LinkedIn:** [linkedin.com/in/patrick-ogangah](https://www.linkedin.com/in/patrick-ogangah/)
-- **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
 
 ---
 
@@ -189,6 +185,14 @@ For each project, the aim is to make the following clear:
 ## Evidence and attribution
 
 Project descriptions distinguish between portfolio presentation pages, technical learning/reference repositories and work for which direct delivery responsibility can be evidenced. Forked repositories are identified as such. No unverified financial impact, performance improvement or business outcome is claimed.
+
+---
+
+## Contact
+
+- **Email:** [patrick_ogangah@outlook.com](mailto:patrick_ogangah@outlook.com)
+- **LinkedIn:** [linkedin.com/in/patrick-ogangah](https://www.linkedin.com/in/patrick-ogangah/)
+- **GitHub:** [github.com/PatoNaft](https://github.com/PatoNaft)
 
 ---
 
