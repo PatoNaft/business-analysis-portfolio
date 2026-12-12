@@ -11,6 +11,21 @@
 
 </div>
 
+## Project preview
+
+**Sales Management & Performance Analysis — SQL Server + Power BI**
+
+[Open the original project preview, including the Power BI report screenshots](https://patrickprojectportofolio.wordpress.com/data-analyst-project-sales-management/)
+
+The report is organised into three pages:
+
+| Sales Overview | Customer Details | Product Details |
+|---|---|---|
+| Executive sales KPIs, budget comparison, customer/product rankings and geography. | Customer-level sales and monthly customer performance. | Product category, subcategory and monthly product performance. |
+
+**Quick navigation:** [Business context](#business-context) · [Analytical workflow](#analytical-workflow) · [SQL preparation](#data-preparation-and-sql) · [Data model](#data-model) · [Power BI report](#power-bi-dashboard) · [Tools](#tools-and-techniques)
+
+---
 
 ## Contact
 
