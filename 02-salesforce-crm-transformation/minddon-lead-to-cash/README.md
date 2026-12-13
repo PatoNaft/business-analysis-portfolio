@@ -7,7 +7,7 @@
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
 
-**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Phase 4.1 — Remediation and revalidation](#phase-41--remediation-and-revalidation) · [Phase 5 — Deployment and cutover](#phase-5--deployment-and-cutover) · [Phase 6 — User documentation](#phase-6--user-documentation) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
+**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Phase 4.1 — Remediation and revalidation](#phase-41--remediation-and-revalidation) · [Phase 5 — Deployment and cutover](#phase-5--deployment-and-cutover) · [Phase 6 — User documentation](#phase-6--user-documentation) · [Phase 5.1 — Simulated deployment illustration](#phase-51--simulated-deployment-illustration-static-wireframes) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
 
 ## Business context
 MindDon is a fictional medium-sized Kenyan flower and horticultural products exporter serving B2B distributors and intermediaries in the UK and Europe. It sources from its own farms, qualified third-party growers and a monthly auction arrangement.
@@ -193,6 +193,21 @@ Phase 5 translates the conditional simulated GO into a proposed controlled relea
 
 The deployment approach preserves FreshPortal as the system of record for ERP customer master, orders, production, inventory, procurement, invoicing and financial reconciliation. SharePoint remains the KYC/KYB evidence repository. Salesforce is the proposed CRM workflow and visibility layer. A production GO must be based on actual release-candidate evidence, successful production smoke tests, reconciled migration, security approval, operational readiness and authorized sign-off. Any failed mandatory control or missing evidence means NO-GO.
 
+
+## Phase 5.1 — Simulated deployment illustration: static wireframes
+
+This phase places the static Balsamiq-style storyboard within the simulated deployment lifecycle. It translates the proposed requirements, process designs and control points into a visual illustration of the proposed Salesforce Sales Cloud experience.
+
+> **Simulation disclosure:** The 14 screens are conceptual, static wireframes using fictional records and synthetic values. They are not screenshots of a live Salesforce org and do not demonstrate configuration, implementation, FreshPortal integration, data migration, actual UAT, production deployment or business sign-off.
+
+| Artefact | Purpose |
+|---|---|
+| [Phase 5.1 — Simulated Deployment Illustration and Wireframe Index](07-deployment/07-Simulated-Deployment-Illustration-Wireframes.md) | Scope, disclosure, system boundaries, business rules and index of all 14 static wireframes. |
+| [View the wireframes embedded in the existing portfolio case study](https://id-preview--6cfdac96-4efc-457e-bf30-2371546af55a.lovable.app/projects/salesforce-crm-transformation#minddon-wireframes) | Visual storyboard embedded within the existing Salesforce / MindDon project page; not a separate project. |
+
+The storyboard covers WF-01 Dashboard, WF-02 Leads / TSM handover, WF-03 Accounts / distributors, WF-04 Customer onboarding gates, WF-05 Opportunities, WF-06 Quotes / payment-term hold and dual resolution, WF-07 Orders / fulfilment, WF-08 LC acceptance / sourcing, WF-09 Quality / production / dual batch approval, WF-10 FreshPortal conceptual system boundary, WF-11 Reports / activity / audit, WF-12 Conceptual role/permission matrix, WF-13 End-to-end process map and WF-14 About / assumptions / scope / limitations.
+
+The wireframes preserve the agreed ownership and control boundaries: FreshPortal remains authoritative for ERP customer master, orders, production, inventory, procurement, suppliers, credit/payment terms, invoicing and financial reconciliation; sensitive KYC/KYB evidence remains in SharePoint with CRM limited to permitted reference/status metadata. All wireframe screens carry the simulated-illustration disclaimer.
 
 ## Phase 6 — User documentation and operational guidance
 
