@@ -2,12 +2,12 @@
 
 **Project reference:** MINDDON-CRM-001  
 **Case-study type:** Simulated portfolio project  
-**Status:** Portfolio BA design package complete — working baselines documented; implementation validation outstanding  
+**Status:** Portfolio BA design and simulated UAT lifecycle documented — implementation validation outstanding  
 **Last updated:** 13 December 2026
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
 
-**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
+**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Phase 4.1 — Remediation and revalidation](#phase-41--remediation-and-revalidation) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
 
 ## Business context
 MindDon is a fictional medium-sized Kenyan flower and horticultural products exporter serving B2B distributors and intermediaries in the UK and Europe. It sources from its own farms, qualified third-party growers and a monthly auction arrangement.
@@ -152,9 +152,27 @@ This phase demonstrates the controls that follow initial UAT: defect triage and 
 | [Post-UAT Report and Exit Assessment](06-post-uat/03-Post-UAT-Report-and-Exit-Assessment.md) | Consolidated outcomes, unresolved defects, exit criteria and release recommendation. |
 | [Business Readiness and Training Needs Assessment](06-post-uat/04-Business-Readiness-and-Training-Needs-Assessment.md) | Role-based learning needs, readiness dimensions and evidence checklist. |
 
-The synthetic follow-up models seven High defects retested successfully, three Critical defects remaining open, ten formerly blocked scenarios passing after assumed prerequisites, and two scenarios remaining blocked. The resulting scenario position is 111 Pass, 3 Fail and 2 Blocked. The separate regression sample contains 17 Pass, 2 Fail and 1 Blocked.
+The synthetic follow-up models seven High defects retested successfully, three Critical defects remaining open, ten formerly blocked scenarios passing after assumed prerequisites, and two scenarios remaining blocked. The resulting scenario position is 111 Pass, 3 Fail and 2 Blocked. The separate regression sample contains 17 Pass, 2 Fail and 1 Blocked. (The earlier report's 18 Pass figure was corrected as an arithmetic error.)
 
 **Simulated decision: NO-GO.** Critical controls remain unresolved and regression is incomplete. This demonstrates why a high aggregate pass percentage does not override material control failures. The business readiness assessment is also Not Ready. Deployment must remain gated until critical defects are fixed and retested, regression passes, blockers are addressed, operational support and training are ready, and authorised business stakeholders formally accept the solution.
+
+
+## Phase 4.1 — Remediation and revalidation
+
+This follow-up phase demonstrates how the three Critical defects and two remaining blocked scenarios could be addressed before deployment planning. The original Phase 4 NO-GO remains the historical decision; this later hypothetical cycle records a conditional simulated GO.
+
+> **Simulation disclosure:** All remediation, retest, regression and readiness outcomes are synthetic. No Salesforce configuration, FreshPortal integration, real test execution, training, migration, stakeholder sign-off or production deployment has occurred.
+
+| Artefact | Purpose |
+|---|---|
+| [Remediation and Revalidation Plan](06-post-uat/05-remediation-and-revalidation/00-Remediation-and-Revalidation-Plan.md) | Defines fail-closed restricted-party screening, LC sourcing prerequisite, dual batch approval and retest scope. |
+| [Simulated Critical Defect Retest Register (CSV)](06-post-uat/05-remediation-and-revalidation/01-Simulated-Critical-Defect-Retest-Register.csv) | Illustrative positive and negative retest outcomes for all three Critical defects. |
+| [Simulated Final UAT Execution Register (CSV)](06-post-uat/05-remediation-and-revalidation/02-Simulated-Final-UAT-Execution-Register.csv) | Delta register for the five scenarios still Fail/Blocked at Phase 4; combined with the existing 111 Pass baseline, all 116 are assumed Pass. |
+| [Simulated Final Regression Results (CSV)](06-post-uat/05-remediation-and-revalidation/03-Simulated-Final-Regression-Results.csv) | Twenty regression checks, all assumed Pass in the hypothetical final cycle. |
+| [Business Readiness Reassessment](06-post-uat/05-remediation-and-revalidation/04-Simulated-Business-Readiness-Reassessment.md) | Assumed data, access, training, support and business acceptance evidence. |
+| [Simulated Go-Live Decision Record](06-post-uat/05-remediation-and-revalidation/05-Simulated-Go-Live-Decision-Record.md) | Revised hypothetical decision and conditions before production release. |
+
+**Simulated outcome: GO — eligible to proceed to Phase 5 deployment planning.** The hypothetical final position is 116/116 baseline scenarios Pass, zero open Critical/High defects, and 20/20 regression checks Pass. This is not a real production authorization. Any failed mandatory control or missing evidence returns the recommendation to NO-GO.
 
 ## Project closure and limitations
 
