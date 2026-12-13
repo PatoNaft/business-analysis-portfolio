@@ -1,0 +1,11 @@
+Defect_ID,Related_Test_ID,Severity,Simulated_Retest_Status,Simulated_Fix_Reference,Retest_Evidence,Closure_Status,Notes
+SIM-DEF-001,P02-UAT-008,High,Pass,SIM-BUILD-04,SIM-RETEST-001,Closed - simulated,Qualification validation corrected in illustrative scenario; original fail retained.
+SIM-DEF-002,P02-UAT-012,High,Pass,SIM-BUILD-04,SIM-RETEST-002,Closed - simulated,CEO decision gate corrected in illustrative scenario.
+SIM-DEF-003,P03-UAT-011,Critical,Not Passed,,SIM-RETEST-003,Open - release blocker,Restricted-party screening control remains unresolved in simulation.
+SIM-DEF-004,P03-UAT-018,High,Pass,SIM-BUILD-05,SIM-RETEST-004,Closed - simulated,Duplicate customer handling corrected in illustrative scenario.
+SIM-DEF-005,P03-UAT-025,High,Pass,SIM-BUILD-05,SIM-RETEST-005,Closed - simulated,Role-based evidence visibility corrected in illustrative scenario.
+SIM-DEF-006,P04-UAT-009,High,Pass,SIM-BUILD-05,SIM-RETEST-006,Closed - simulated,Quote and approved customer terms conflict control corrected in illustrative scenario.
+SIM-DEF-007,P04-UAT-016,High,Pass,SIM-BUILD-05,SIM-RETEST-007,Closed - simulated,Finance exception decision history corrected in illustrative scenario.
+SIM-DEF-008,P05-UAT-005,Critical,Not Passed,,SIM-RETEST-008,Open - release blocker,LC discrepancy sourcing gate remains unresolved in simulation.
+SIM-DEF-009,P05-UAT-012,Critical,Not Passed,,SIM-RETEST-009,Open - release blocker,Dual QA and Production batch release approval remains unresolved in simulation.
+SIM-DEF-010,P05-UAT-019,High,Pass,SIM-BUILD-06,SIM-RETEST-010,Closed - simulated,Delivery acceptance completion gate corrected in illustrative scenario.
