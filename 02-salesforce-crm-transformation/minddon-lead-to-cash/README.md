@@ -3,11 +3,11 @@
 **Project reference:** MINDDON-CRM-001  
 **Case-study type:** Simulated portfolio project  
 **Status:** Portfolio BA design package complete — working baselines documented; implementation validation outstanding  
-**Last updated:** 12 December 2026
+**Last updated:** 13 December 2026
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
 
-**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
+**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
 
 ## Business context
 MindDon is a fictional medium-sized Kenyan flower and horticultural products exporter serving B2B distributors and intermediaries in the UK and Europe. It sources from its own farms, qualified third-party growers and a monthly auction arrangement.
@@ -138,11 +138,29 @@ The synthetic snapshot records 94 Pass, 10 Fail and 12 Blocked outcomes. These f
 
 The existing requirements documents remain the authoritative source for scenario definitions and expected results. A real UAT cycle would require an approved test environment, safe synthetic data, validated integration test arrangements, actual evidence capture, defect resolution, retesting, regression and formal business sign-off.
 
+## Phase 4 — Post-UAT and business readiness
+
+This phase demonstrates the controls that follow initial UAT: defect triage and resolution, retesting, regression, residual-risk assessment and business readiness.
+
+> **Simulation disclosure:** Phase 4 retest outcomes, defect dispositions, regression results, readiness ratings and training needs are synthetic examples. No actual fixes, retests, regression execution, user training, business approval or deployment decision has occurred.
+
+| Post-UAT artefact | Purpose |
+|---|---|
+| [Post-UAT Approach and Defect Management](06-post-uat/00-Post-UAT-Approach-and-Defect-Management.md) | Defect lifecycle, retest controls, regression, roles and exit criteria. |
+| [Simulated Defect Retest and Closure Register (CSV)](06-post-uat/01-Simulated-Defect-Retest-and-Closure-Register.csv) | Tracks all 10 illustrative defects and their synthetic retest/closure positions. |
+| [Simulated Regression Test Results (CSV)](06-post-uat/02-Simulated-Regression-Test-Results.csv) | Additional 20-case regression sample across P02–P05 and cross-process controls. |
+| [Post-UAT Report and Exit Assessment](06-post-uat/03-Post-UAT-Report-and-Exit-Assessment.md) | Consolidated outcomes, unresolved defects, exit criteria and release recommendation. |
+| [Business Readiness and Training Needs Assessment](06-post-uat/04-Business-Readiness-and-Training-Needs-Assessment.md) | Role-based learning needs, readiness dimensions and evidence checklist. |
+
+The synthetic follow-up models seven High defects retested successfully, three Critical defects remaining open, ten formerly blocked scenarios passing after assumed prerequisites, and two scenarios remaining blocked. The resulting scenario position is 111 Pass, 3 Fail and 2 Blocked. The separate regression sample contains 17 Pass, 2 Fail and 1 Blocked.
+
+**Simulated decision: NO-GO.** Critical controls remain unresolved and regression is incomplete. This demonstrates why a high aggregate pass percentage does not override material control failures. The business readiness assessment is also Not Ready. Deployment must remain gated until critical defects are fixed and retested, regression passes, blockers are addressed, operational support and training are ready, and authorised business stakeholders formally accept the solution.
+
 ## Project closure and limitations
 
 **Portfolio phase status:** Complete — the P01–P05 AS-IS process set, selected TO-BE designs, BPMN maps, requirements, user stories, acceptance criteria, planned UAT scenarios, business-rule register and validation logs have been assembled and quality-checked as a simulated Business Analysis portfolio package.
 
-**Closure boundary:** This closes the portfolio's analysis and design documentation phase. It does not represent formal approval by a real client, a completed Salesforce implementation, a live FreshPortal integration, real UAT execution or production deployment. The separate Phase 3 execution register is synthetic and must not be interpreted as actual test evidence.
+**Closure boundary:** This closes the portfolio's analysis and design documentation phase. It does not represent formal approval by a real client, a completed Salesforce implementation, a live FreshPortal integration, real UAT execution or production deployment. The Phase 3 execution register and Phase 4 post-UAT results are synthetic and must not be interpreted as actual test evidence.
 
 **Outstanding implementation-entry actions:**
 - Obtain business-owner and process-owner validation of the AS-IS baselines and proposed TO-BE controls.
