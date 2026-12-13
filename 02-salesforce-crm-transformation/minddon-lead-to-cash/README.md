@@ -7,12 +7,35 @@
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
 
-**Quick navigation:** [Business context](#business-context) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
+**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
 
 ## Business context
 MindDon is a fictional medium-sized Kenyan flower and horticultural products exporter serving B2B distributors and intermediaries in the UK and Europe. It sources from its own farms, qualified third-party growers and a monthly auction arrangement.
 
 Current processes use spreadsheets, email, WhatsApp, Jotform and FreshPortal ERP. FreshPortal remains the authoritative system for customer master, orders, production, inventory, procurement and finance. Salesforce Sales Cloud is the proposed CRM layer; no implementation or integration is assumed to have taken place.
+
+## Phase 0 — Business understanding and discovery
+
+Before defining Salesforce requirements or designing future-state processes, the BA establishes an understanding of the business: its strategic direction, operating model, organizational responsibilities, stakeholders, current systems and business problems.
+
+This simulated discovery pack provides that introductory context. It demonstrates how the assignment could begin with business understanding rather than starting with a technology solution.
+
+> **Discovery artefact disclosure:** The V2MOM, organizational model, stakeholder analysis and discovery approach are illustrative portfolio artefacts for the fictional MindDon scenario. They are not verified company records, real executive commitments, an approved organization chart or evidence of a live client discovery engagement. Proposed assumptions and decision authorities require validation.
+
+| Discovery artefact | Purpose |
+|---|---|
+| [Discovery Pack Index](01-discovery/00-Discovery-Pack-Index.md) | Entry point and guide to the business understanding pack. |
+| [Business Context and Company Overview](01-discovery/Business-Context-and-Company-Overview.md) | Business model, market context, value chain, operating environment and transformation rationale. |
+| [Executive V2MOM](01-discovery/Executive-V2MOM.md) | Illustrative Vision, Values, Methods, Obstacles and candidate Measures to align strategic intent with the project. |
+| [Organisational Structure and Functional Responsibilities](01-discovery/Organisational-Structure-and-Functional-Responsibilities.md) | Role-based organizational view, functional accountabilities, decision authorities and cross-functional handovers. |
+| [Stakeholder Register and RACI](01-discovery/Stakeholder-Register-and-RACI.md) | Proposed stakeholder groups, engagement needs and responsibility model for discovery and design. |
+| [BA Discovery Approach and Project Scope](01-discovery/BA-Discovery-Approach-and-Project-Scope.md) | BA approach, business problem, proposed objectives, scope boundaries, assumptions, dependencies and discovery exit criteria. |
+
+The intended analysis sequence is:
+
+**Business strategy → Organizational understanding → Stakeholder discovery → Business problems and outcomes → AS-IS analysis → TO-BE design → Requirements and planned UAT.**
+
+V2MOM is used as a strategic alignment aid, not as a replacement for stakeholder interviews, process walkthroughs, requirements elicitation or business validation. The discovery pack provides context for the detailed P01–P05 analysis below; it does not replace or amend the existing process artefacts.
 
 ## Project objective
 Analyse and improve MindDon's end-to-end Lead-to-Cash business processes, from marketing and distributor acquisition through customer onboarding, opportunity management, order processing, fulfilment, invoicing and payment. Identify process inefficiencies, control gaps and information requirements, and develop a traceable foundation for a proposed Salesforce CRM solution integrated with the existing ERP.
@@ -60,6 +83,15 @@ Analyse and improve MindDon's end-to-end Lead-to-Cash business processes, from m
 Future Salesforce integrations, workflow automation, migration and data storage decisions remain subject to technical, security, licensing and data-protection validation.
 
 ## Repository contents
+### Business understanding and discovery
+- [Discovery Pack Index](01-discovery/00-Discovery-Pack-Index.md)
+- [Business Context and Company Overview](01-discovery/Business-Context-and-Company-Overview.md)
+- [Executive V2MOM](01-discovery/Executive-V2MOM.md)
+- [Organisational Structure and Functional Responsibilities](01-discovery/Organisational-Structure-and-Functional-Responsibilities.md)
+- [Stakeholder Register and RACI](01-discovery/Stakeholder-Register-and-RACI.md)
+- [BA Discovery Approach and Project Scope](01-discovery/BA-Discovery-Approach-and-Project-Scope.md)
+
+### Detailed process analysis and design
 - [AS-IS Process Catalogue](01-discovery/AS-IS-Process-Catalogue.md)
 - [P01 — Marketing to Lead](02-as-is-processes/P01-Marketing-to-Lead.md)
 - [P02 — Lead to Qualified Distributor (AS-IS)](02-as-is-processes/P02-Lead-to-Qualified-Distributor.md)
