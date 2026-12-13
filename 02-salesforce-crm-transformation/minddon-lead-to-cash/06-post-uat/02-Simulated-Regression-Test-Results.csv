@@ -1,0 +1,21 @@
+Regression_ID,Process,Control_Area,Related_Defect,Simulated_Result,Evidence_Reference,Notes
+SIM-REG-001,P02,Qualification gate,SIM-DEF-001,Pass,SIM-REG-EV-001,Illustrative regression result.
+SIM-REG-002,P02,CEO rejection approval,SIM-DEF-002,Pass,SIM-REG-EV-002,Illustrative regression result.
+SIM-REG-003,P02,Lead audit history,,Pass,SIM-REG-EV-003,Illustrative regression result.
+SIM-REG-004,P02,Reactivation approval,,Pass,SIM-REG-EV-004,Illustrative regression result.
+SIM-REG-005,P03,Restricted-party screening,SIM-DEF-003,Fail,SIM-REG-EV-005,Critical unresolved control; release blocker.
+SIM-REG-006,P03,Duplicate customer prevention,SIM-DEF-004,Pass,SIM-REG-EV-006,Illustrative regression result.
+SIM-REG-007,P03,Evidence access permissions,SIM-DEF-005,Pass,SIM-REG-EV-007,Illustrative regression result.
+SIM-REG-008,P03,Credit approval gate,,Pass,SIM-REG-EV-008,Illustrative regression result.
+SIM-REG-009,P03,Customer creation audit trail,,Pass,SIM-REG-EV-009,Illustrative regression result.
+SIM-REG-010,P04,Quote terms validation,SIM-DEF-006,Pass,SIM-REG-EV-010,Illustrative regression result.
+SIM-REG-011,P04,Finance exception trail,SIM-DEF-007,Pass,SIM-REG-EV-011,Illustrative regression result.
+SIM-REG-012,P04,ERP order handoff,,Pass,SIM-REG-EV-012,Illustrative regression result.
+SIM-REG-013,P04,PO validation,,Pass,SIM-REG-EV-013,Illustrative regression result.
+SIM-REG-014,P05,LC sourcing gate,SIM-DEF-008,Fail,SIM-REG-EV-014,Critical unresolved control; release blocker.
+SIM-REG-015,P05,Dual batch release approval,SIM-DEF-009,Blocked,SIM-REG-EV-015,Retest/regression blocked pending approved fix.
+SIM-REG-016,P05,Delivery acceptance gate,SIM-DEF-010,Pass,SIM-REG-EV-016,Illustrative regression result.
+SIM-REG-017,P05,Invoice after ERP completion,,Pass,SIM-REG-EV-017,Illustrative regression result.
+SIM-REG-018,P05,Payment reconciliation evidence,,Pass,SIM-REG-EV-018,Illustrative regression result.
+SIM-REG-019,Cross-process,Role permissions and audit,,Pass,SIM-REG-EV-019,Illustrative regression result.
+SIM-REG-020,Cross-process,Integration retry and idempotency,,Pass,SIM-REG-EV-020,Illustrative regression result.
