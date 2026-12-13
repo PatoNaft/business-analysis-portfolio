@@ -1,7 +1,8 @@
-# Phase 5.1 — Simulated Deployment Illustration: Static Wireframes
+# P06 — Simulated Deployment Illustration: Static Wireframes
 
-**Project:** MindDon — Salesforce Lead-to-Cash Transformation  
-**Phase:** 5.1 — Deployment illustration (simulated)  
+**Project:** Project 02 — Salesforce CRM Transformation  
+**Client:** MindDon — fictional Kenyan flower and horticultural products exporter  
+**Phase:** P06 — Simulated deployment  
 **Artefact type:** Static, low-fidelity Balsamiq-style wireframe storyboard  
 **Status:** Portfolio illustration only; not a live Salesforce environment
 
@@ -9,9 +10,11 @@
 
 ## Purpose
 
-The storyboard translates selected requirements, process designs, business rules and control points into a visual representation of the proposed CRM experience. It helps a reviewer understand how the proposed solution could support the P01–P05 Lead-to-Cash processes and where the CRM boundary sits relative to FreshPortal ERP and SharePoint.
+The storyboard translates selected requirements, process designs, business rules and control points into a visual representation of the proposed CRM experience for MindDon, the fictional client in Project 02 — Salesforce CRM Transformation. It helps a reviewer understand how the proposed solution could support the P01–P05 Lead-to-Cash processes and where the CRM boundary sits relative to FreshPortal ERP and SharePoint.
 
-**[View the wireframes embedded in the existing portfolio's Salesforce / MindDon case study](https://id-preview--6cfdac96-4efc-457e-bf30-2371546af55a.lovable.app/projects/salesforce-crm-transformation#minddon-wireframes)**
+**Project relationship:** P06 is the simulated deployment phase of the same Salesforce CRM Transformation project. MindDon is its client case study. This artefact and its 14 wireframes are not a separate project.
+
+**[View P06 wireframes embedded in Project 02 — Salesforce CRM Transformation](https://id-preview--6cfdac96-4efc-457e-bf30-2371546af55a.lovable.app/projects/salesforce-crm-transformation#minddon-wireframes)**
 
 The wireframes are embedded in the existing portfolio case study as Phase 5.1; they are not a separate portfolio project or standalone deliverable.
 
