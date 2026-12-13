@@ -2,7 +2,7 @@
 
 # PROJECT 02 — SALESFORCE CRM TRANSFORMATION
 
-### MindDon | Lead-to-Cash Business Process Analysis & CRM Solution Design
+### Client: MindDon | Lead-to-Cash Business Process Analysis & CRM Solution Design
 
 ![Project](https://img.shields.io/badge/PROJECT-02%20%7C%20SALESFORCE-16865F?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PROPOSED%20CRM-SALESFORCE%20SALES%20CLOUD-16865F?style=for-the-badge)
@@ -240,15 +240,15 @@ flowchart TD
 | Business rules | Rules, decision authority and process controls | [Business Rules and Requirements Register](minddon-lead-to-cash/03-registers/Business-Rules-and-Requirements.md) |
 | Validation and governance | Assumptions, dependencies and decisions still requiring confirmation | [Open Questions and Validation Log](minddon-lead-to-cash/03-registers/Open-Questions-and-Validation-Log.md) |
 
-## Simulated deployment illustration — MindDon Phase 5.1
+## P06 — Simulated deployment
 
-The MindDon case study includes a static, low-fidelity Balsamiq-style storyboard showing how the proposed Salesforce Sales Cloud experience could be presented at the deployment-planning stage. The 14 screens are embedded within the existing Salesforce / MindDon case study, not presented as a separate project.
+**P06 is the simulated deployment illustration within this Salesforce CRM Transformation project.** MindDon is the fictional client for the project; it is not a separate project. The static, low-fidelity Balsamiq-style storyboard illustrates how the proposed Salesforce Sales Cloud experience could be presented at the deployment-planning stage. It is included as deployment evidence in this same case study.
 
-**[View the integrated 14-screen wireframe storyboard →](https://id-preview--6cfdac96-4efc-457e-bf30-2371546af55a.lovable.app/projects/salesforce-crm-transformation#minddon-wireframes)**
+**[View the P06 simulated deployment wireframes embedded in the portfolio project →](https://id-preview--6cfdac96-4efc-457e-bf30-2371546af55a.lovable.app/projects/salesforce-crm-transformation#minddon-wireframes)**
 
-[**Read the Phase 5.1 scope, disclosures and wireframe index →**](minddon-lead-to-cash/07-deployment/07-Simulated-Deployment-Illustration-Wireframes.md)
+[**Open P06 — Simulated Deployment: scope, disclosures and 14-screen wireframe index →**](minddon-lead-to-cash/07-deployment/07-Simulated-Deployment-Illustration-Wireframes.md)
 
-> **Simulation disclosure:** fictional company and synthetic data; static conceptual drawings only. No Salesforce org/licence, configuration, implementation, FreshPortal integration, migration, actual UAT, production deployment or business sign-off is claimed.
+> **Simulation disclosure:** the client, records and values are fictional/synthetic; the wireframes are static conceptual drawings only. No Salesforce org/licence, configuration, implementation, FreshPortal integration, migration, actual UAT execution, production deployment or business sign-off is claimed.
 
 ## System and data boundaries
 
