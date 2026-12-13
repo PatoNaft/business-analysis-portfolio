@@ -1,6 +1,6 @@
 Process,Test_ID,Previous_Phase4_Status,Final_Simulated_Status,Retest_or_Execution_Evidence,Notes
-P02,P02-UAT-004,Blocked,Pass,SIM-REM-UAT-004,Prerequisite decision assumed approved and evidenced in simulation.
-P03,P03-UAT-011,Fail,Pass,SIM-REM-P03-011,Restricted-party screening gate remediation and negative/positive retest.
-P05,P05-UAT-005,Fail,Pass,SIM-REM-P05-005,LC acceptance sourcing gate remediation and negative/positive retest.
-P05,P05-UAT-012,Fail,Pass,SIM-REM-P05-012,Dual QA and Production approval remediation and negative/positive retest.
-P05,P05-UAT-034,Blocked,Pass,SIM-REM-UAT-034,Operational prerequisite assumed available and evidenced in simulation.
+P02,P02-UAT-004,Blocked,Pass,SIM-REM-UAT-004,One of the five outstanding scenarios only; prerequisite decision assumed approved and evidenced in simulation.
+P03,P03-UAT-011,Fail,Pass,SIM-REM-P03-011,One of the five outstanding scenarios only; restricted-party screening gate remediation and negative/positive retest.
+P05,P05-UAT-005,Fail,Pass,SIM-REM-P05-005,One of the five outstanding scenarios only; LC acceptance sourcing gate remediation and negative/positive retest.
+P05,P05-UAT-012,Fail,Pass,SIM-REM-P05-012,One of the five outstanding scenarios only; dual QA and Production approval remediation and negative/positive retest.
+P05,P05-UAT-034,Blocked,Pass,SIM-REM-UAT-034,One of the five outstanding scenarios only; operational prerequisite assumed available and evidenced in simulation.
