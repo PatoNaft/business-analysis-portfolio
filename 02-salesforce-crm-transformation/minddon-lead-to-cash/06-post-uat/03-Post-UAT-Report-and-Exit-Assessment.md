@@ -42,9 +42,11 @@ Each affects a material business, compliance or operational control. These are r
 ## 4. Regression position
 
 The separate illustrative regression sample contains 20 cases:
-- 18 Pass.
+- 17 Pass.
 - 2 Fail.
 - 1 Blocked.
+
+The original 20-row regression register supports these corrected totals. The earlier 18 Pass figure was a reporting arithmetic error.
 
 The two failures are linked to unresolved restricted-party screening and LC sourcing-gate defects. The blocked regression case concerns dual batch-release approval. These outcomes reinforce the decision not to proceed.
 
