@@ -7,7 +7,7 @@
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
 
-**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
+**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
 
 ## Business context
 MindDon is a fictional medium-sized Kenyan flower and horticultural products exporter serving B2B distributors and intermediaries in the UK and Europe. It sources from its own farms, qualified third-party growers and a monthly auction arrangement.
@@ -91,6 +91,12 @@ Future Salesforce integrations, workflow automation, migration and data storage 
 - [Stakeholder Register and RACI](01-discovery/Stakeholder-Register-and-RACI.md)
 - [BA Discovery Approach and Project Scope](01-discovery/BA-Discovery-Approach-and-Project-Scope.md)
 
+### UAT preparation and simulated execution
+- [UAT Strategy and Test Approach](05-uat/00-UAT-Strategy-and-Test-Approach.md)
+- [Simulated UAT Execution Register (CSV)](05-uat/01-Simulated-UAT-Execution-Register.csv)
+- [Simulated UAT Defect Log](05-uat/02-Simulated-UAT-Defect-Log.md)
+- [Simulated UAT Summary Report](05-uat/03-Simulated-UAT-Summary-Report.md)
+
 ### Detailed process analysis and design
 - [AS-IS Process Catalogue](01-discovery/AS-IS-Process-Catalogue.md)
 - [P01 — Marketing to Lead](02-as-is-processes/P01-Marketing-to-Lead.md)
@@ -115,11 +121,28 @@ Future Salesforce integrations, workflow automation, migration and data storage 
 - [Open Questions and Validation Log](03-registers/Open-Questions-and-Validation-Log.md)
 - [P03–P05 Open Questions Addendum](03-registers/P03-P05-Open-Questions-and-Validation-Addendum.md)
 
+## Phase 3 — UAT preparation and simulated execution
+
+The existing P02–P05 requirements packages define **116 planned UAT scenarios**. This portfolio extension demonstrates how a BA would prepare the UAT approach, manage execution evidence, record defects, report outcomes and assess readiness.
+
+> **Simulation disclosure:** The execution register, outcomes, defect references, dates, tester roles and evidence identifiers are synthetic portfolio data. No Salesforce org or FreshPortal sandbox was used. No actual UAT execution, defect fix, retest, stakeholder sign-off or deployment approval is claimed.
+
+| UAT artefact | Purpose |
+|---|---|
+| [UAT Strategy and Test Approach](05-uat/00-UAT-Strategy-and-Test-Approach.md) | Scope, entry/exit criteria, roles, test approach, outcome definitions and defect severity. |
+| [Simulated UAT Execution Register (CSV)](05-uat/01-Simulated-UAT-Execution-Register.csv) | One synthetic execution row for each of the 116 existing planned scenario IDs. |
+| [Simulated UAT Defect Log](05-uat/02-Simulated-UAT-Defect-Log.md) | Illustrative defects, severity, ownership and retest lifecycle. |
+| [Simulated UAT Summary Report](05-uat/03-Simulated-UAT-Summary-Report.md) | Process-level outcomes, blocker position and an illustrative go-live recommendation. |
+
+The synthetic snapshot records 94 Pass, 10 Fail and 12 Blocked outcomes. These figures demonstrate reporting only; they are not a measure of a real solution's quality. The three illustrative Critical defects and all unresolved blockers would prevent a real go-live recommendation.
+
+The existing requirements documents remain the authoritative source for scenario definitions and expected results. A real UAT cycle would require an approved test environment, safe synthetic data, validated integration test arrangements, actual evidence capture, defect resolution, retesting, regression and formal business sign-off.
+
 ## Project closure and limitations
 
 **Portfolio phase status:** Complete — the P01–P05 AS-IS process set, selected TO-BE designs, BPMN maps, requirements, user stories, acceptance criteria, planned UAT scenarios, business-rule register and validation logs have been assembled and quality-checked as a simulated Business Analysis portfolio package.
 
-**Closure boundary:** This closes the portfolio's analysis and design documentation phase. It does not represent formal approval by a real client, a completed Salesforce implementation, a live FreshPortal integration, executed UAT or production deployment.
+**Closure boundary:** This closes the portfolio's analysis and design documentation phase. It does not represent formal approval by a real client, a completed Salesforce implementation, a live FreshPortal integration, real UAT execution or production deployment. The separate Phase 3 execution register is synthetic and must not be interpreted as actual test evidence.
 
 **Outstanding implementation-entry actions:**
 - Obtain business-owner and process-owner validation of the AS-IS baselines and proposed TO-BE controls.
