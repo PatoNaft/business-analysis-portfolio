@@ -9,7 +9,7 @@
 
 ## 1. Decision summary
 
-<badge>SIMULATED GO</badge>
+**SIMULATED GO**
 
 **Recommendation: GO — proceed to Phase 5 deployment planning and controlled release preparation**, subject to the evidence and authorization gates in this record being verified in a real implementation.
 
