@@ -1,0 +1,21 @@
+Regression_ID,Process,Control_Area,Related_Defect,Simulated_Result,Evidence_Reference,Notes
+SIM-REG-001,P02,Qualification gate,SIM-DEF-001,Pass,SIM-FINAL-REG-001,Previously closed High defect remains passed.
+SIM-REG-002,P02,CEO rejection approval,SIM-DEF-002,Pass,SIM-FINAL-REG-002,Previously closed High defect remains passed.
+SIM-REG-003,P02,Lead audit history,,Pass,SIM-FINAL-REG-003,Illustrative final regression pass.
+SIM-REG-004,P02,Reactivation approval,,Pass,SIM-FINAL-REG-004,Illustrative final regression pass.
+SIM-REG-005,P03,Restricted-party screening,SIM-DEF-003,Pass,SIM-FINAL-REG-005,Fail-closed screening and controlled Compliance review.
+SIM-REG-006,P03,Duplicate customer prevention,SIM-DEF-004,Pass,SIM-FINAL-REG-006,Previously closed High defect remains passed.
+SIM-REG-007,P03,Evidence access permissions,SIM-DEF-005,Pass,SIM-FINAL-REG-007,Previously closed High defect remains passed.
+SIM-REG-008,P03,Credit approval gate,,Pass,SIM-FINAL-REG-008,Illustrative final regression pass.
+SIM-REG-009,P03,Customer creation audit trail,,Pass,SIM-FINAL-REG-009,Illustrative final regression pass.
+SIM-REG-010,P04,Quote terms validation,SIM-DEF-006,Pass,SIM-FINAL-REG-010,Previously closed High defect remains passed.
+SIM-REG-011,P04,Finance exception trail,SIM-DEF-007,Pass,SIM-FINAL-REG-011,Previously closed High defect remains passed.
+SIM-REG-012,P04,ERP order handoff,,Pass,SIM-FINAL-REG-012,Illustrative final regression pass.
+SIM-REG-013,P04,PO validation,,Pass,SIM-FINAL-REG-013,Illustrative final regression pass.
+SIM-REG-014,P05,LC sourcing gate,SIM-DEF-008,Pass,SIM-FINAL-REG-014,Authoritative accepted LC event required before sourcing.
+SIM-REG-015,P05,Dual batch release approval,SIM-DEF-009,Pass,SIM-FINAL-REG-015,Distinct authorized QA and Production approvals required.
+SIM-REG-016,P05,Delivery acceptance gate,SIM-DEF-010,Pass,SIM-FINAL-REG-016,Previously closed High defect remains passed.
+SIM-REG-017,P05,Invoice after ERP completion,,Pass,SIM-FINAL-REG-017,Illustrative final regression pass.
+SIM-REG-018,P05,Payment reconciliation evidence,,Pass,SIM-FINAL-REG-018,Illustrative final regression pass.
+SIM-REG-019,Cross-process,Role permissions and audit,,Pass,SIM-FINAL-REG-019,Illustrative final regression pass.
+SIM-REG-020,Cross-process,Integration retry and idempotency,,Pass,SIM-FINAL-REG-020,Illustrative final regression pass.
