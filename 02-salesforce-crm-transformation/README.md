@@ -240,6 +240,16 @@ flowchart TD
 | Business rules | Rules, decision authority and process controls | [Business Rules and Requirements Register](minddon-lead-to-cash/03-registers/Business-Rules-and-Requirements.md) |
 | Validation and governance | Assumptions, dependencies and decisions still requiring confirmation | [Open Questions and Validation Log](minddon-lead-to-cash/03-registers/Open-Questions-and-Validation-Log.md) |
 
+## Simulated deployment illustration — MindDon Phase 5.1
+
+The MindDon case study includes a static, low-fidelity Balsamiq-style storyboard showing how the proposed Salesforce Sales Cloud experience could be presented at the deployment-planning stage. The 14 screens are embedded within the existing Salesforce / MindDon case study, not presented as a separate project.
+
+**[View the integrated 14-screen wireframe storyboard →](https://id-preview--6cfdac96-4efc-457e-bf30-2371546af55a.lovable.app/projects/salesforce-crm-transformation#minddon-wireframes)**
+
+[**Read the Phase 5.1 scope, disclosures and wireframe index →**](minddon-lead-to-cash/07-deployment/07-Simulated-Deployment-Illustration-Wireframes.md)
+
+> **Simulation disclosure:** fictional company and synthetic data; static conceptual drawings only. No Salesforce org/licence, configuration, implementation, FreshPortal integration, migration, actual UAT, production deployment or business sign-off is claimed.
+
 ## System and data boundaries
 
 | Component | Role in the proposed design |
