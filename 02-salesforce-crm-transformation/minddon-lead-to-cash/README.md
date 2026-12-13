@@ -7,7 +7,7 @@
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
 
-**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Phase 4.1 — Remediation and revalidation](#phase-41--remediation-and-revalidation) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
+**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Phase 4.1 — Remediation and revalidation](#phase-41--remediation-and-revalidation) · [Phase 5 — Deployment and cutover](#phase-5--deployment-and-cutover) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
 
 ## Business context
 MindDon is a fictional medium-sized Kenyan flower and horticultural products exporter serving B2B distributors and intermediaries in the UK and Europe. It sources from its own farms, qualified third-party growers and a monthly auction arrangement.
@@ -173,6 +173,25 @@ This follow-up phase demonstrates how the three Critical defects and two remaini
 | [Simulated Go-Live Decision Record](06-post-uat/05-remediation-and-revalidation/05-Simulated-Go-Live-Decision-Record.md) | Revised hypothetical decision and conditions before production release. |
 
 **Simulated outcome: GO — eligible to proceed to Phase 5 deployment planning.** The hypothetical final position is 116/116 baseline scenarios Pass, zero open Critical/High defects, and 20/20 regression checks Pass. This is not a real production authorization. Any failed mandatory control or missing evidence returns the recommendation to NO-GO.
+
+
+## Phase 5 — Deployment and cutover
+
+Phase 5 translates the conditional simulated GO into a proposed controlled release approach. It covers deployment governance, migration/reconciliation, cutover, production decision controls, rollback, hypercare and service handover.
+
+> **Simulation disclosure:** These are proposed plans and templates for a fictional portfolio case study. No Salesforce production environment, live integration, data migration, cutover, production release or operational handover has occurred. The Phase 4.1 simulated GO is not production authorization.
+
+| Deployment artefact | Purpose |
+|---|---|
+| [Deployment Strategy and Release Plan](07-deployment/00-Deployment-Strategy-and-Release-Plan.md) | Release stages, governance, responsibilities and mandatory deployment gates. |
+| [Data Migration and Reconciliation Plan](07-deployment/01-Data-Migration-and-Reconciliation-Plan.md) | Data ownership, migration boundaries, quality controls, reconciliation and privacy safeguards. |
+| [Cutover Plan and Runbook](07-deployment/02-Cutover-Plan-and-Runbook.md) | Sequenced cutover activities, owners, smoke tests, communications and decision checkpoints. |
+| [Production Go/No-Go Decision Record Template](07-deployment/03-Go-No-Go-Decision-Record-Template.md) | Evidence-led production release decision and sign-off template. |
+| [Rollback and Contingency Plan](07-deployment/04-Rollback-and-Contingency-Plan.md) | Rollback triggers, containment, recovery, system-boundary safeguards and validation. |
+| [Hypercare and Support Plan](07-deployment/05-Hypercare-and-Support-Plan.md) | Proposed incident model, support ownership, service measures and hypercare exit criteria. |
+| [Production Handover Checklist](07-deployment/06-Production-Handover-Checklist.md) | Formal transfer of solution, data, controls, support and operational ownership. |
+
+The deployment approach preserves FreshPortal as the system of record for ERP customer master, orders, production, inventory, procurement, invoicing and financial reconciliation. SharePoint remains the KYC/KYB evidence repository. Salesforce is the proposed CRM workflow and visibility layer. A production GO must be based on actual release-candidate evidence, successful production smoke tests, reconciled migration, security approval, operational readiness and authorized sign-off. Any failed mandatory control or missing evidence means NO-GO.
 
 ## Project closure and limitations
 
