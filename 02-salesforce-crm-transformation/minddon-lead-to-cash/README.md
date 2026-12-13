@@ -7,7 +7,7 @@
 
 > **Portfolio disclosure:** MindDon is a fictional business created for this portfolio case study. The business context, processes and data are simulated. This work demonstrates a structured Business Analysis approach; it is not evidence of a commissioned Salesforce implementation or a live Salesforce deployment.
 
-**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Phase 4.1 — Remediation and revalidation](#phase-41--remediation-and-revalidation) · [Phase 5 — Deployment and cutover](#phase-5--deployment-and-cutover) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
+**Quick navigation:** [Business context](#business-context) · [Phase 0 — Business understanding and discovery](#phase-0--business-understanding-and-discovery) · [Project objective](#project-objective) · [Artefacts](#published-artefact-set) · [Phase 3 — UAT simulation](#phase-3--uat-preparation-and-simulated-execution) · [Phase 4 — Post-UAT](#phase-4--post-uat-and-business-readiness) · [Phase 4.1 — Remediation and revalidation](#phase-41--remediation-and-revalidation) · [Phase 5 — Deployment and cutover](#phase-5--deployment-and-cutover) · [Phase 6 — User documentation](#phase-6--user-documentation) · [Process architecture](#process-architecture) · [System boundaries](#system-boundaries) · [Analysis principles](#analysis-principles)
 
 ## Business context
 MindDon is a fictional medium-sized Kenyan flower and horticultural products exporter serving B2B distributors and intermediaries in the UK and Europe. It sources from its own farms, qualified third-party growers and a monthly auction arrangement.
@@ -192,6 +192,22 @@ Phase 5 translates the conditional simulated GO into a proposed controlled relea
 | [Production Handover Checklist](07-deployment/06-Production-Handover-Checklist.md) | Formal transfer of solution, data, controls, support and operational ownership. |
 
 The deployment approach preserves FreshPortal as the system of record for ERP customer master, orders, production, inventory, procurement, invoicing and financial reconciliation. SharePoint remains the KYC/KYB evidence repository. Salesforce is the proposed CRM workflow and visibility layer. A production GO must be based on actual release-candidate evidence, successful production smoke tests, reconciled migration, security approval, operational readiness and authorized sign-off. Any failed mandatory control or missing evidence means NO-GO.
+
+
+## Phase 6 — User documentation and operational guidance
+
+Phase 6 translates the proposed CRM and lead-to-cash process design into role-based user guidance, work instructions and operational support material.
+
+> **Simulation disclosure:** MindDon is a fictional portfolio case study. These documents describe the proposed workflow and control design; they are not instructions for a live configured Salesforce org. Actual navigation, field names, page layouts, screenshots, automation and permissions must be validated against an implemented solution.
+
+| User documentation | Purpose |
+|---|---|
+| [Salesforce User Manual and Operational Guide](08-user-documentation/00-User-Manual-and-Operational-Guide.md) | End-to-end operating guide, system boundaries, roles, controls, security and support. |
+| [Role-Based User Quick Reference](08-user-documentation/01-Role-Based-Quick-Reference.md) | Responsibilities and stop/escalation rules for Marketing, Sales, Compliance, Finance, QA, Production and CRM Support. |
+| [Process Work Instructions](08-user-documentation/02-Process-Work-Instructions.md) | Step-by-step instructions for P01–P05, integration exceptions, data correction and control breaches. |
+| [Troubleshooting and Escalation Guide](08-user-documentation/03-Troubleshooting-and-Escalation-Guide.md) | Common issues, safe user actions, escalation routes, incident evidence and closure criteria. |
+
+The guidance preserves the agreed ownership boundaries: Salesforce is the proposed CRM workflow and visibility layer; FreshPortal remains authoritative for ERP customer master, orders, production, inventory, procurement, suppliers, invoicing and financial reconciliation; SharePoint remains the KYC/KYB evidence repository; Jotform remains the questionnaire platform unless formally changed. Mandatory screening, LC acceptance and independent QA/Production approval controls must not be bypassed.
 
 ## Project closure and limitations
 
